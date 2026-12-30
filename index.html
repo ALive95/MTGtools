@@ -153,6 +153,41 @@ tfoot td{font-weight:600;border:0}
 <p style="margin-top:16px">SummonInk, the e-ink tokens, is the exception, with 71 votes and 98 comments. The next post has 21 votes.</p></div>
 </div></section>
 
+<style>
+.mat{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:26px;align-items:start}
+.felt{--cw:124px;--gap:8px;--max:6;background:var(--mottle) #6d4d37;border:3px solid #120a06;border-radius:12px;padding:16px 14px 20px;display:flex;flex-wrap:wrap;gap:22px 24px;align-items:flex-start;color:#f8ecd0;box-shadow:inset 0 4px 14px #0007}
+.stack{width:calc(min(var(--n),var(--max))*(var(--cw) + var(--gap)) - var(--gap))}.stack h3{display:flex;align-items:flex-end;min-height:2.1em;font-size:19px!important;margin:0 0 8px;text-shadow:0 2px 0 #120a06}.stack h3 i{font-style:normal;opacity:.8}
+.cols{display:flex;flex-wrap:wrap;gap:12px var(--gap)}.col{display:flex;flex-direction:column;width:var(--cw)}
+.sc{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;position:relative;width:var(--cw);height:156px;padding:0;border:2.5px solid #120a06;border-radius:8px;overflow:hidden;background:var(--b);color:var(--i);text-align:left;box-shadow:0 0 0 1px #ffffff38,0 -2px 5px #0005;transition:translate .2s cubic-bezier(.3,1.5,.6,1),filter .2s}
+.sc+.sc{margin-top:-126px}.sc:hover{translate:0 -7px}
+.sc b{flex:none;display:flex;justify-content:space-between;align-items:center;gap:4px;height:26px;padding:0 6px;font:700 13px/26px var(--f),sans-serif;font-weight:var(--w)}
+.sc b span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pip{flex:none;width:11px;height:11px;border-radius:50%;background:var(--p,transparent);box-shadow:0 0 0 1.5px var(--i)}
+.sc em{display:grid;place-items:center;height:76px;flex:none;margin:0 6px;border:1.5px solid var(--i);border-radius:3px;font:700 44px/1 var(--f),sans-serif;font-weight:var(--w);color:var(--p,var(--i));background:color-mix(in srgb,var(--p,var(--i)) 16%,var(--b))}
+.sc u{display:block;padding:6px 6px 0;font:12px/1.2 var(--f),sans-serif;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sc s{position:absolute;left:6px;bottom:7px;width:46px;height:13px;border-radius:var(--qs);background:var(--p,var(--i))}.btn .pip{width:24px;height:12px;border-radius:var(--qs)}
+.bigc .but{display:flex;align-items:center;gap:10px}.bigc .but span{padding:8px 16px;border-radius:var(--q);background:var(--p,var(--i));color:var(--o);font-weight:600}
+.picked .sc{filter:saturate(.35) brightness(.5)}.picked .sc.near{filter:none}.picked .sc.same{filter:none;box-shadow:0 0 0 3px #ffd76a}.picked .sc.on{filter:none;z-index:4;translate:0 -10px;box-shadow:0 0 0 3px #fff,0 8px 18px #000a}
+#look{position:sticky;top:16px}
+.bigc{border:10px solid #0f0805;border-radius:20px;background:var(--b);color:var(--i);padding:12px;box-shadow:0 0 0 1px #ffffff40,0 14px 30px #0007}
+.bigc h3{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 0 10px;font-family:var(--f),sans-serif!important;font-weight:var(--w)!important;font-size:27px!important;line-height:1.1!important}
+.bigc .pip{width:22px;height:22px}
+.bigc .art{display:grid;place-items:center;height:128px;border:2px solid var(--i);border-radius:4px;font:700 92px/1 var(--f),sans-serif;font-weight:var(--w);color:var(--p,var(--i));background:color-mix(in srgb,var(--p,var(--i)) 16%,var(--b))}
+.bigc p,.bigc a{font-family:var(--g),sans-serif;line-height:1.4}.bigc p{margin:0 0 10px;font-size:15px}.bigc .type{border-block:2px solid var(--i);padding:5px 0;margin:10px 0;font-weight:600}
+.bigc .links{margin:0 0 12px}.bigc .links button{background:transparent;color:var(--i);border-color:var(--i);min-height:36px;padding:5px 10px;font:14px/1.2 var(--g),sans-serif}
+#look .shut{display:none}.picked #look .shut{display:flex;justify-content:center;align-items:center;gap:8px;width:100%;height:44px;margin-bottom:10px;border:2px solid #120a06;border-radius:8px;background:#f3e6c3;color:#2a180d;font-weight:600}
+#result{min-height:3.1em}
+@media(max-width:900px){.mat{grid-template-columns:minmax(0,1fr)}#look{position:static}.picked #look{position:sticky;top:auto;bottom:10px;max-height:52vh;overflow:auto;z-index:6;border-radius:20px;box-shadow:0 8px 30px #000a}.picked #look .shut{position:sticky;top:0;z-index:2}.bigc .art{height:84px;font-size:62px}}
+@media(max-width:600px){.felt{--cw:calc((100vw - 104px)/3);--gap:5px;--max:3;padding:12px 8px 16px;margin-inline:-6px;gap:20px 5px}.stack h3{font-size:17px!important}.sc b{font-size:12px;padding:0 5px}}
+</style>
+<section class="soft" id="style">
+<div class="t"><h2>Style</h2><p>I could check the look of 81 of the 105 tools. Each card below has its site’s own background, main colour and title font. Sort them to see which looks repeat, or tap one to see it up close.</p></div>
+<div class="chips" id="sorts" role="group" aria-label="Sort the cards by"></div>
+<p class="t" id="result" aria-live="polite"></p>
+<div class="mat" id="mat"><div class="felt" id="felt"></div><aside id="look" aria-live="polite"></aside></div>
+<p class="t m" style="margin:18px 0 0">Seen on 30 December 2026 in a browser set to light mode. The fonts and the darkness of each page were measured. The main colour, the labels and the two-colour titles were checked by eye. Five sites were still loading, down or too plain to measure their buttons. The other 24 tools have only a store, download or code page, or no page that worked.</p>
+</section>
+
 <section><div class="t"><h2>One-offs</h2><p>These 14 tools have no equivalent in the sub. Most are small and do one thing.</p></div><div class="apart" id="only"></div></section>
 
 <footer class="soft"><div class="t"><h2>Method</h2>
@@ -329,6 +364,135 @@ else if(b.dataset.k){const far=!b.closest('header');if(far)sel=null;choose(b.dat
 $('#find').addEventListener('input',(e)=>{q=e.target.value.trim().toLowerCase();sel=null;rate=null;const m=q?T.filter((t)=>(t.n+' '+t.w+' '+gn.get(t.g)).toLowerCase().includes(q)):[];info();if(q)$('#info .body').innerHTML=m.length?`<div class="box"><p>${m.length} found</p>${pick(m.slice(0,8).map((t)=>t.k))}${m.length>8?'<p class="m">The rest are highlighted in the chart.</p>':''}</div>`:'<div class="box"><p>Nothing matches that. Try a shorter word.</p></div>';paint();});
 const dress=(l)=>{document.documentElement.dataset.look=l;$('#pic').innerHTML=['V','U','D'].map(big).join('');info();};
 dress('card');group();paint();
+/* ===== Style section ===== */
+{
+/* tool, background (d dark, l light, m half and half), main colour, kind of title font, title font, text font, background hex, main colour hex, site, main button (r rounded, s square, p pill, n none seen, empty not checked), its corner size in pixels, small label above the title, title in two colours */
+const LOOKS=[["setbinder","m","blue","sans","Work Sans","Work Sans","fefefe","0092b8","https://setbinder.com/sets","r",8,0,0],
+["binderkeep","d","blue","sans","Figtree","Figtree","0f1217","5b8cff","https://binderkeep.app/","s",2,0,0],
+["packtutor","d","purple","sans","system","system","3e34a3","5a45d0","https://packtutor.app/","p",99,1,1],
+["sleeve","l","green","sans","Inter","Inter","fafbf6","0a5544","https://sleeve.gg/","r",12,1,0],
+["jankdb","d","gold","novelty","Bangers","Outfit","0e051f","f0a500","https://www.jankdb.com/","p",99,1,1],
+["mtgburrow","l","green","serif","Bitter","system","f1ece6","3e6f4f","https://mtgburrow.com","r",8,0,0],
+["manadork","d","blue","serif","Noto Serif","Inter","0f1117","38bdf8","https://www.manadork.io/","r",10,0,0],
+["mtgdeckbrew","l","purple","serif","Playfair Display","IBM Plex Sans","fdfdfd","5b3fa0","https://mtgdeckbrew.com/","r",4,0,0],
+["builtfrombulk","l","blue","serif","Fraunces","Plus Jakarta Sans","f7f4e8","12243a","https://builtfrombulk.com","r",5,1,0],
+["spellchasm","l","red","serif","Cormorant Garamond","Alegreya Sans","ede0cd","633636","https://www.spellchasm.com/","r",8,0,1],
+["mtgagents","d","green","novelty","JetBrains Mono","JetBrains Mono","17170f","22a565","https://mtg-agents.com/","s",0,1,1],
+["tcglightning","d","red","sans","Hanken Grotesk","Hanken Grotesk","111115","e8152a","https://tcg-lightning.com/","s",0,0,0],
+["brewnight","m","neutral","sans","Archivo Black","Geist","040e21","","https://brewnight.app/","r",8,1,0],
+["edhspace","d","green","sans","system","Inter","262821","a6e22e","https://edhspace.com/","r",4,0,0],
+["zwipe","d","neutral","novelty","JetBrains Mono","JetBrains Mono","282828","","https://zwipe.net","n",0,0,0],
+["decktech","d","gold","sans","Outfit","Inter","0c0c0c","e5c15a","https://decktech.gg/","r",8,0,0],
+["manabrew","d","orange","sans","Alegreya Sans","Source Sans 3","211a1a","e8895a","https://play.manabrew.app/play","",0,0,0],
+["cauldronsim","d","gold","sans","system","system","0f1015","c8a24a","https://cauldron-sim.com/","r",8,0,0],
+["landside","d","green","serif","Instrument Serif","DM Sans","0f1510","c2ee9b","https://landslidemtg.com/playtest","r",7,1,1],
+["stackweaver","d","gold","serif","Cinzel","Alegreya Sans","0b0f1a","d4a54a","https://stackweaver.xyz/","r",5,1,0],
+["mtgt3","d","gold","sans","system","system","1a1a1a","e0b84a","https://mtgt3.com/","",0,0,0],
+["pentatable","d","gold","sans","Sora","Inter","0d1019","f5dc9a","https://pentatable.vercel.app","",0,0,0],
+["nullpriority","d","gold","serif","Georgia","system","0c1619","edc88b","https://nullpriority.com/","r",8,0,0],
+["ironsmith","d","gold","sans","Rajdhani","Rajdhani","0e0e0c","d9b04a","https://chiplis.com/ironsmith/","",0,0,0],
+["manafold","d","green","sans","Space Grotesk","Instrument Sans","0b0c0e","c6f24e","https://www.manafold.dev/download","s",2,1,1],
+["trolleri","l","gold","sans","Inter","Inter","fcfcfc","f2c21a","https://trollerimtg.com/","p",99,0,0],
+["edhsynergy","d","purple","serif","Cormorant Garamond","Inter","050310","a855f7","https://edhsynergy.info/","r",6,1,1],
+["affinity","d","orange","sans","Spline Sans","Spline Sans","101115","c0512c","https://affinity-mtg.com/","r",12,1,1],
+["manytcg","d","purple","sans","Barlow Condensed","Inter","2c2b2e","6a5ae8","https://manytcg.com/","s",0,1,1],
+["tcghawk","l","gold","serif","Georgia","Nunito","f3f4f5","e6b325","https://tcghawk.com","s",3,0,0],
+["mydecklist","d","blue","sans","Inter","Inter","171719","1a6bb5","https://mydecklist.app/","r",8,1,1],
+["cardexplorer","d","gold","serif","Georgia","system","171923","d9a13a","https://mtg-card-explorer.pages.dev/","n",0,1,0],
+["burrow","d","neutral","serif","Spectral","system","0a0b0f","","https://burrow-mtg.base44.app/discover","p",99,0,0],
+["manaweft","d","green","sans","Space Grotesk","Space Grotesk","171717","c8ff00","https://manaweft.com/","s",0,0,1],
+["leylines","d","orange","serif","Fraunces","Inter","101b21","ff7a1a","https://leylines.cards","r",8,0,0],
+["hiddencards","d","green","serif","Georgia","system","10181f","96e3c5","https://apajon.github.io/MTGA-Hidden-Cards/","r",9,0,0],
+["deckanalyzer","d","gold","serif","Alegreya SC","Atkinson Hyperlegible","2c231e","d4b15f","https://cmce.oneapp.dev/","r",8,0,0],
+["wsic","d","neutral","sans","Familjen Grotesk","Familjen Grotesk","22363c","","https://wsic.oneapp.dev/","r",4,0,0],
+["deckcheck","d","green","sans","Figtree","Figtree","353541","00ffb2","https://deckcheck.co/","r",8,0,1],
+["rhystictutor","d","neutral","serif","IM Fell English","system","121619","","https://rhystictutor.com/","r",8,0,0],
+["eorf","d","gold","sans","Bricolage Grotesque","system","121418","e9c46a","https://eorf.oneapp.dev/","r",10,0,1],
+["podbalance","d","green","sans","Space Grotesk","DM Sans","0c1623","26d4bf","https://podbalance.gg/","r",12,1,1],
+["cutcourt","d","orange","sans","Fira Sans Condensed","Fira Sans","12171b","d63b04","https://cutcourt.pages.dev/","p",99,0,0],
+["commandsync","d","red","serif","Cinzel","Plus Jakarta Sans","060605","c0183f","https://umbrus.github.io/Commander-life-tracker/index.html","r",12,1,0],
+["commandtax","m","blue","serif","Grenze Gotisch","Faustina","161922","3a8fd8","https://commandtax.life/play","s",0,0,0],
+["podkins","d","gold","novelty","Lilita One","Nunito","211149","f7c33a","https://podkins.belcoth.sg/","r",22,1,1],
+["nexus","d","purple","sans","Plus Jakarta Sans","Plus Jakarta Sans","151618","862e9c","https://play.edh-nexus.app/try","r",8,0,0],
+["cauldronprinter","l","neutral","serif","Times New Roman","Times New Roman","c0c0c0","","https://cauldrontokenprinter.com/","",0,0,0],
+["magicleague","d","gold","sans","Space Grotesk","Hanken Grotesk","0c1222","f59e0b","https://magicleague.app/","r",12,1,1],
+["mtgradar","d","orange","sans","Plus Jakarta Sans","Plus Jakarta Sans","171717","ff8a2a","https://mtgradar.app/","r",12,1,1],
+["podshuffler","l","red","sans","Barlow Condensed","Barlow","f5f2f3","7a1d38","https://podshuffler.oneapp.dev/","r",10,0,0],
+["mtgsl","l","purple","sans","Mulish","Mulish","d7e9fb","4f46e5","https://mtgsl.cloud/","r",8,0,0],
+["edhtally","d","purple","serif","Cinzel","Inter","282a36","bd93f9","https://edhtally.com/","r",10,0,0],
+["manacart","d","green","serif","Georgia","Inter","051a21","63d8bf","https://manacartmagic.com/","p",99,1,0],
+["cardtraderdeals","l","blue","sans","system","system","f4f5f7","1a66d0","https://www.cardtraderdeals.com","s",0,0,0],
+["arcanumvault","d","gold","serif","Cormorant Garamond","Manrope","0e0e0d","d4af37","https://thearcanumvault.co/","r",12,1,1],
+["cardkaki","d","gold","sans","system","system","0b0f18","f59e0b","https://cardkaki.net","p",99,0,1],
+["tcgpredictions","m","green","sans","system","system","f5f6f8","133c3d","https://tcgpredictions.com","r",7,0,0],
+["bulkpicker","l","neutral","sans","Bebas Neue","Inter","f2f1f5","","https://peltzel.dev/mtgbulkpicker","p",99,0,0],
+["tapps","l","gold","sans","Inter","Inter","fdfefe","e0b03a","https://tappstracker.com/demo/","r",8,0,0],
+["matchcompanion","d","gold","sans","Inter","Inter","0c0d10","e0b95f","https://mtg-match-companion.pages.dev/","n",0,0,0],
+["taplens","d","green","sans","Bricolage Grotesque","Hanken Grotesk","07080c","5ff0ae","https://taplens.it/","p",99,1,1],
+["spellsage","d","purple","sans","system","system","16012c","6b46c1","https://spellsage.app/","r",8,0,0],
+["isitagc","d","gold","serif","Cinzel","Inter","161616","f0a020","https://isitagc.oneapp.dev/","r",8,0,0],
+["rulebook","m","gold","serif","Source Serif 4","Source Sans 3","fcfcf8","d9a441","https://mtg.slashdev.space/","n",0,1,0],
+["cartonews","l","purple","serif","Fraunces","Public Sans","ffffff","534ab7","https://carto.news/","r",10,1,0],
+["vdeckbox","d","purple","sans","Bricolage Grotesque","Source Sans 3","1a2a26","b8a6f2","https://virtualdeckbox.oneapp.dev/","r",8,0,0],
+["sworn","d","gold","serif","Cinzel","Inter","0b0b0d","d9b46a","https://swornmtg.com/","n",0,0,0],
+["summonink","d","gold","serif","Grenze","Grenze","121212","e9c54b","https://summonink.com/","r",4,1,1],
+["mtgharmony","d","purple","sans","Public Sans","Public Sans","18181b","e05cf0","https://mtg-harmony.com/","r",6,0,0],
+["dailypack","d","gold","sans","Inter","Space Grotesk","07060c","ffc83d","https://dailypack.gg/","r",16,1,0],
+["cards1000","l","green","sans","system","system","f5f6fa","75986e","https://bean-ie.github.io/1000cards/","r",6,0,0],
+["packone","l","blue","sans","Barlow Condensed","Source Sans 3","f6f8fa","1e4d7a","https://packone.pro/go/mtgtools/","s",3,0,0],
+["bracketgathering","l","orange","novelty","Pixelify Sans","Pixelify Sans","eacea5","a8622c","https://bracketthegathering.com/","s",0,0,1],
+["redactit","l","red","sans","Impact","system","fefefe","ac2016","https://redactit.club/","s",0,0,0],
+["carts","l","red","novelty","Permanent Marker","Barlow Condensed","eee9dc","c4202b","https://carts.day/","s",0,0,0],
+["deckdeduction","d","gold","serif","Georgia","system","0d1725","f7ce84","https://peltzel.dev/cardlake/guess-the-deck/daily","r",9,0,0],
+["polyglot","d","green","sans","Chakra Petch","Inter","05070f","54e6c8","https://polyglot-sleeves-tcg.vercel.app/","r",12,1,1],
+["mtglabels","l","gold","serif","EB Garamond","system","fefefd","d4af37","https://mtg-labels.vercel.app/","r",8,0,0],
+["veiled","d","gold","serif","Georgia","Inter","0f0e18","e0a84a","https://playveiled.vercel.app/","r",12,0,1],
+["focuspocus","l","gold","sans","Bricolage Grotesque","Figtree","f7f6fb","c08a10","https://focuspocus.oneapp.dev/","p",99,0,0]];
+const DEV='system',SY='system-ui',one='Bangers,Archivo Black,Instrument Serif,IM Fell English,Lilita One,Bebas Neue,Permanent Marker'.split(','),local=[DEV,'Georgia','Impact','Times New Roman'];
+const fam=(f)=>f===DEV?SY:`'${f}'`,say=(f)=>f===DEV?'the device’s own font':f;
+const CO={gold:'Gold or yellow',green:'Green or turquoise',purple:'Purple',blue:'Blue',neutral:'No main colour',red:'Red',orange:'Orange'},BG={d:'Dark',l:'Light',m:'Half and half'};
+const lum=(h)=>[0,2,4].map((i)=>parseInt(h.slice(i,i+2),16)/255).map((v)=>v<=.03928?v/12.92:((v+.055)/1.055)**2.4).reduce((s,v,i)=>s+v*[.2126,.7152,.0722][i],0);
+const L=LOOKS.map(([k,m,c,t,h,b,bg,a,u,s,q,la,tw])=>({k,m,c,t,h,b,bg,a,u,s,q,la,tw,n:by.get(k).n,i:lum(bg)>.3?'#17120f':'#fbf6ea'})),lk=new Map(L.map((x)=>[x.k,x]));
+const same=(x,y)=>x!==y&&x.m===y.m&&x.c===y.c&&x.h===y.h&&x.b===y.b,near=(x,y)=>x!==y&&x.m===y.m&&x.c===y.c&&x.t===y.t;
+const vars=(x)=>`--b:#${x.bg};--i:${x.i};${x.a?`--p:#${x.a};`:''}--f:${fam(x.h)};--g:${fam(x.b)};--w:${one.includes(x.h)?400:700};--q:${x.q}px;--o:${lum(x.a||(x.i==='#17120f'?'17120f':'fbf6ea'))>.3?'#17120f':'#fbf6ea'};--qs:${{r:'4px',p:'9px'}[x.s]||'0'}`;
+const tally=(f)=>{const m=new Map();L.forEach((x)=>{const v=x[f];m.set(v,(m.get(v)||0)+1);});return m;};
+const byFont=(f)=>{const m=tally(f),big=[...m].filter((e)=>e[1]>=4).sort((a,b)=>b[1]-a[1]||(a[0]<b[0]?-1:1));return[...big.map(([v])=>[v===DEV?'Device default':v,L.filter((x)=>x[f]===v)]),['Used by two or three',L.filter((x)=>m.get(x[f])>1&&m.get(x[f])<4).sort((a,b)=>a[f]<b[f]?-1:1)],['Used once',L.filter((x)=>m.get(x[f])===1)]];};
+const twins=()=>{const seen=new Set(),out=[];L.forEach((x)=>{if(seen.has(x))return;const g=L.filter((y)=>y===x||same(x,y));if(g.length>1){g.forEach((y)=>seen.add(y));out.push([(x.h===DEV?'Default':x.h)+', '+CO[x.c].toLowerCase().split(' or ')[0],g]);}});const rest=L.filter((x)=>!seen.has(x)),sim=rest.filter((x)=>L.some((y)=>near(x,y)));
+const key=(x)=>x.m+x.c+x.t;return[...out,['Similar',sim.sort((a,b)=>key(a)<key(b)?-1:1)],['No match',rest.filter((x)=>!sim.includes(x))]];};
+const parts=(x)=>(x.m==='d')+x.la+x.tw+(x.s==='r'||x.s==='p'),SHAPE={r:'Rounded',s:'Square',p:'Pill',n:'No clear button','':'Not checked'};
+const SORT={
+ c:['Colour',()=>Object.keys(CO).map((c)=>[CO[c],L.filter((x)=>x.c===c).sort((a,b)=>a.m<b.m?-1:1)]).sort((a,b)=>b[1].length-a[1].length),'Gold or yellow is the most common main colour, on 28 of the 81. On 22 of those the page is also dark, which makes dark and gold the most common look here.'],
+ m:['Background',()=>['d','l','m'].map((m)=>[BG[m],L.filter((x)=>x.m===m).sort((a,b)=>a.c<b.c?-1:1)]),'55 of the 81 open on a dark page, even when the visitor’s device is set to light.'],
+ h:['Title font',()=>byFont('h'),'Titles vary the most. There are 43 choices, and 31 of them appear on one tool only.'],
+ b:['Text font',()=>byFont('b'),'Inter and the device’s own font cover the text of 37 of the 81 tools.'],
+ w:['Lookalikes',twins,'12 tools match another one on background, main colour and both fonts. They are in the five small piles. Another 49 share the background, the main colour and the kind of title font. Tools that do the same job are no more likely to look alike.'],
+ q:['Buttons',()=>['r','s','p','n',''].map((s)=>[SHAPE[s],L.filter((x)=>x.s===s).sort((a,b)=>a.q-b.q)]),'I could measure the main button on 71 sites. On 48 of them its corners are slightly rounded, most often by 8 pixels. Only 13 are square.'],
+ r:['Recipe',()=>[4,3,2,1,0].map((n)=>[['None of it','One part','Two parts','Three parts','All four parts'][n],L.filter((x)=>x.s&&parts(x)===n)]).concat([['Not checked',L.filter((x)=>!x.s)]]),'14 sites follow the same recipe: a dark page, a small label above the title, part of the title in a second colour, and a rounded button.']};
+const felt=$('#felt'),mat=$('#mat'),calm=matchMedia('(prefers-reduced-motion:reduce)'),els=new Map(L.map((x)=>{const e=document.createElement('button');e.className='sc';e.dataset.look=x.k;e.style.cssText=vars(x);e.setAttribute('aria-label',x.n);e.innerHTML=`<b><span>${esc(x.n)}</span><i class="pip"></i></b><em>Aa</em><u>${esc(x.h===DEV?'Device default':x.h)}</u>${'rsp'.includes(x.s)&&x.s?'<s></s>':''}`;return[x.k,e];}));
+let how='c',cur=null;
+$('#sorts').innerHTML=Object.entries(SORT).map(([k,v])=>`<button data-sort="${k}" aria-pressed="false">${v[0]}</button>`).join('');
+const fly=(from)=>{if(calm.matches)return;let n=0;els.forEach((e,k)=>{const a=from(e,k);if(!a)return;const b=e.getBoundingClientRect(),dx=a.x-b.x,dy=a.y-b.y;if(Math.abs(dx)+Math.abs(dy)<2)return;e.animate([{transform:`translate(${dx}px,${dy}px) rotate(${a.r||0}deg)`},{transform:'none'}],{duration:520,delay:(n++)*5,easing:'cubic-bezier(.25,.9,.3,1.06)',fill:'backwards'});});};
+const lay=(move)=>{const was=move&&new Map([...els].map(([k,e])=>[k,e.getBoundingClientRect()]));
+felt.textContent='';SORT[how][1]().forEach(([t,xs])=>{if(!xs.length)return;const s=document.createElement('div');s.className='stack';s.style.setProperty('--n',Math.ceil(xs.length/10));s.innerHTML=`<h3><span>${esc(t)} <i>${xs.length}</i></span></h3><div class="cols"></div>`;for(let i=0;i<xs.length;i+=10){const c=document.createElement('div');c.className='col';xs.slice(i,i+10).forEach((x)=>c.append(els.get(x.k)));s.lastChild.append(c);}felt.append(s);});
+$('#result').textContent=SORT[how][2];felt.classList.toggle('btn',how==='q');document.querySelectorAll('#sorts button').forEach((b)=>b.setAttribute('aria-pressed',b.dataset.sort===how));if(move)fly((e,k)=>was.get(k));};
+const sheet=(q)=>{const l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?'+q+'&display=swap';document.head.append(l);},got=new Set(),plus=(f)=>'family='+f.replaceAll(' ','+');
+const load=(f)=>{if(local.includes(f)||got.has(f))return;got.add(f);sheet(plus(f));};
+const go=(xs)=>`<div class="links">${xs.map((x)=>`<button data-look="${x.k}">${esc(x.n)}</button>`).join('')}</div>`;
+const show=()=>{const x=lk.get(cur);mat.classList.toggle('picked',!!x);els.forEach((e,k)=>{const y=lk.get(k);e.classList.toggle('on',y===x);e.classList.toggle('same',!!x&&same(x,y));e.classList.toggle('near',!!x&&near(x,y));});
+if(x){load(x.b);const s=L.filter((y)=>same(x,y)),r=L.filter((y)=>near(x,y)&&!same(x,y));
+$('#look').innerHTML=`<button class="shut" data-shut>Close <span aria-hidden="true">×</span></button><div class="bigc" style="${vars(x)}"><h3>${esc(x.n)} <i class="pip"></i></h3><div class="art" aria-hidden="true">Aa</div><p class="type">${BG[x.m]} page, ${CO[x.c].toLowerCase()}</p><p>${esc(by.get(x.k).w)}</p><p>${x.h===x.b?`Titles and text in ${esc(say(x.h))}.`:`Titles in ${esc(say(x.h))}, text in ${esc(say(x.b))}.`}</p>${x.s&&x.s!=='n'?`<p class="but"><span>Button</span> ${x.s==='p'?'Fully round ends':x.q?`Corners of ${x.q} px`:'Square corners'}</p>`:''}${x.la||x.tw?`<p>${[x.la?'Small label above the title':'',x.tw?(x.la?'title':'Title')+' in two colours':''].filter(Boolean).join(', ')}.</p>`:''}${s.length?`<p><b>Almost the same look</b></p>${go(s)}`:''}${r.length?`<p><b>Similar look</b></p>${go(r.slice(0,4))}`:''}${s.length+r.length?'':'<p><b>No other tool looks like this one.</b></p>'}<a href="${esc(x.u)}" target="_blank" rel="noopener" style="color:inherit">Open the site</a></div>`;}
+else $('#look').innerHTML=`<h3>Up close</h3><p>Tap a card to see it large. The cards that look like it stay lit. You could start with one of these.</p>${go(['sworn','cauldronprinter','podkins','commandtax'].map((k)=>lk.get(k)))}`;$('#look').scrollTop=0;};
+$('#style').addEventListener('click',(e)=>{const b=e.target.closest('button');if(!b){if(cur&&!e.target.closest('#look')){cur=null;show();}return;}
+if(b.dataset.sort){how=b.dataset.sort;cur=null;show();lay(true);}
+else if('shut' in b.dataset){const c=els.get(cur);cur=null;show();c.focus({preventScroll:true});}
+else if(b.dataset.look){const k=b.dataset.look;cur=cur===k?null:k;show();const c=els.get(k);if(cur&&!b.classList.contains('sc'))c.focus({preventScroll:true});if(cur)c.scrollIntoView({block:innerWidth<=900?'start':'nearest',behavior:calm.matches?'auto':'smooth'});}});
+document.addEventListener('keydown',(e)=>{if(e.key==='Escape'&&cur){cur=null;show();}});
+lay();show();
+/* the title fonts load only when the visitor gets near, and only the letters in the names */
+const near1=new IntersectionObserver((s)=>{if(!s.some((x)=>x.isIntersecting))return;near1.disconnect();const f=[...new Set(L.map((x)=>x.h))].filter((x)=>!local.includes(x)),abc=[...new Set(L.map((x)=>x.n+(local.includes(x.h)?'':x.h)).join('')+'Aa')].sort().join('');sheet(f.map((x)=>plus(x)+(one.includes(x)?'':':wght@700')).join('&')+'&text='+encodeURIComponent(abc));},{rootMargin:'900px'});near1.observe($('#style'));
+/* the cards deal themselves into piles the first time they come into view */
+const deal=new IntersectionObserver((s)=>{if(!s.some((x)=>x.isIntersecting))return;deal.disconnect();const r=felt.getBoundingClientRect();fly(()=>({x:r.x+Math.random()*(r.width-124),y:r.y+Math.random()*Math.min(r.height-156,innerHeight*.7),r:Math.random()*50-25}));},{threshold:.12});deal.observe(felt);
+}
 }
 </script>
 </body></html>
