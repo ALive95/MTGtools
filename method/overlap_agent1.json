@@ -1,0 +1,941 @@
+[
+ {
+  "key": "cardexplorer",
+  "rating": "D",
+  "twin": [
+   "burrow",
+   "itutorfor",
+   "leylines"
+  ],
+  "reason": "General card search and browsing; collection filter and login-free use are extras."
+ },
+ {
+  "key": "itutorfor",
+  "rating": "D",
+  "twin": [
+   "burrow",
+   "cardexplorer"
+  ],
+  "reason": "Search, swipe and save to lists; mobile platform, ads and UB hiding add little functionally."
+ },
+ {
+  "key": "manaweft",
+  "rating": "V",
+  "twin": [
+   "dailyart",
+   "burrow"
+  ],
+  "reason": "Semantic and image-similarity search over artwork, finding paintings by how they look."
+ },
+ {
+  "key": "managraph",
+  "rating": "D",
+  "twin": [
+   "leylines"
+  ],
+  "reason": "Same similar-function card finding; differs mainly by rules-compiled engine and map view."
+ },
+ {
+  "key": "leylines",
+  "rating": "D",
+  "twin": [
+   "affinity",
+   "managraph",
+   "burrow"
+  ],
+  "reason": "Tag-based synergy discovery and deck analysis; same job, different tagging implementation."
+ },
+ {
+  "key": "burrow",
+  "rating": "D",
+  "twin": [
+   "cardexplorer",
+   "leylines",
+   "itutorfor"
+  ],
+  "reason": "Plain-English card discovery already offered elsewhere; differences are navigation and look."
+ },
+ {
+  "key": "dailyart",
+  "rating": "V",
+  "twin": [
+   "manaweft"
+  ],
+  "reason": "Home-screen widget delivers new art daily, unlike browse-only art search."
+ },
+ {
+  "key": "hiddencards",
+  "rating": "U",
+  "twin": [],
+  "reason": "Only catalogue of Arena cards that in-game filters hide."
+ },
+ {
+  "key": "vdeckbox",
+  "rating": "D",
+  "twin": [
+   "decks32"
+  ],
+  "reason": "Organises your decks to pick one; deck photos are cosmetic."
+ },
+ {
+  "key": "sworn",
+  "rating": "V",
+  "twin": [
+   "rhystictutor",
+   "affinity",
+   "brewnight"
+  ],
+  "reason": "Swipe-based commander choosing that learns taste, rather than search filters."
+ },
+ {
+  "key": "deckanalyzer",
+  "rating": "D",
+  "twin": [
+   "wsic",
+   "leylines",
+   "deckcheck"
+  ],
+  "reason": "Mana and role-count advice exists elsewhere; Karsten basis is implementation."
+ },
+ {
+  "key": "wsic",
+  "rating": "D",
+  "twin": [
+   "deckcheck",
+   "mtgagents",
+   "deckanalyzer"
+  ],
+  "reason": "Cut recommendations offered by several tools; only the underlying math differs."
+ },
+ {
+  "key": "eorf",
+  "rating": "V",
+  "twin": [
+   "leylines",
+   "deckanalyzer"
+  ],
+  "reason": "You hand-classify each card as enabler or finisher instead of automated role detection."
+ },
+ {
+  "key": "podbalance",
+  "rating": "V",
+  "twin": [
+   "deckcheck",
+   "mtgradar"
+  ],
+  "reason": "Compares a whole pod's decks against a pre-game agreement, not one deck."
+ },
+ {
+  "key": "deckcheck",
+  "rating": "D",
+  "twin": [
+   "rhystictutor",
+   "tcgpredictions",
+   "podbalance"
+  ],
+  "reason": "Bracket rating exists elsewhere; differences are AI accuracy claims and extra tools."
+ },
+ {
+  "key": "rhystictutor",
+  "rating": "D",
+  "twin": [
+   "deckcheck",
+   "affinity"
+  ],
+  "reason": "Bracket calculator plus aggregated extras; nothing functionally new in the main job."
+ },
+ {
+  "key": "cutcourt",
+  "rating": "V",
+  "twin": [
+   "deckcheck",
+   "wsic"
+  ],
+  "reason": "You decide final cuts through pairwise matchups; others recommend them for you."
+ },
+ {
+  "key": "focuspocus",
+  "rating": "U",
+  "twin": [],
+  "reason": "Only tool estimating seat-and-commander advantage within a specific pod."
+ },
+ {
+  "key": "veiled",
+  "rating": "V",
+  "twin": [
+   "decks32",
+   "cauldronprinter"
+  ],
+  "reason": "Deals Usurper and Werewolf roles to each phone, variants others lack."
+ },
+ {
+  "key": "isitagc",
+  "rating": "V",
+  "twin": [
+   "deckcheck",
+   "podbalance"
+  ],
+  "reason": "One-card Game Changer answer, unlike whole-deck bracket checkers."
+ },
+ {
+  "key": "spellsage",
+  "rating": "D",
+  "twin": [
+   "mtgagents",
+   "rhystictutor",
+   "deckcheck"
+  ],
+  "reason": "AI rules Q&A offered elsewhere; differs by model and no sign-up."
+ },
+ {
+  "key": "rulebook",
+  "rating": "V",
+  "twin": [
+   "spellsage",
+   "cardexplorer"
+  ],
+  "reason": "Shows only official rules text relevant to cards, with no AI interpretation."
+ },
+ {
+  "key": "podshuffler",
+  "rating": "V",
+  "twin": [
+   "mtgsl",
+   "mtgradar"
+  ],
+  "reason": "Schedules rounds until everyone has shared a table, without league accounts."
+ },
+ {
+  "key": "magicleague",
+  "rating": "D",
+  "twin": [
+   "edhsynergy",
+   "mtgsl",
+   "nexus"
+  ],
+  "reason": "Playgroup league with results and standings, available elsewhere."
+ },
+ {
+  "key": "roundtale",
+  "rating": "D",
+  "twin": [
+   "nexus",
+   "edhtally",
+   "decks32"
+  ],
+  "reason": "Life counter with shared pod history, same as several trackers."
+ },
+ {
+  "key": "mtgsl",
+  "rating": "V",
+  "twin": [
+   "magicleague",
+   "edhsynergy"
+  ],
+  "reason": "Asynchronous sealed leagues with pool tracking and booster add-ons."
+ },
+ {
+  "key": "edhtally",
+  "rating": "V",
+  "twin": [
+   "nexus",
+   "roundtale"
+  ],
+  "reason": "Event-level stats answer retaliation and targeting questions other trackers do not."
+ },
+ {
+  "key": "mtgradar",
+  "rating": "D",
+  "twin": [
+   "tcghawk",
+   "mydecklist"
+  ],
+  "reason": "Finding nearby players and events is also TCG Hawk's job."
+ },
+ {
+  "key": "commandsync",
+  "rating": "D",
+  "twin": [
+   "commandtax",
+   "nexus",
+   "packtutor"
+  ],
+  "reason": "Synced multi-phone life tracking with stats is widely duplicated."
+ },
+ {
+  "key": "commandtax",
+  "rating": "D",
+  "twin": [
+   "commandsync",
+   "nexus"
+  ],
+  "reason": "Phone-synced life counter; mixed tablet and phone use is minor."
+ },
+ {
+  "key": "nexus",
+  "rating": "V",
+  "twin": [
+   "edhtally",
+   "commandsync",
+   "edhsynergy"
+  ],
+  "reason": "Separate skill ratings for pilot, commander and deck."
+ },
+ {
+  "key": "podkins",
+  "rating": "D",
+  "twin": [
+   "commandtax",
+   "scorwell"
+  ],
+  "reason": "Ordinary life counter; monsters are cosmetic."
+ },
+ {
+  "key": "cauldronprinter",
+  "rating": "V",
+  "twin": [
+   "summonink",
+   "commandsync"
+  ],
+  "reason": "Life counter that prints requested tokens physically on a thermal printer."
+ },
+ {
+  "key": "cathy",
+  "rating": "V",
+  "twin": [
+   "commandsync",
+   "packtutor"
+  ],
+  "reason": "Adds reminders for your own cards' triggers to table tracking."
+ },
+ {
+  "key": "scorwell",
+  "rating": "D",
+  "twin": [
+   "roundtale",
+   "podkins",
+   "nexus"
+  ],
+  "reason": "Scorekeeper with history; the match graph is a presentation extra."
+ },
+ {
+  "key": "setbinder",
+  "rating": "V",
+  "twin": [
+   "mtgvault",
+   "binderkeep"
+  ],
+  "reason": "Built around set and artist completion with physical binder layouts."
+ },
+ {
+  "key": "mtgcollector",
+  "rating": "D",
+  "twin": [
+   "hernanscanner",
+   "packtutor",
+   "moxen"
+  ],
+  "reason": "Scan, catalogue and price cards like many others."
+ },
+ {
+  "key": "arcanavault",
+  "rating": "V",
+  "twin": [
+   "manadork",
+   "packtutor",
+   "edhere"
+  ],
+  "reason": "Builds sealed decks from your scanned pool with suggested swaps."
+ },
+ {
+  "key": "moxen",
+  "rating": "D",
+  "twin": [
+   "packtutor",
+   "hernanscanner",
+   "mtgcollector"
+  ],
+  "reason": "Standard scan, deck and value app on iOS."
+ },
+ {
+  "key": "manaledger",
+  "rating": "D",
+  "twin": [
+   "mtgvault",
+   "manateca",
+   "binderkeep"
+  ],
+  "reason": "Offline collection tracker with no stated functional difference."
+ },
+ {
+  "key": "mtgburrow",
+  "rating": "V",
+  "twin": [
+   "edhsynergy",
+   "tcghawk"
+  ],
+  "reason": "Paste a decklist and see which friends own each card."
+ },
+ {
+  "key": "manateca",
+  "rating": "D",
+  "twin": [
+   "binderkeep",
+   "mtgvault"
+  ],
+  "reason": "Inventory with locations and deck comparison, duplicated by others."
+ },
+ {
+  "key": "mtgvault",
+  "rating": "D",
+  "twin": [
+   "binderkeep",
+   "manateca"
+  ],
+  "reason": "Local collection with storage locations; open source and privacy only."
+ },
+ {
+  "key": "binderkeep",
+  "rating": "D",
+  "twin": [
+   "manateca",
+   "mtgvault",
+   "hernanscanner"
+  ],
+  "reason": "Scanner collection with locations; sync and platforms are not new functions."
+ },
+ {
+  "key": "packtutor",
+  "rating": "D",
+  "twin": [
+   "hernanscanner",
+   "moxen",
+   "manafold"
+  ],
+  "reason": "Scanner collection app; accuracy claims and many extras."
+ },
+ {
+  "key": "cardomancy",
+  "rating": "D",
+  "twin": [
+   "hernanscanner",
+   "sleeve",
+   "packtutor"
+  ],
+  "reason": "Scanner, values and decks; per-copy photos are a side feature."
+ },
+ {
+  "key": "sleeve",
+  "rating": "D",
+  "twin": [
+   "packtutor",
+   "mtgcollector",
+   "arcanumvault"
+  ],
+  "reason": "Cost-versus-value tracking also appears in other collection apps."
+ },
+ {
+  "key": "hernanscanner",
+  "rating": "D",
+  "twin": [
+   "packtutor",
+   "moxen",
+   "mtgcollector"
+  ],
+  "reason": "Scanning collection app; difference is printing accuracy claim."
+ },
+ {
+  "key": "jankdb",
+  "rating": "D",
+  "twin": [
+   "tcghawk",
+   "mtgvault",
+   "trolleri"
+  ],
+  "reason": "Free collection and deck site; no new function."
+ },
+ {
+  "key": "lairalert",
+  "rating": "U",
+  "twin": [],
+  "reason": "Only Secret Lair sale notification app."
+ },
+ {
+  "key": "cardtraderdeals",
+  "rating": "V",
+  "twin": [
+   "cardkaki",
+   "manacart"
+  ],
+  "reason": "Automatically surfaces below-average listings instead of pricing a list you supply."
+ },
+ {
+  "key": "manacart",
+  "rating": "D",
+  "twin": [
+   "cardkaki",
+   "rhystictutor",
+   "tcgpredictions"
+  ],
+  "reason": "Cross-store list pricing exists elsewhere; editing and suggestions are extras."
+ },
+ {
+  "key": "arcanumvault",
+  "rating": "V",
+  "twin": [
+   "sleeve",
+   "rhystictutor"
+  ],
+  "reason": "Trader analytics: market depth, liquidity, grading return and tax reports."
+ },
+ {
+  "key": "bulkpicker",
+  "rating": "U",
+  "twin": [],
+  "reason": "Only visual pick-list for pulling valuable cards from bulk."
+ },
+ {
+  "key": "cardkaki",
+  "rating": "V",
+  "twin": [
+   "manacart"
+  ],
+  "reason": "Covers Singapore local stores and optimises delivery, unreachable through other tools."
+ },
+ {
+  "key": "tcgpredictions",
+  "rating": "V",
+  "twin": [
+   "mtgdeckbrew",
+   "dailypack"
+  ],
+  "reason": "Outcome probabilities and cheapest mix of packs, boxes and singles."
+ },
+ {
+  "key": "manadork",
+  "rating": "D",
+  "twin": [
+   "edhspace",
+   "affinity",
+   "mtgagents"
+  ],
+  "reason": "Deck builder with synergy suggestions and many extras, all duplicated."
+ },
+ {
+  "key": "mtgdeckbrew",
+  "rating": "D",
+  "twin": [
+   "rhystictutor",
+   "builtfrombulk"
+  ],
+  "reason": "Matching decks to owned cards exists elsewhere; deck source differs."
+ },
+ {
+  "key": "edhspace",
+  "rating": "D",
+  "twin": [
+   "manadork",
+   "tcglightning",
+   "decktech"
+  ],
+  "reason": "Deck builder; versioning, extensions and MCP are added features."
+ },
+ {
+  "key": "builtfrombulk",
+  "rating": "D",
+  "twin": [
+   "spellchasm",
+   "mtgagents"
+  ],
+  "reason": "Builds decks from your collection, as others do; engine differs."
+ },
+ {
+  "key": "spellchasm",
+  "rating": "D",
+  "twin": [
+   "builtfrombulk",
+   "mtgagents"
+  ],
+  "reason": "Collection-based commander building, duplicated; free price only."
+ },
+ {
+  "key": "zwipe",
+  "rating": "V",
+  "twin": [
+   "brewnight",
+   "spellchasm"
+  ],
+  "reason": "Builds by accepting or skipping cards served one at a time."
+ },
+ {
+  "key": "mtgagents",
+  "rating": "D",
+  "twin": [
+   "deckcheck",
+   "edhsynergy",
+   "builtfrombulk"
+  ],
+  "reason": "AI chat deck building is offered by other tools."
+ },
+ {
+  "key": "decktech",
+  "rating": "V",
+  "twin": [
+   "builtfrombulk",
+   "edhspace"
+  ],
+  "reason": "Freeform tabletop workbench for spatially sorting and building."
+ },
+ {
+  "key": "tcglightning",
+  "rating": "D",
+  "twin": [
+   "edhspace",
+   "decktech"
+  ],
+  "reason": "Desktop builder; offline use, platform and MCP are not new functions."
+ },
+ {
+  "key": "brewnight",
+  "rating": "D",
+  "twin": [
+   "affinity",
+   "mtgagents",
+   "edhere"
+  ],
+  "reason": "Guided building plus practice combines functions found elsewhere."
+ },
+ {
+  "key": "packone",
+  "rating": "U",
+  "twin": [],
+  "reason": "Only draft-pick game using real trophy drafts."
+ },
+ {
+  "key": "bracketgathering",
+  "rating": "U",
+  "twin": [],
+  "reason": "Only bracket-guessing quiz."
+ },
+ {
+  "key": "redactit",
+  "rating": "U",
+  "twin": [],
+  "reason": "Only tool turning cards into redaction jokes."
+ },
+ {
+  "key": "carts",
+  "rating": "U",
+  "twin": [],
+  "reason": "Only exact-price target puzzle."
+ },
+ {
+  "key": "dailypack",
+  "rating": "V",
+  "twin": [
+   "tcgpredictions",
+   "mtgdeckbrew"
+  ],
+  "reason": "Persistent daily pack game with scarce serials, leaderboard and chaining."
+ },
+ {
+  "key": "cards1000",
+  "rating": "U",
+  "twin": [],
+  "reason": "Post gives no mechanic, so no matching game can be established."
+ },
+ {
+  "key": "deckdeduction",
+  "rating": "U",
+  "twin": [],
+  "reason": "Only drill for identifying opponents' decks from early plays."
+ },
+ {
+  "key": "cartonews",
+  "rating": "V",
+  "twin": [
+   "mtgcontent",
+   "mtgradar"
+  ],
+  "reason": "Spanish newsletter with editorial writing, not just a directory."
+ },
+ {
+  "key": "mtgcontent",
+  "rating": "D",
+  "twin": [
+   "cartonews",
+   "mydecklist",
+   "rhystictutor"
+  ],
+  "reason": "Aggregates creators and results; similar aggregation exists elsewhere."
+ },
+ {
+  "key": "edhere",
+  "rating": "V",
+  "twin": [
+   "manabrew",
+   "stackweaver"
+  ],
+  "reason": "Fully offline local-network table between phones, plus bot."
+ },
+ {
+  "key": "manabrew",
+  "rating": "D",
+  "twin": [
+   "stackweaver",
+   "mtgt3",
+   "ironsmith"
+  ],
+  "reason": "Browser rules-enforced multiplayer, offered by several."
+ },
+ {
+  "key": "chucklemagic",
+  "rating": "V",
+  "twin": [
+   "cauldronsim",
+   "brewnight"
+  ],
+  "reason": "AI planeswalker personas brew, chat and play with you."
+ },
+ {
+  "key": "cauldronsim",
+  "rating": "D",
+  "twin": [
+   "chucklemagic",
+   "stackweaver",
+   "brewnight"
+  ],
+  "reason": "Commander versus AI opponents exists elsewhere; own engine only."
+ },
+ {
+  "key": "landside",
+  "rating": "D",
+  "twin": [
+   "manytcg",
+   "edhere",
+   "pentatable"
+  ],
+  "reason": "Manual browser table; all-boards layout is presentation."
+ },
+ {
+  "key": "stackweaver",
+  "rating": "D",
+  "twin": [
+   "manabrew",
+   "mtgt3",
+   "nullpriority"
+  ],
+  "reason": "Rules-enforced browser play; different engine and interface."
+ },
+ {
+  "key": "ironsmith",
+  "rating": "V",
+  "twin": [
+   "manabrew",
+   "mtgt3",
+   "manytcg"
+  ],
+  "reason": "Parses card text, so custom cards play with rules enforcement."
+ },
+ {
+  "key": "mtgt3",
+  "rating": "D",
+  "twin": [
+   "manabrew",
+   "stackweaver",
+   "ironsmith"
+  ],
+  "reason": "Rules-enforced browser play; own engine is implementation."
+ },
+ {
+  "key": "pentatable",
+  "rating": "D",
+  "twin": [
+   "manabrew",
+   "manytcg",
+   "landside"
+  ],
+  "reason": "Web multiplayer table with no stated functional difference."
+ },
+ {
+  "key": "nullpriority",
+  "rating": "D",
+  "twin": [
+   "stackweaver",
+   "manabrew",
+   "mtgt3"
+  ],
+  "reason": "Rules-enforced Commander; 3D presentation is cosmetic."
+ },
+ {
+  "key": "manafold",
+  "rating": "D",
+  "twin": [
+   "trolleri",
+   "packtutor",
+   "edhsynergy"
+  ],
+  "reason": "All-in-one collection, deck and life app, duplicated."
+ },
+ {
+  "key": "trolleri",
+  "rating": "D",
+  "twin": [
+   "affinity",
+   "edhsynergy",
+   "manafold"
+  ],
+  "reason": "Everything-site overlapping other suites."
+ },
+ {
+  "key": "edhsynergy",
+  "rating": "D",
+  "twin": [
+   "affinity",
+   "trolleri"
+  ],
+  "reason": "Commander hub; same collection, deck and playgroup job."
+ },
+ {
+  "key": "affinity",
+  "rating": "D",
+  "twin": [
+   "edhsynergy",
+   "trolleri"
+  ],
+  "reason": "Commander hub; non-generative recommendations are implementation."
+ },
+ {
+  "key": "mydecklist",
+  "rating": "U",
+  "twin": [],
+  "reason": "Only tool producing official deck registration sheets within a tournament-prep kit."
+ },
+ {
+  "key": "manytcg",
+  "rating": "D",
+  "twin": [
+   "landside",
+   "pentatable",
+   "manabrew"
+  ],
+  "reason": "Browser build-and-play; other games and drawing are extras."
+ },
+ {
+  "key": "decks32",
+  "rating": "D",
+  "twin": [
+   "vdeckbox",
+   "nexus",
+   "roundtale"
+  ],
+  "reason": "Deck picker with life tracking and stats, all available elsewhere."
+ },
+ {
+  "key": "tcghawk",
+  "rating": "V",
+  "twin": [
+   "mtgburrow",
+   "manadork",
+   "jankdb"
+  ],
+  "reason": "Live in-person trade building and synced multi-marketplace selling."
+ },
+ {
+  "key": "polyglot",
+  "rating": "U",
+  "twin": [],
+  "reason": "Only translated-text sleeves."
+ },
+ {
+  "key": "mtglabels",
+  "rating": "U",
+  "twin": [],
+  "reason": "Only divider label generator."
+ },
+ {
+  "key": "deckstudio",
+  "rating": "U",
+  "twin": [],
+  "reason": "Only e-ink deck box label tool."
+ },
+ {
+  "key": "mtgharmony",
+  "rating": "U",
+  "twin": [],
+  "reason": "Only fetcher and playmat for the Discord commander."
+ },
+ {
+  "key": "summonink",
+  "rating": "V",
+  "twin": [
+   "cauldronprinter",
+   "tokentracker"
+  ],
+  "reason": "Reusable physical e-paper token written by phone."
+ },
+ {
+  "key": "tokentracker",
+  "rating": "V",
+  "twin": [
+   "summonink",
+   "packtutor"
+  ],
+  "reason": "Dedicated on-screen token board showing tapped state, no extra hardware."
+ },
+ {
+  "key": "tapps",
+  "rating": "V",
+  "twin": [
+   "arcanatoolkit",
+   "taplens"
+  ],
+  "reason": "Reads Arena logs automatically with live overlay."
+ },
+ {
+  "key": "arcanatoolkit",
+  "rating": "D",
+  "twin": [
+   "tapps",
+   "matchcompanion"
+  ],
+  "reason": "Manual Arena results logging; Tapps already does this job."
+ },
+ {
+  "key": "matchcompanion",
+  "rating": "V",
+  "twin": [
+   "taplens",
+   "tapps",
+   "mydecklist"
+  ],
+  "reason": "Paper-tournament journal with sideboard plans and store credit balances."
+ },
+ {
+  "key": "taplens",
+  "rating": "V",
+  "twin": [
+   "tapps",
+   "matchcompanion"
+  ],
+  "reason": "Automatic tracking for endstep.cc, which other trackers cannot read."
+ },
+ {
+  "key": "gressscanner",
+  "rating": "D",
+  "twin": [
+   "spellstack",
+   "hernanscanner"
+  ],
+  "reason": "Card recognition demo; difference is model approach and accuracy."
+ },
+ {
+  "key": "spellstack",
+  "rating": "V",
+  "twin": [
+   "gressscanner",
+   "hernanscanner"
+  ],
+  "reason": "Recognises several cards in one scan."
+ }
+]

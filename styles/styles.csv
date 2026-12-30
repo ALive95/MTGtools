@@ -1,0 +1,82 @@
+﻿tool,group,background,accent,accent_hex,title_font,text_font,title_type,share_of_dark_pixels
+binderkeep,Collection trackers,dark,blue,#5b8cff,Figtree,Figtree,sans,0.91
+MyDecklist.app,All-in-one suites,dark,blue,#1a6bb5,Inter,Inter,sans,0.82
+Mana Dork,Deck builders,dark,blue,#38bdf8,Noto Serif,Inter,serif,0.98
+JankDB,Collection trackers,dark,gold or yellow,#f0a500,Bangers,Outfit,novelty,0.86
+Podkins,Life counters,dark,gold or yellow,#f7c33a,Lilita One,Nunito,novelty,0.72
+DeckTech,Deck builders,dark,gold or yellow,#e5c15a,Outfit,Inter,sans,0.84
+Cauldron (cauldron-sim.com),Playing on a screen,dark,gold or yellow,#c8a24a,device default,device default,sans,0.98
+mtgt3,Playing on a screen,dark,gold or yellow,#e0b84a,device default,device default,sans,0.94
+Pentatable,Playing on a screen,dark,gold or yellow,#f5dc9a,Sora,Inter,sans,0.98
+IronSmith,Playing on a screen,dark,gold or yellow,#d9b04a,Rajdhani,Rajdhani,sans,0.97
+Enabler or Finisher,Deck checking,dark,gold or yellow,#e9c46a,Bricolage Grotesque,device default,sans,0.99
+Magic League,Playgroup logs and leagues,dark,gold or yellow,#f59e0b,Space Grotesk,Hanken Grotesk,sans,0.93
+CardKaki,Prices and shopping,dark,gold or yellow,#f59e0b,device default,device default,sans,0.85
+MTG Match Companion,Match trackers,dark,gold or yellow,#e0b95f,Inter,Inter,sans,0.97
+Dailypack,Puzzles and daily games,dark,gold or yellow,#ffc83d,Inter,Space Grotesk,sans,0.93
+StackWeaver,Playing on a screen,dark,gold or yellow,#d4a54a,Cinzel,Alegreya Sans,serif,0.95
+Null Priority,Playing on a screen,dark,gold or yellow,#edc88b,Georgia,device default,serif,0.93
+MTG Card Explorer,Card and art search,dark,gold or yellow,#d9a13a,Georgia,device default,serif,0.97
+Deck Analyzer (cmce),Deck checking,dark,gold or yellow,#d4b15f,Alegreya SC,Atkinson Hyperlegible,serif,0.97
+The Arcanum Vault,Prices and shopping,dark,gold or yellow,#d4af37,Cormorant Garamond,Manrope,serif,0.97
+Is it a Game Changer?,Rules help,dark,gold or yellow,#f0a020,Cinzel,Inter,serif,0.95
+Sworn,Choosing what to play,dark,gold or yellow,#d9b46a,Cinzel,Inter,serif,0.85
+SummonInk,Tokens,dark,gold or yellow,#e9c54b,Grenze,Grenze,serif,0.93
+Daily Deck Deduction,Puzzles and daily games,dark,gold or yellow,#f7ce84,Georgia,device default,serif,0.95
+Veiled,Anything else,dark,gold or yellow,#e0a84a,Georgia,Inter,serif,0.98
+mtg-agents,Deck builders,dark,green or turquoise,#22a565,JetBrains Mono,JetBrains Mono,novelty,0.97
+EDHspace,Deck builders,dark,green or turquoise,#a6e22e,device default,Inter,sans,0.94
+Manafold,All-in-one suites,dark,green or turquoise,#c6f24e,Space Grotesk,Instrument Sans,sans,0.93
+Manaweft,Card and art search,dark,green or turquoise,#c8ff00,Space Grotesk,Space Grotesk,sans,0.95
+DeckCheck,Deck checking,dark,green or turquoise,#00ffb2,Figtree,Figtree,sans,0.81
+PodBalance,Deck checking,dark,green or turquoise,#26d4bf,Space Grotesk,DM Sans,sans,0.93
+TapLens,Match trackers,dark,green or turquoise,#5ff0ae,Bricolage Grotesque,Hanken Grotesk,sans,0.96
+Polyglot Sleeves,Printables and accessories,dark,green or turquoise,#54e6c8,Chakra Petch,Inter,sans,0.81
+Landside,Playing on a screen,dark,green or turquoise,#c2ee9b,Instrument Serif,DM Sans,serif,0.92
+MTGA Hidden Cards,Card and art search,dark,green or turquoise,#96e3c5,Georgia,device default,serif,0.76
+Mana Cart,Prices and shopping,dark,green or turquoise,#63d8bf,Georgia,Inter,serif,0.91
+Zwipe,Deck builders,dark,no accent colour,,JetBrains Mono,JetBrains Mono,novelty,0.95
+What Should I Cut?,Deck checking,dark,no accent colour,,Familjen Grotesk,Familjen Grotesk,sans,0.6
+Burrow,Card and art search,dark,no accent colour,,Spectral,device default,serif,0.93
+RhysticTutor,Deck checking,dark,no accent colour,,IM Fell English,device default,serif,0.89
+Manabrew,Playing on a screen,dark,orange,#e8895a,Alegreya Sans,Source Sans 3,sans,0.97
+Affinity,All-in-one suites,dark,orange,#c0512c,Spline Sans,Spline Sans,sans,0.94
+Cut Court,Deck checking,dark,orange,#d63b04,Fira Sans Condensed,Fira Sans,sans,0.85
+MTG Radar,Playgroup logs and leagues,dark,orange,#ff8a2a,Plus Jakarta Sans,Plus Jakarta Sans,sans,0.91
+Leylines,Card and art search,dark,orange,#ff7a1a,Fraunces,Inter,serif,0.93
+PackTutor,Collection trackers,dark,purple,#5a45d0,device default,device default,sans,0.83
+ManyTCG,All-in-one suites,dark,purple,#6a5ae8,Barlow Condensed,Inter,sans,0.83
+Nexus,Life counters,dark,purple,#862e9c,Plus Jakarta Sans,Plus Jakarta Sans,sans,0.99
+Spell Sage,Rules help,dark,purple,#6b46c1,device default,device default,sans,0.96
+Virtual Deckbox,Choosing what to play,dark,purple,#b8a6f2,Bricolage Grotesque,Source Sans 3,sans,0.98
+MTG Harmony,Tokens,dark,purple,#e05cf0,Public Sans,Public Sans,sans,0.99
+EDH Synergy,All-in-one suites,dark,purple,#a855f7,Cormorant Garamond,Inter,serif,0.98
+EDH Tally,Playgroup logs and leagues,dark,purple,#bd93f9,Cinzel,Inter,serif,0.94
+TCG Lightning,Deck builders,dark,red,#e8152a,Hanken Grotesk,Hanken Grotesk,sans,0.88
+CommandSync,Life counters,dark,red,#c0183f,Cinzel,Plus Jakarta Sans,serif,0.98
+CardTraderDeals,Prices and shopping,light,blue,#1a66d0,device default,device default,sans,0.07
+Pack One,Puzzles and daily games,light,blue,#1e4d7a,Barlow Condensed,Source Sans 3,sans,0.05
+BuiltFromBulk,Deck builders,light,blue,#12243a,Fraunces,Plus Jakarta Sans,serif,0.06
+Trolleri,All-in-one suites,light,gold or yellow,#f2c21a,Inter,Inter,sans,0.0
+Tapps Tracker,Match trackers,light,gold or yellow,#e0b03a,Inter,Inter,sans,0.0
+Focus Pocus,Anything else,light,gold or yellow,#c08a10,Bricolage Grotesque,Figtree,sans,0.01
+TCG Hawk,All-in-one suites,light,gold or yellow,#e6b325,Georgia,Nunito,serif,0.15
+MTG Labels,Printables and accessories,light,gold or yellow,#d4af37,EB Garamond,device default,serif,0.07
+Sleeve,Collection trackers,light,green or turquoise,#0a5544,Inter,Inter,sans,0.02
+1000cards,Puzzles and daily games,light,green or turquoise,#75986e,device default,device default,sans,0.09
+MTG Burrow,Collection trackers,light,green or turquoise,#3e6f4f,Bitter,device default,serif,0.1
+Bulk Picker's Companion,Prices and shopping,light,no accent colour,,Bebas Neue,Inter,sans,0.0
+Cauldron (token printer),Life counters,light,no accent colour,,Times New Roman,Times New Roman,serif,0.02
+Bracket: The Gathering,Puzzles and daily games,light,orange,#a8622c,Pixelify Sans,Pixelify Sans,novelty,0.02
+MTG Super League,Playgroup logs and leagues,light,purple,#4f46e5,Mulish,Mulish,sans,0.03
+MTG Deck Brew,Deck builders,light,purple,#5b3fa0,Playfair Display,IBM Plex Sans,serif,0.24
+Carto.news,News and content,light,purple,#534ab7,Fraunces,Public Sans,serif,0.03
+Carts,Puzzles and daily games,light,red,#c4202b,Permanent Marker,Barlow Condensed,novelty,0.18
+Pod Shuffler,Playgroup logs and leagues,light,red,#7a1d38,Barlow Condensed,Barlow,sans,0.08
+Redact It,Puzzles and daily games,light,red,#ac2016,Impact,device default,sans,0.12
+Spell Chasm,Deck builders,light,red,#633636,Cormorant Garamond,Alegreya Sans,serif,0.25
+Set Binder,Collection trackers,mixed,blue,#0092b8,Work Sans,Work Sans,sans,0.45
+CommandTax,Life counters,mixed,blue,#3a8fd8,Grenze Gotisch,Faustina,serif,0.46
+Rulebook (mtg.slashdev.space),Rules help,mixed,gold or yellow,#d9a441,Source Serif 4,Source Sans 3,serif,0.53
+TCGPredictions,Prices and shopping,mixed,green or turquoise,#133c3d,device default,device default,sans,0.42
+BrewNight,Deck builders,mixed,no accent colour,,Archivo Black,Geist,sans,0.57

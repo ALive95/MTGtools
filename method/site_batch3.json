@@ -1,0 +1,417 @@
+[
+ {
+  "key": "deckanalyzer",
+  "url_checked": "https://cmce.oneapp.dev/",
+  "status": "working",
+  "method": "WebFetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Commander analyzer form: paste list or Moxfield username, mana check against Karsten numbers, compare up to 50 decks."
+ },
+ {
+  "key": "wsic",
+  "url_checked": "https://wsic.oneapp.dev/",
+  "status": "working",
+  "method": "WebFetch",
+  "site_adds": [
+   "value"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Form for Moxfield, Archidekt, ManaBox links or pasted list, land calculator and cheapest TCGplayer deck total."
+ },
+ {
+  "key": "commandsync",
+  "url_checked": "https://umbrus.github.io/Commander-life-tracker/index.html",
+  "status": "working",
+  "method": "WebFetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Pod code and QR lobby, pass-and-play, damage tracking, card lookup, deck locker, win-rate stats tab."
+ },
+ {
+  "key": "manadork",
+  "url_checked": "https://www.manadork.io/",
+  "status": "working",
+  "method": "Chrome (WebFetch: robots_disallowed)",
+  "site_adds": [
+   "from_owned",
+   "goldfish",
+   "rules_help",
+   "token_tool"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Dashboard with deck builder, collection import, sample hands, combo finder, token creator, life counter, tournaments."
+ },
+ {
+  "key": "packone",
+  "url_checked": "https://packone.pro/go/mtgtools/",
+  "status": "working",
+  "method": "WebFetch, Chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Redirects to Daily Run page with Play button, practice mode, eight picks, no account required."
+ },
+ {
+  "key": "builtfrombulk",
+  "url_checked": "https://builtfrombulk.com",
+  "status": "landing_only",
+  "method": "WebFetch",
+  "site_adds": [
+   "scan",
+   "bracket"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Description page: build from owned cards at chosen bracket, binder scan or CSV import, paid Pro, sample decks."
+ },
+ {
+  "key": "mtgcollector",
+  "url_checked": "https://github.com/bmead92/mtg-collector",
+  "status": "store_or_repo",
+  "method": "WebFetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "README: camera card adding, three-market pricing, precon and deck import, pack tracking, value over time."
+ },
+ {
+  "key": "cartonews",
+  "url_checked": "https://carto.news/",
+  "status": "working",
+  "method": "WebFetch",
+  "site_adds": [
+   "events"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Spanish TCG news site: newsletter archive, release calendar, store directory, tournaments section, fifteen game pages."
+ },
+ {
+  "key": "cardtraderdeals",
+  "url_checked": "https://www.cardtraderdeals.com",
+  "status": "working",
+  "method": "WebFetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Live deal table with filters, sealed deals, watchlist, updates every three hours."
+ },
+ {
+  "key": "manafold",
+  "url_checked": "https://www.manafold.dev/download",
+  "status": "landing_only",
+  "method": "WebFetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Download page: collection, deck building, card scanning, shared links, guest start, optional Premium."
+ },
+ {
+  "key": "mtgcontent",
+  "url_checked": null,
+  "status": "no_link",
+  "method": "none",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": null,
+  "evidence": "Post text has no link."
+ },
+ {
+  "key": "manaledger",
+  "url_checked": "https://store.steampowered.com/app/4986680/Mana_Ledger/",
+  "status": "store_or_repo",
+  "method": "WebFetch",
+  "site_adds": [
+   "own_cards",
+   "value",
+   "deck_edit",
+   "from_owned",
+   "wantlist",
+   "alerts"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": null,
+  "evidence": "Steam page: free local Windows collection and value tracker focused on Secret Lair and precons. Post never said this."
+ },
+ {
+  "key": "zwipe",
+  "url_checked": "https://zwipe.net",
+  "status": "landing_only",
+  "method": "WebFetch",
+  "site_adds": [
+   "suggest"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Landing page: swipe to build Commander decks, synergy-ranked cards; iOS, Android and web, app login separate."
+ },
+ {
+  "key": "mtgburrow",
+  "url_checked": "https://mtgburrow.com",
+  "status": "landing_only",
+  "method": "WebFetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Description page: CSV import, search across friends' collections, want sorting, trade requests, read-only demo."
+ },
+ {
+  "key": "manateca",
+  "url_checked": "https://github.com/Manuelsnake/MTG-SCANNER-COLLECTION",
+  "status": "store_or_repo",
+  "method": "Chrome (WebFetch rate-limited)",
+  "site_adds": [
+   "suggest",
+   "combos",
+   "bracket",
+   "wantlist",
+   "price_compare",
+   "card_search",
+   "llm_inside",
+   "engine"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "README adds wishlists, combo and synergy tool, bracket classification, CardTrader offers, optional local AI, experimental bot duels."
+ },
+ {
+  "key": "deckcheck",
+  "url_checked": "https://deckcheck.co/",
+  "status": "working",
+  "method": "WebFetch, Chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Homepage with deck and card search; lists rules check, plain-English search, deck trim, bracket check, AI assistant."
+ },
+ {
+  "key": "affinity",
+  "url_checked": "https://affinity-mtg.com/",
+  "status": "working",
+  "method": "WebFetch, Chrome",
+  "site_adds": [
+   "own_cards",
+   "scan",
+   "from_owned",
+   "bracket",
+   "combos",
+   "goldfish"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Life counter page works; homepage lists combo finder, test hands, camera scan, owned-card building, bracket check."
+ },
+ {
+  "key": "leylines",
+  "url_checked": "https://leylines.cards",
+  "status": "working",
+  "method": "WebFetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Effect-based card search, deck builder and import, deck map, cut and add suggestions."
+ },
+ {
+  "key": "nexus",
+  "url_checked": "https://play.edh-nexus.app/try",
+  "status": "working",
+  "method": "WebFetch, Chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Try-the-tracker setup screen opens without account: player count, layout, commander per seat."
+ },
+ {
+  "key": "cardkaki",
+  "url_checked": "https://cardkaki.net",
+  "status": "working",
+  "method": "Chrome (WebFetch: robots_disallowed)",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Price search form for one card or list, 22 Singapore shops, condition and language filters, saved lists."
+ },
+ {
+  "key": "roundtale",
+  "url_checked": "https://apps.apple.com/app/id6807218469",
+  "status": "store_or_repo",
+  "method": "WebFetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "App Store: life counter and game journal, shared history with friends and guests, statistics."
+ },
+ {
+  "key": "landside",
+  "url_checked": "https://landslidemtg.com/playtest",
+  "status": "working",
+  "method": "WebFetch, Chrome",
+  "site_adds": [
+   "deck_edit",
+   "card_search",
+   "draft"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Lobby with four-player demo, host or join table, My decks, card library, draft night, pack opener."
+ },
+ {
+  "key": "decks32",
+  "url_checked": "https://apps.apple.com/app/id6833792609",
+  "status": "store_or_repo",
+  "method": "WebFetch",
+  "site_adds": [
+   "deck_edit",
+   "quiz"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "App Store: deck organiser, random picker by bracket, life tracker, pod stats, daily guessing game."
+ },
+ {
+  "key": "packtutor",
+  "url_checked": "https://packtutor.app/",
+  "status": "landing_only",
+  "method": "WebFetch",
+  "site_adds": [
+   "card_search",
+   "plain_english",
+   "price_compare",
+   "trade",
+   "events",
+   "rules_help"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Product page, TestFlight beta: scanning, five price sources, decks, game table, game-night events, trades, rules explainers."
+ },
+ {
+  "key": "matchcompanion",
+  "url_checked": "https://mtg-match-companion.pages.dev/",
+  "status": "working",
+  "method": "WebFetch, Chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "New tournament form with format, store and entry fee; Improve, Matchups, Decks, History tabs."
+ },
+ {
+  "key": "summonink",
+  "url_checked": "https://summonink.com/",
+  "status": "landing_only",
+  "method": "WebFetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Product page: NFC e-paper displays, token library for several games, Android early-access app."
+ },
+ {
+  "key": "jankdb",
+  "url_checked": "https://www.jankdb.com/",
+  "status": "landing_only",
+  "method": "WebFetch",
+  "site_adds": [
+   "news"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Landing page: collection manager, deck builder, card search, trading, store finder, AI recommendations, meta reports."
+ },
+ {
+  "key": "tcgpredictions",
+  "url_checked": "https://tcgpredictions.com",
+  "status": "working",
+  "method": "WebFetch",
+  "site_adds": [
+   "combos"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Pack and box EV tables, break-even odds, simulators, Commander deck score with combo timing."
+ },
+ {
+  "key": "gressscanner",
+  "url_checked": "https://gress-us.com",
+  "status": "landing_only",
+  "method": "WebFetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": null,
+  "evidence": "Company site about computing chips; card scanner only named as an application, no scanner to try."
+ },
+ {
+  "key": "tcghawk",
+  "url_checked": "https://tcghawk.com",
+  "status": "landing_only",
+  "method": "WebFetch, Chrome",
+  "site_adds": [
+   "card_search"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Landing page: collection, local games, marketplace selling, store events, paid activity points; card catalog search box."
+ },
+ {
+  "key": "hiddencards",
+  "url_checked": "https://apajon.github.io/MTGA-Hidden-Cards/",
+  "status": "working",
+  "method": "WebFetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Catalogue with colour, rarity and category filters, favourites, copyable Arena exclusion filter, English and French."
+ },
+ {
+  "key": "deckstudio",
+  "url_checked": "https://github.com/JimPanse89/Deckstudio",
+  "status": "store_or_repo",
+  "method": "Chrome (WebFetch rate-limited)",
+  "site_adds": [
+   "combos"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "README: iPhone Scriptable label editor, ManaBox import, optional Commander Spellbook analysis, Secret Lair counter beta."
+ },
+ {
+  "key": "pentatable",
+  "url_checked": "https://pentatable.vercel.app",
+  "status": "landing_only",
+  "method": "WebFetch, Chrome",
+  "site_adds": [
+   "engine",
+   "quiz",
+   "deck_edit"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Login required; page offers Forge AI games, online play, puzzles, my decks, meta, news."
+ },
+ {
+  "key": "tokentracker",
+  "url_checked": "https://apps.apple.com/app/id6851805147",
+  "status": "store_or_repo",
+  "method": "WebFetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "App Store: token cards turn sideways when tapped, counters, search 1,500 tokens, one-time upgrade."
+ },
+ {
+  "key": "scorwell",
+  "url_checked": "https://play.google.com/store/apps/details?id=uk.co.koding.scorwell",
+  "status": "store_or_repo",
+  "method": "WebFetch",
+  "site_adds": [
+   "events"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Play listing: general board and card game scorekeeper with Magic life mode; paid history, stats, championships."
+ }
+]

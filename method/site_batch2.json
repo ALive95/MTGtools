@@ -1,0 +1,377 @@
+[
+ {
+  "key": "vdeckbox",
+  "url_checked": "https://virtualdeckbox.oneapp.dev/",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [
+   "deck_edit"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Empty deck shelf with add button, bracket filters, Moxfield import in menu, 3D explorer tab."
+ },
+ {
+  "key": "isitagc",
+  "url_checked": "https://isitagc.oneapp.dev/",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Card name checker for Game Changer status, plus Game Changer and non-GC ranking tabs."
+ },
+ {
+  "key": "podshuffler",
+  "url_checked": "https://podshuffler.oneapp.dev/",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Sample roster generated five rounds of pods; join-room code and commander link sharing."
+ },
+ {
+  "key": "lairalert",
+  "url_checked": "https://play.google.com/store/apps/details?id=com.lairalert.app",
+  "status": "store_or_repo",
+  "method": "webfetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Play listing: Secret Lair drop browser, push alerts, card alerts, price comparison across three markets."
+ },
+ {
+  "key": "mtgdeckbrew",
+  "url_checked": "https://mtgdeckbrew.com/",
+  "status": "working",
+  "method": "webfetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Home shows popular decks per format with ownership, booster EV, sealed products and precons."
+ },
+ {
+  "key": "manaweft",
+  "url_checked": "https://manaweft.com/",
+  "status": "working",
+  "method": "chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Ran preset art search from home page; grid of matching artworks with filter, sort, group, image upload."
+ },
+ {
+  "key": "veiled",
+  "url_checked": "https://playveiled.vercel.app/",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Lobby page offering Usurper and Werewolf modes, player name entry and join-lobby option."
+ },
+ {
+  "key": "arcanavault",
+  "url_checked": "https://play.google.com/apps/testing/com.arcanavault.app",
+  "status": "landing_only",
+  "method": "chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": null,
+  "evidence": "Closed test page says app not available for this account; no app description visible."
+ },
+ {
+  "key": "moxen",
+  "url_checked": "https://testflight.apple.com/join/ZmMFbUZe",
+  "status": "store_or_repo",
+  "method": "webfetch",
+  "site_adds": [
+   "goldfish"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "TestFlight page: offline card search, scanner, collection and price tracking, deck builder with playtesting."
+ },
+ {
+  "key": "manabrew",
+  "url_checked": "https://play.manabrew.app/play",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [
+   "card_search",
+   "life_counter"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Client loaded anonymously: singleplayer vs AI, open multiplayer tables, My Decks, Card Search, Life Tracker."
+ },
+ {
+  "key": "polyglot",
+  "url_checked": "https://polyglot-sleeves-tcg.vercel.app/",
+  "status": "working",
+  "method": "webfetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Sleeve configurator with card search, language choice, decklist import, preview and cart."
+ },
+ {
+  "key": "trolleri",
+  "url_checked": "https://trollerimtg.com/",
+  "status": "working",
+  "method": "webfetch",
+  "site_adds": [
+   "life_counter"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Home lists pod tool, scanner, binders, deck builders, card relationships, combo builder, life counter."
+ },
+ {
+  "key": "manacart",
+  "url_checked": "https://manacartmagic.com/",
+  "status": "working",
+  "method": "webfetch",
+  "site_adds": [
+   "from_owned"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Price search across several regions, deck tools comparing owned cards with lists, sealed and accessories."
+ },
+ {
+  "key": "arcanumvault",
+  "url_checked": "http://thearcanumvault.co/",
+  "status": "landing_only",
+  "method": "webfetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Sign-in page describing portfolio-style price tracking, alerts, market pulse and statements."
+ },
+ {
+  "key": "cauldronsim",
+  "url_checked": "https://cauldron-sim.com/",
+  "status": "working",
+  "method": "webfetch",
+  "site_adds": [
+   "bracket"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Deck import, coverage check, AI opponents, format choice, saved decks and bracket estimate."
+ },
+ {
+  "key": "rulebook",
+  "url_checked": "https://mtg.slashdev.space/",
+  "status": "working",
+  "method": "webfetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Rules site linking cards to Comprehensive Rules, keyword reminders in 11 languages, interaction lookups, glossary."
+ },
+ {
+  "key": "binderkeep",
+  "url_checked": "https://binderkeep.app/",
+  "status": "landing_only",
+  "method": "webfetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Description page: scanning, locations, search, sync; waitlist only, app not yet open, deckbuilder coming."
+ },
+ {
+  "key": "mydecklist",
+  "url_checked": "https://mydecklist.app/",
+  "status": "working",
+  "method": "webfetch",
+  "site_adds": [
+   "deck_edit"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Toolkit with sideboard planner, list comparison, registration PDF, events, MTGO results and metagame pages."
+ },
+ {
+  "key": "commandtax",
+  "url_checked": "https://commandtax.life/play",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Create or join room form with format and device-mode choices, commander field."
+ },
+ {
+  "key": "bulkpicker",
+  "url_checked": "https://peltzel.dev/mtgbulkpicker",
+  "status": "working",
+  "method": "chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Post's link errors (ends 'mtgbulkpic'); author's homepage led to working picker with price sources and filters."
+ },
+ {
+  "key": "sworn",
+  "url_checked": "http://swornmtg.com/",
+  "status": "working",
+  "method": "webfetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Commander swiping, recommendations, deck data links, quiz, daily challenge, profile."
+ },
+ {
+  "key": "manytcg",
+  "url_checked": "https://manytcg.com/",
+  "status": "working",
+  "method": "chrome",
+  "site_adds": [
+   "news"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Home with card search, deck builder, play, card crafting, tracking, contests and a blog."
+ },
+ {
+  "key": "redactit",
+  "url_checked": "https://redactit.club/",
+  "status": "working",
+  "method": "webfetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Redaction editor with line and mark modes, community feed and personal binder."
+ },
+ {
+  "key": "carts",
+  "url_checked": "https://carts.day/",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Daily dartboard game loaded: hit a euro target in ten Cardmarket-priced card throws."
+ },
+ {
+  "key": "sleeve",
+  "url_checked": "https://sleeve.gg/",
+  "status": "landing_only",
+  "method": "webfetch",
+  "site_adds": [
+   "scan"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Product page: scanning, CSV import, deck building, value, profit and loss, price alerts, mobile apps."
+ },
+ {
+  "key": "hernanscanner",
+  "url_checked": "https://play.google.com/store/apps/details?id=com.hernan.mtgscanner",
+  "status": "store_or_repo",
+  "method": "webfetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Play listing: hands-free edition-aware scanner, value history, decks, wishlist alerts, imports."
+ },
+ {
+  "key": "rhystictutor",
+  "url_checked": "https://rhystictutor.com/",
+  "status": "working",
+  "method": "webfetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Card search, tournament deck feed, bracket calculator, collection, rules references, market watch, buy list."
+ },
+ {
+  "key": "cauldronprinter",
+  "url_checked": "https://cauldrontokenprinter.com/",
+  "status": "landing_only",
+  "method": "webfetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Product page for life counter app with voice token printing, draft packs, printer list."
+ },
+ {
+  "key": "tcglightning",
+  "url_checked": "https://tcg-lightning.com/",
+  "status": "landing_only",
+  "method": "webfetch",
+  "site_adds": [
+   "suggest",
+   "from_owned"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Download page: deck editor, offline search, EDHREC suggestions, collection comparison, proxies, MCP; Windows, macOS, Linux."
+ },
+ {
+  "key": "cathy",
+  "url_checked": "https://play.google.com/apps/testing/de.mawalk.cathy",
+  "status": "landing_only",
+  "method": "chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": null,
+  "evidence": "Closed test page says app not available for this account; no app description visible."
+ },
+ {
+  "key": "spellstack",
+  "url_checked": "",
+  "status": "no_link",
+  "method": "none",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": null,
+  "evidence": "Post contains no link; testers are asked to send a direct message."
+ },
+ {
+  "key": "cards1000",
+  "url_checked": "https://bean-ie.github.io/1000cards/",
+  "status": "working",
+  "method": "webfetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Daily game guessing name, cost, type and text from card art, with infinite mode."
+ },
+ {
+  "key": "mtgt3",
+  "url_checked": "https://mtgt3.com/",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Fresh lobby opened: share link, scripted bot, MCP server for own AI, rules-enforcing engine."
+ },
+ {
+  "key": "deckdeduction",
+  "url_checked": "https://peltzel.dev/cardlake/guess-the-deck/daily",
+  "status": "working",
+  "method": "webfetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Daily game: five decks, three revealed turns, hints, shareable score."
+ },
+ {
+  "key": "mtgradar",
+  "url_checked": "https://mtgradar.app/",
+  "status": "landing_only",
+  "method": "webfetch",
+  "site_adds": [
+   "trade",
+   "game_log"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "App page: player radar, tables, events, deck checks, life counter, leagues, news, trading, rankings."
+ }
+]

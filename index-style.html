@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en" data-look="card"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>r/MTGtools overlap</title>
+<meta name="description" content="How much the 105 tools posted on r/MTGtools repeat each other: an interactive infographic.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze:wght@600;700&family=Ruda:wght@400;600;700&display=swap">
+<style>
+/* ===== FONTS: change them here =====
+   The browser uses the first font in each list that it can find.
+   Names with spaces need quotation marks. Keep the commas and the final semicolon. */
+:root{
+  --title-font: "Beleren", "Beleren2016", "Beleren Bold", "Installed Beleren", "Grenze", Georgia, serif;
+  --text-font: "Ruda", Verdana, sans-serif;
+}
+/* Finds a copy of Beleren installed on the visitor's own computer. The font itself is not in this file. */
+@font-face{font-family:"Installed Beleren";font-weight:700;src:local("Beleren2016-Bold"),local("Beleren2016 Bold"),local("Beleren-Bold"),local("Beleren Bold"),local("Beleren")}
+</style>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15131a);--ink:light-dark(#1b1822,#f3f0f7);--mute:light-dark(#5d5768,#b3acc0);--line:light-dark(#dcd8e3,#3a3545);--soft:light-dark(#f4f2f7,#1f1c27);--D:light-dark(#d5322a,#ff6a5e);--V:light-dark(#1f66d1,#6aa8ff);--U:light-dark(#edb200,#ffcb3d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+section,header,footer{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+section>*,header>*,footer>*{max-width:1180px;margin-inline:auto}
+h1,h2{font-weight:800;line-height:1.08;letter-spacing:-.015em;margin-block:0 14px;text-wrap:balance}
+h1{font-size:clamp(32px,5.4vw,52px)}h2{font-size:clamp(25px,3.4vw,34px)}h3{font-size:21px;line-height:1.25;margin:0 0 8px}
+p{margin:0 0 14px}.t{max-width:1180px}.t>*{max-width:66ch}
+a{color:inherit;text-underline-offset:3px}button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.soft{background:var(--soft)}.m{color:var(--mute)}
+.D{--c:var(--D)}.V{--c:var(--V)}.U{--c:var(--U)}
+.card{--w:25px;display:inline-block;flex:none;width:var(--w);aspect-ratio:5/7;border-radius:4px;background:var(--c);padding:0;border:0;position:relative}
+.card.D{box-shadow:4px 3px 0 -0.5px color-mix(in srgb,var(--c) 42%,var(--bg))}
+.card.V{background:linear-gradient(135deg,color-mix(in srgb,var(--c) 38%,var(--bg)) 32%,var(--c) 33%)}
+.card.U{background:radial-gradient(circle at 50% 50%,var(--ink) 0 3px,transparent 3.6px),var(--c)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style><style>
+:root{--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .1 0 0 0 0 .08 0 0 0 0 .1 0 0 0 .55 -.2'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='.32'/%3E%3C/svg%3E");--mottle:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .018' numOctaves='5' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .16 0 0 0 0 .08 0 0 0 0 .03 0 0 0 1.5 -.5'/%3E%3C/filter%3E%3Crect width='600' height='600' filter='url(%23m)' opacity='.42'/%3E%3C/svg%3E");--stain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .018' numOctaves='5' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .16 0 0 0 0 .08 0 0 0 0 .03 0 0 0 1.5 -.5'/%3E%3C/filter%3E%3Crect width='600' height='600' filter='url(%23m)' opacity='.13'/%3E%3C/svg%3E")}
+.top{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:32px;align-items:center;max-width:1180px;margin-inline:auto}
+.pic{position:relative;height:clamp(210px,25vw,310px)}.pic svg{position:absolute;height:88%;aspect-ratio:5/7;top:6%;left:50%}
+.pic svg:nth-child(1){transform:translateX(-96%) rotate(-13deg)}.pic svg:nth-child(2){transform:translateX(-4%) rotate(12deg)}.pic svg:nth-child(3){transform:translateX(-50%) translateY(3%)}
+@media(max-width:700px){.top{grid-template-columns:minmax(0,1fr);gap:8px}.pic{height:190px;order:-1}}
+
+
+:root[data-look=card]{color-scheme:dark;--bg:#291a13;--ink:#f8ecd0;--mute:#d6c09b;--line:#644b39;--soft:#3b281d;--D:#c5352c;--V:#3b7cc4;--U:#dfae35}
+[data-look=card] body{background:var(--mottle) #3a2519;font-family:var(--text-font)}
+[data-look=card] :is(h1,h2,h3,#info h3,.keys b){font-family:var(--title-font);font-weight:700;letter-spacing:0;line-height:1.05}
+[data-look=card] h1{font-size:clamp(44px,6.4vw,74px);text-shadow:0 3px 0 #120a06}[data-look=card] h2{font-size:clamp(32px,4.2vw,46px)}[data-look=card] h3{font-size:27px}
+[data-look=card] :is(section,footer){color-scheme:light;--bg:#f3e6c3;--ink:#2a180d;--mute:#66492f;--line:#c9ae7c;--soft:#ead8ad;--D:#a8231e;--V:#1c5296;--U:#c08a14;color:var(--ink);background:var(--stain) var(--soft);max-width:1260px;margin:0 auto 26px;width:calc(100% - 24px);border:9px solid #130b07;border-radius:18px;box-shadow:inset 0 0 0 4px #a87c36,inset 0 0 0 6px #4b2f19,inset 0 0 60px #7a4c2255;padding:clamp(26px,4vw,48px) max(3.4vw,20px)}
+[data-look=card] :is(th:first-child,td:first-child){background:#ead8ad}
+[data-look=card] .card{border:2px solid #120a06;border-radius:4px;background:linear-gradient(#0000 14%,#fff7 14% 50%,#0000 50% 58%,#f3e2b8 58% 88%,#0000 88%) center/64% 100% no-repeat,linear-gradient(135deg,#fff5,#0000 45%,#0006),var(--c)}
+[data-look=card] .card.D{box-shadow:3px 3px 0 -1px var(--c),3px 3px 0 0 #120a06}
+[data-look=card] .card.U{box-shadow:0 0 0 1.5px #f3d683}
+[data-look=card] td .card{border-width:1px}
+[data-look=card] .keys button{border:3px solid #120a06;border-radius:8px;background:linear-gradient(#5e4332,#38251a);box-shadow:inset 0 2px 0 #ffffff33,inset 0 -3px 0 #0006}[data-look=card] .keys button[aria-pressed=true]{box-shadow:inset 0 0 0 2px #e6bd57}
+[data-look=card] .keys b{font-size:44px}
+[data-look=card] #info{--f:#6b4c38;border:9px solid #0f0805;border-radius:20px;padding:14px;color:#fff;background:var(--mottle) var(--f);box-shadow:inset 0 0 0 3px #ffffff30,0 14px 34px #0009}
+[data-look=card] #info.rD{--f:#96302a}[data-look=card] #info.rV{--f:#2a5a94}[data-look=card] #info.rU{--f:#9a7220}
+[data-look=card] #info h3{font-size:30px;text-shadow:0 2px 0 #0009;margin:2px 4px 8px}
+[data-look=card] #info .tag{margin:0 4px 10px}
+[data-look=card] .box{--bg:#f7ebca;--ink:#2a180d;--mute:#66492f;color:var(--ink);background:var(--stain) #efdfb6;border:3px solid #120a06;padding:14px}[data-look=card] .box .m{color:#66492f}
+[data-look=card] .find{background:#f3e6c3;color:#2a180d;border:2px solid #120a06;margin-bottom:12px}[data-look=card] .find::placeholder{color:#66492f}
+[data-look=card] .chips button[aria-pressed=true]{background:#5a1d18;color:#fff3d6;border-color:#120a06}
+[data-look=card] .dot{border-radius:50%;box-shadow:inset 0 -3px 4px #0006,inset 0 3px 3px #fff8,0 0 0 1px #120a06}
+[data-look=card] .track button{border:1px solid #120a06;box-shadow:inset 0 2px 2px #fff8}
+[data-look=card] .bar i{background:#5a3a22}[data-look=card] .zero i{background:var(--D)}
+[data-look=card] .pic svg{filter:drop-shadow(0 8px 10px #0009)}
+
+[data-look=card] #info .x{background:#f3e6c3;color:#2a180d;border:2px solid #120a06;margin-top:-2px}
+[data-look=card] .ov{position:relative;isolation:isolate;display:inline-block;white-space:nowrap;padding:.1em 0;color:#e6b41e;text-shadow:none;filter:drop-shadow(0 3px 0 #120a06)}
+[data-look=card] .ov::before,[data-look=card] .ov::after{content:attr(data-w);content:attr(data-w) / "";position:absolute;left:0;top:.1em;mix-blend-mode:screen}
+[data-look=card] .ov::before{transform:translateY(-.085em);color:#1a6fd6}
+[data-look=card] .ov::after{transform:translateY(.085em);color:#e2321c}
+</style></head><body>
+<style>
+.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-block:22px 26px}
+.keys button{display:flex;gap:14px;align-items:center;text-align:left;background:var(--soft);border:2px solid transparent;border-radius:10px;padding:12px 14px;min-height:64px;line-height:1.3}
+.keys button[aria-pressed=true]{border-color:var(--ink)}
+.keys b{flex:none;font-size:32px;line-height:1;font-weight:800;font-variant-numeric:tabular-nums}
+.keys .card{--w:22px}
+.hero{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:32px;align-items:start}
+.row{display:grid;grid-template-columns:172px minmax(0,1fr);gap:14px;align-items:center;padding:4px 0}
+.row>button{background:none;border:0;text-align:right;padding:4px 0;line-height:1.2;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+.row>button:hover{text-decoration-color:currentColor}
+.pile{display:flex;flex-wrap:wrap;gap:6px 7px}
+.pile .card{transition:transform .28s cubic-bezier(.3,1.5,.6,1),opacity .2s}.pile .card:hover{transform:translateY(-3px)}
+.pile .off{opacity:.18}.pile .twin{transform:translateY(-4px);outline:2px solid var(--ink);outline-offset:2px}.pile .on{outline:3px solid var(--ink);outline-offset:2px}.pile .card.on,.pile .card.on:hover{transform:rotate(90deg);z-index:3}
+#info{position:sticky;top:16px;border:2px solid var(--ink);border-radius:14px;padding:20px;background:var(--bg)}
+#info h3{font-size:24px;margin-bottom:4px}#info .tag{display:flex;align-items:center;gap:10px;margin-bottom:12px;font-weight:600}
+#info .card{--w:18px}
+.find{display:block;width:100%;height:46px;border:1px solid var(--mute);border-radius:8px;background:var(--bg);padding:0 12px;margin-bottom:16px;font-size:16px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.links button,.chips button{display:inline-flex;gap:8px;align-items:center;background:var(--bg);border:1px solid var(--mute);border-radius:8px;padding:8px 12px;min-height:44px;line-height:1.2;text-align:left}
+.x{display:none}.has .x{display:flex;align-items:center;gap:8px;float:right;position:sticky;top:0;z-index:2;height:44px;padding:0 14px;margin-left:10px;border:1px solid var(--mute);border-radius:8px;background:var(--bg);font-weight:600}.x span{font-size:24px;line-height:1}#info.has h3{display:flex;align-items:center;min-height:44px}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.hero #info{position:static;padding:16px}.hero #info.has{position:sticky;bottom:10px;top:auto;max-height:52vh;overflow:auto;box-shadow:0 8px 30px #0004;z-index:5}.has .find{display:none}.pile .card{scroll-margin:90px 0 56vh}}
+@media(max-width:600px){.keys{gap:6px}.keys button{flex-direction:column;align-items:flex-start;gap:6px;padding:10px;font-size:14px}.keys b{font-size:28px}.row{grid-template-columns:minmax(0,1fr);gap:4px;padding:7px 0}.row>button{text-align:left}.card{--w:27px}}
+</style>
+<header>
+<div class="top"><div><h1>r/MTGtools <span class="ov" data-w="overlap">overlap</span></h1>
+<p>Half of the 105 tools posted on r/MTGtools between 20 November and 30 December 2026 repeat another one. Each card below is one tool. Tap a card to see what it does and which tools come closest.</p></div><div class="pic" id="pic" aria-hidden="true"></div></div>
+<div class="keys" id="keys"></div>
+<div class="hero"><div id="piles"></div>
+<aside id="info" aria-live="polite"></aside></div>
+</header>
+
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-block:6px 26px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips i{font-style:normal;opacity:.75;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto;margin-block:18px;position:relative}.nm{display:flex;align-items:center}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.3}
+th{font-weight:600;text-align:center;vertical-align:bottom;padding:8px 6px;border-bottom:2px solid var(--ink);min-width:66px;font-size:14px}
+td{text-align:center;padding:7px 6px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--soft);min-width:150px;padding-left:2px}
+td .card{--w:12px;border-radius:3px;margin-right:10px;vertical-align:-3px}td button{background:none;border:0;padding:4px 0;text-align:left;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.dot{display:inline-block;width:17px;height:17px;border-radius:50%;background:var(--c)}
+tfoot td{font-weight:600;border:0}
+.apart{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px 28px;margin-top:10px}
+.apart div{display:flex;gap:12px}.apart .card{--w:20px;margin-top:4px;align-self:flex-start}.apart p{margin:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:600px){.chips{flex-wrap:nowrap;overflow-x:auto;padding:4px 4px 10px;margin-inline:-4px}.chips button{flex:none}th:first-child,td:first-child{min-width:128px;max-width:128px}}
+</style>
+<section class="soft" id="compare">
+<div class="t"><h2>Comparison</h2><p>A dot means the author or the tool’s own site says it does this. A gap means neither mentions it.</p></div>
+<div class="chips" id="chips"></div>
+<div id="group"></div>
+</section>
+
+<style>
+.line{display:grid;grid-template-columns:190px minmax(0,1fr);gap:14px;align-items:center}
+.line span{text-align:right;line-height:1.2;padding:5px 0}
+.track{position:relative;height:30px;border-bottom:1px solid var(--line)}
+.track button{position:absolute;top:7px;width:16px;height:16px;margin-left:-8px;border-radius:50%;border:2px solid var(--bg);background:var(--c);padding:0}
+.track button:hover{transform:scale(1.35);z-index:2}
+.axis{position:relative;height:24px;color:var(--mute);font-size:14px}.axis b{position:absolute;font-weight:500;transform:translateX(-50%);white-space:nowrap}.axis b:first-child{transform:none}.axis b:last-child{transform:translateX(-100%)}
+@media(max-width:600px){.axis b:nth-child(even){display:none}.line{grid-template-columns:108px minmax(0,1fr);gap:10px;font-size:14px}.track button{width:13px;height:13px;margin-left:-6px}}
+</style>
+<section>
+<div class="t"><h2>Timeline</h2>
+<p>Sixteen of the 17 groups had started by 30 November. After that, most new tools joined a group that already existed. Of the 53 repeats, 36 came after a tool that already did the job. The other 17 were posted before their equivalents or alongside them.</p></div>
+<div id="time"></div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+.bar{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:12px;align-items:center;margin-bottom:7px;line-height:1.2}
+.bar div{display:flex;align-items:center;gap:8px;font-weight:600;font-variant-numeric:tabular-nums}.bar i{height:22px;background:var(--ink);border-radius:3px}
+.zero i{background:var(--D)}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr);gap:40px}}@media(max-width:600px){.bar{grid-template-columns:minmax(0,140px) minmax(0,1fr);font-size:15px}}
+</style>
+<section class="soft two-band"><div class="two">
+<div><h2>Most built</h2><p>The ten most common functions, out of 105 tools, counting every tool that has the function, whatever group it is in.</p><div id="feats"></div></div>
+<div><h2>Originality</h2><p>Being original doesn’t earn more votes. The median is 2 votes for repeats and 3 for tools with no equivalent. Within the same weeks, the difference is no bigger than chance. The date matters far more. These are the tool posts showing zero votes:</p><div id="zero" class="zero"></div>
+<p style="margin-top:16px">SummonInk, the e-ink tokens, is the exception, with 71 votes and 98 comments. The next post has 21 votes.</p></div>
+</div></section>
+
+<style>
+.mat{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:26px;align-items:start}
+.felt{--cw:124px;--gap:8px;--max:6;background:var(--mottle) #6d4d37;border:3px solid #120a06;border-radius:12px;padding:16px 14px 20px;display:flex;flex-wrap:wrap;gap:22px 24px;align-items:flex-start;color:#f8ecd0;box-shadow:inset 0 4px 14px #0007}
+.stack{width:calc(min(var(--n),var(--max))*(var(--cw) + var(--gap)) - var(--gap))}.stack h3{display:flex;align-items:flex-end;min-height:2.1em;font-size:19px!important;margin:0 0 8px;text-shadow:0 2px 0 #120a06}.stack h3 i{font-style:normal;opacity:.8}
+.cols{display:flex;flex-wrap:wrap;gap:12px var(--gap)}.col{display:flex;flex-direction:column;width:var(--cw)}
+.sc{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;position:relative;width:var(--cw);height:156px;padding:0;border:2.5px solid #120a06;border-radius:8px;overflow:hidden;background:var(--b);color:var(--i);text-align:left;box-shadow:0 0 0 1px #ffffff38,0 -2px 5px #0005;transition:translate .2s cubic-bezier(.3,1.5,.6,1),filter .2s}
+.sc+.sc{margin-top:-126px}.sc:hover{translate:0 -7px}
+.sc b{flex:none;display:flex;justify-content:space-between;align-items:center;gap:4px;height:26px;padding:0 6px;font:700 13px/26px var(--f),sans-serif;font-weight:var(--w)}
+.sc b span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pip{flex:none;width:11px;height:11px;border-radius:50%;background:var(--p,transparent);box-shadow:0 0 0 1.5px var(--i)}
+.sc em{display:grid;place-items:center;height:76px;flex:none;margin:0 6px;border:1.5px solid var(--i);border-radius:3px;font:700 44px/1 var(--f),sans-serif;font-weight:var(--w);color:var(--p,var(--i));background:color-mix(in srgb,var(--p,var(--i)) 16%,var(--b))}
+.sc u{display:block;padding:6px 6px 0;font:12px/1.2 var(--f),sans-serif;text-decoration:none}
+.picked .sc{filter:saturate(.35) brightness(.5)}.picked .sc.near{filter:none}.picked .sc.same{filter:none;box-shadow:0 0 0 3px #ffd76a}.picked .sc.on{filter:none;z-index:4;translate:0 -10px;box-shadow:0 0 0 3px #fff,0 8px 18px #000a}
+#look{position:sticky;top:16px}
+.bigc{border:10px solid #0f0805;border-radius:20px;background:var(--b);color:var(--i);padding:12px;box-shadow:0 0 0 1px #ffffff40,0 14px 30px #0007}
+.bigc h3{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 0 10px;font-family:var(--f),sans-serif!important;font-weight:var(--w)!important;font-size:27px!important;line-height:1.1!important}
+.bigc .pip{width:22px;height:22px}
+.bigc .art{display:grid;place-items:center;height:128px;border:2px solid var(--i);border-radius:4px;font:700 92px/1 var(--f),sans-serif;font-weight:var(--w);color:var(--p,var(--i));background:color-mix(in srgb,var(--p,var(--i)) 16%,var(--b))}
+.bigc p,.bigc a{font-family:var(--g),sans-serif;line-height:1.4}.bigc p{margin:0 0 10px;font-size:15px}.bigc .type{border-block:2px solid var(--i);padding:5px 0;margin:10px 0;font-weight:600}
+.bigc .links{margin:0 0 12px}.bigc .links button{background:transparent;color:var(--i);border-color:var(--i);min-height:36px;padding:5px 10px;font:14px/1.2 var(--g),sans-serif}
+#look .shut{display:none}.picked #look .shut{display:flex;justify-content:center;align-items:center;gap:8px;width:100%;height:44px;margin-bottom:10px;border:2px solid #120a06;border-radius:8px;background:#f3e6c3;color:#2a180d;font-weight:600}
+#result{min-height:3.1em}
+@media(max-width:900px){.mat{grid-template-columns:minmax(0,1fr)}#look{position:static}.picked #look{position:sticky;top:auto;bottom:10px;max-height:52vh;overflow:auto;z-index:6;border-radius:20px;box-shadow:0 8px 30px #000a}.picked #look .shut{position:sticky;top:0;z-index:2}.bigc .art{height:84px;font-size:62px}}
+@media(max-width:600px){.felt{--cw:calc((100vw - 104px)/3);--gap:5px;--max:3;padding:12px 8px 16px;margin-inline:-6px;gap:20px 5px}.stack h3{font-size:17px!important}.sc b{font-size:12px;padding:0 5px}}
+</style>
+<section class="soft" id="style">
+<div class="t"><h2>Style</h2><p>I could check the look of 81 of the 105 tools. Each card below has its site’s own background, main colour and title font. Sort them to see which looks repeat, or tap one to see it up close.</p></div>
+<div class="chips" id="sorts" role="group" aria-label="Sort the cards by"></div>
+<p class="t" id="result" aria-live="polite"></p>
+<div class="mat" id="mat"><div class="felt" id="felt"></div><aside id="look" aria-live="polite"></aside></div>
+<p class="t m" style="margin:18px 0 0">Seen on 30 December 2026 in a browser set to light mode. The fonts and the darkness of each page were measured. The main colour was picked by eye. The other 24 tools have only a store, download or code page, or no page that worked.</p>
+</section>
+
+<section><div class="t"><h2>One-offs</h2><p>These 14 tools have no equivalent in the sub. Most are small and do one thing.</p></div><div class="apart" id="only"></div></section>
+
+<footer class="soft"><div class="t"><h2>Method</h2>
+<p>Three AI raters, all of them Claude, judged each tool on its main job. A tool counts as a repeat when another one in the sub does the same job and the difference is looks, platform, price or how it was built. Two votes out of three decided. If all three had to agree, 40 tools would count as repeats. If one vote were enough, 57 would.</p>
+<p>The three did not draw the line in the same place. One counted 42 repeats and the other two counted 54 each. A person might disagree with any of them, which is why every card links to its post.</p>
+<p>Only tools posted in this sub were compared. Set against Moxfield, ManaBox or EDHREC, more of them would probably count as repeats. The websites were opened once each, without signing in, and 60 of the 105 tools could be seen working. The dots in the comparison come from the posts and those visits, so a tool may do more than is shown. A repeat can still be the better tool.</p>
+<p class="m">Votes are from 30 December 2026. This is an unofficial fan project, not connected to Wizards of the Coast or Reddit.</p></div></footer>
+
+<script>
+{
+const DATA={"tools":[{"k":"mtgcollector","n":"MTG Collector","g":"collection","r":"D","w":"Android scanner that logs cards and pack value.","y":"PackTutor scans, prices and tracks packs as well.","t":["packtutor","hernanscanner","moxen"],"d":"2026-11-24","u":"https://www.reddit.com/r/MTGtools/comments/1y4ljd5/i_built_myself_a_free_android_app_to_catalog_my/"},
+{"k":"moxen","n":"Moxen","g":"collection","r":"D","w":"iPhone app to scan cards, build decks and value a collection.","y":"PackTutor and another scanner app do all of this as well.","t":["packtutor","hernanscanner","mtgcollector"],"d":"2026-11-25","u":"https://www.reddit.com/r/MTGtools/comments/1y58kal/i_built_moxen_i_crafted_it_with_care_to_make_it/"},
+{"k":"manaledger","n":"Mana Ledger","g":"collection","r":"D","w":"Free Windows collection and value tracker on Steam.","y":"Its post never said what it does. The Steam page describes a collection tracker.","t":["sleeve","mtgvault","manateca"],"d":"2026-11-28","u":"https://www.reddit.com/r/MTGtools/comments/1y807yt/i_made_a_free_tool_called_mana_ledger_offline_and/"},
+{"k":"manateca","n":"ManaTeca","g":"collection","r":"D","w":"Windows app that records each card and where it is stored.","y":"binderkeep and MTG Vault record storage too.","t":["binderkeep","mtgvault"],"d":"2026-11-30","u":"https://www.reddit.com/r/MTGtools/comments/1y9bduz/im_building_manateca_an_offlinefirst_windows/"},
+{"k":"mtgvault","n":"MTG Vault","g":"collection","r":"D","w":"Local collection manager with boxes, binders and solo test games.","y":"ManaTeca does the same job, also offline.","t":["manateca","binderkeep","jankdb"],"d":"2026-12-02","u":"https://www.reddit.com/r/MTGtools/comments/1yawg6i/mtg_vault_my_first_aiassisted_coding_project/"},
+{"k":"binderkeep","n":"binderkeep","g":"collection","r":"D","w":"Collection app that syncs phone and computer and knows where each card is.","y":"ManaTeca and MTG Vault also track storage. Not open to the public yet.","t":["manateca","mtgvault","hernanscanner"],"d":"2026-12-03","u":"https://www.reddit.com/r/MTGtools/comments/1yc7i6h/im_making_a_free_collection_app_android_iphone/"},
+{"k":"packtutor","n":"PackTutor","g":"collection","r":"D","w":"Apple scanner app with prices, packs, decks and a game table.","y":"Covers almost everything the other scanner apps do.","t":["hernanscanner","moxen","manafold"],"d":"2026-12-16","u":"https://www.reddit.com/r/MTGtools/comments/1ymc38a/i_made_a_free_app_for_iphone_ipad_and_apple_tv/"},
+{"k":"cardomancy","n":"Cardomancy","g":"collection","r":"D","w":"Collection app with scanner, prices, decks and online play.","y":"The scanner, prices and decks match PackTutor.","t":["packtutor","hernanscanner","sleeve"],"d":"2026-12-17","u":"https://www.reddit.com/r/MTGtools/comments/1yn3wiy/looking_for_beta_testers_for_a_free_mtg/"},
+{"k":"sleeve","n":"Sleeve","g":"collection","r":"D","w":"Tracks what you paid for cards and what they are worth now.","y":"MTG Collector and PackTutor also compare cost and value.","t":["packtutor","arcanumvault","mtgcollector"],"d":"2026-12-18","u":"https://www.reddit.com/r/MTGtools/comments/1ynkk0n/i_built_a_financial_tracker_for_magic_collections/"},
+{"k":"hernanscanner","n":"MTG scanner app","g":"collection","r":"D","w":"Hands-free scanner for phones that finds the exact printing.","y":"PackTutor and Moxen scan cards into a collection as well.","t":["packtutor","moxen","mtgcollector"],"d":"2026-12-18","u":"https://www.reddit.com/r/MTGtools/comments/1ynw000/i_work_in_ai_image_recognition_and_built_a_free/"},
+{"k":"jankdb","n":"JankDB","g":"collection","r":"D","w":"Free collection and deck site with wish lists and trades.","y":"MTG Vault and EDH Synergy manage collections and decks too.","t":["mtgvault","edhsynergy","trolleri"],"d":"2026-12-20","u":"https://www.reddit.com/r/MTGtools/comments/1ypokyn/i_run_jankdb_a_free_mtg_collection_tracker/"},
+{"k":"gressscanner","n":"Gress scanner demo","g":"collection","r":"D","w":"Demo that recognises cards from a video feed.","y":"Spellstack also scans several cards at once. Neither is released.","t":["spellstack","hernanscanner"],"d":"2026-12-23","u":"https://www.reddit.com/r/MTGtools/comments/1ys1kpv/accidentally_made_a_great_card_scanner/"},
+{"k":"spellstack","n":"Spellstack scanner","g":"collection","r":"D","w":"Android scanner for several cards at once.","y":"The Gress demo does the same. Neither is released.","t":["gressscanner","hernanscanner"],"d":"2026-12-26","u":"https://www.reddit.com/r/MTGtools/comments/1ytzbrp/mtg_scanner_app_looking_for_testers/"},
+{"k":"setbinder","n":"Set Binder","g":"collection","r":"V","w":"Plans and tracks physical binders set by set.","y":"Follows the page layout of a real binder, down to where a missing card goes.","t":["mtgvault","jankdb","binderkeep"],"d":"2026-11-23","u":"https://www.reddit.com/r/MTGtools/comments/1y3i9hh/set_binder_a_free_collection_tracker_built_for/"},
+{"k":"arcanavault","n":"Arcana Vault","g":"collection","r":"V","w":"Scanner and collection, with help for building at Sealed events.","y":"The Sealed pool tools are missing from the other trackers.","t":["packtutor","manadork","edhere"],"d":"2026-11-24","u":"https://www.reddit.com/r/MTGtools/comments/1y4sd2e/looking_for_android_testers_arcana_vault_an_mtg/"},
+{"k":"mtgburrow","n":"MTG Burrow","g":"collection","r":"V","w":"Search your friends’ collections to see who can lend a card.","y":"Built around other people’s cards, where the rest are about yours.","t":["edhsynergy","tcghawk","jankdb"],"d":"2026-11-30","u":"https://www.reddit.com/r/MTGtools/comments/1y8xjxs/i_built_a_free_site_that_shows_which_of_your/"},
+{"k":"manadork","n":"Mana Dork","g":"deckbuild","r":"D","w":"Deck builder with a draft guide, collection, tournaments and life counter.","y":"Several sites here bundle the same parts, Affinity among them.","t":["affinity","mtgagents","leylines"],"d":"2026-11-23","u":"https://www.reddit.com/r/MTGtools/comments/1y3iwvp/manadorkio_deckbuilder_draft_guide_market_watcher/"},
+{"k":"mtgdeckbrew","n":"MTG Deck Brew","g":"deckbuild","r":"D","w":"Shows which real decks you nearly own, and which sealed product pays off.","y":"Spell Chasm, BuiltFromBulk and RhysticTutor also start from your collection.","t":["builtfrombulk","rhystictutor","cathy"],"d":"2026-11-23","u":"https://www.reddit.com/r/MTGtools/comments/1y3r3ci/i_made_a_site_for_finding_the_best_sealed_product/"},
+{"k":"builtfrombulk","n":"BuiltFromBulk","g":"deckbuild","r":"D","w":"Builds Commander and Brawl decks from the cards you own.","y":"Spell Chasm does the same job.","t":["spellchasm","mtgagents"],"d":"2026-11-24","u":"https://www.reddit.com/r/MTGtools/comments/1y4gatl/your_collection_has_more_decks_in_it_than_you/"},
+{"k":"spellchasm","n":"Spell Chasm","g":"deckbuild","r":"D","w":"Builds a Commander deck from your collection within a budget.","y":"Does the same job as BuiltFromBulk.","t":["builtfrombulk","mtgagents"],"d":"2026-11-24","u":"https://www.reddit.com/r/MTGtools/comments/1y4lttn/husband_did_a_cool_thing/"},
+{"k":"mtgagents","n":"mtg-agents","g":"deckbuild","r":"D","w":"Chat with an AI that builds and edits your deck.","y":"EDH Synergy and DeckCheck have a similar assistant.","t":["edhsynergy","builtfrombulk","deckcheck"],"d":"2026-12-07","u":"https://www.reddit.com/r/MTGtools/comments/1yfd8da/mtgagents_ai_agents_for_deck_building_and_rules/"},
+{"k":"tcglightning","n":"TCG Lightning","g":"deckbuild","r":"D","w":"Desktop deck builder that works offline.","y":"EDHspace and DeckTech cover the same work online.","t":["edhspace","decktech","manateca"],"d":"2026-12-23","u":"https://www.reddit.com/r/MTGtools/comments/1yrvvbj/tcg_lightning_desktop_deck_building_app/"},
+{"k":"brewnight","n":"BrewNight","g":"deckbuild","r":"D","w":"Guided deck builder for new players, with practice games.","y":"mtg-agents and Affinity guide deck choices, and EDHere has practice games.","t":["mtgagents","affinity","edhere"],"d":"2026-12-25","u":"https://www.reddit.com/r/MTGtools/comments/1yt2w4t/i_started_playing_magic_a_couple_of_months_ago/"},
+{"k":"edhspace","n":"EDHspace","g":"deckbuild","r":"V","w":"Deck builder with version history and add-ons other people can write.","y":"No other builder here offers version history and third-party extensions together.","t":["decktech","tcglightning","manadork"],"d":"2026-11-23","u":"https://www.reddit.com/r/MTGtools/comments/1y3toeu/edhspace_is_the_only_deckbuilder_with_open_source/"},
+{"k":"zwipe","n":"Zwipe","g":"deckbuild","r":"V","w":"Build a deck by swiping cards in or out.","y":"The only builder where swiping is the whole method.","t":["itutorfor","brewnight","spellchasm"],"d":"2026-11-29","u":"https://www.reddit.com/r/MTGtools/comments/1y83uff/zwipe_a_mobilefirst_swipetobuild_commander_deck/"},
+{"k":"decktech","n":"DeckTech","g":"deckbuild","r":"V","w":"Deck builder where you spread cards over a free canvas.","y":"The open canvas is a different way of building.","t":["edhspace","builtfrombulk","manadork"],"d":"2026-12-09","u":"https://www.reddit.com/r/MTGtools/comments/1ygjavd/decktech_early_access_is_open_what_deckbuilding/"},
+{"k":"manabrew","n":"Manabrew","g":"play","r":"D","w":"Play Magic in a browser, with rules, bots and friends.","y":"The first of five sites offering this.","t":["stackweaver","mtgt3","ironsmith"],"d":"2026-11-25","u":"https://www.reddit.com/r/MTGtools/comments/1y5kg4l/we_made_manabrew_a_free_opensource_way_to_play/"},
+{"k":"cauldronsim","n":"Cauldron (cauldron-sim.com)","g":"play","r":"D","w":"Play your deck against three computer opponents.","y":"Manabrew and BrewNight also offer computer opponents.","t":["manabrew","brewnight","stackweaver"],"d":"2026-11-30","u":"https://www.reddit.com/r/MTGtools/comments/1y98yqs/cauldronsimcom/"},
+{"k":"landside","n":"Landside","g":"play","r":"D","w":"Shared browser table for up to six, with no rules enforced.","y":"ManyTCG has the same kind of table, also for six.","t":["manytcg","edhere","pentatable"],"d":"2026-12-14","u":"https://www.reddit.com/r/MTGtools/comments/1ykcprw/can_your_commander_pod_run_a_turn_of_combat/"},
+{"k":"stackweaver","n":"StackWeaver","g":"play","r":"D","w":"Browser table with rules, bots, drafts and replays.","y":"Manabrew and mtgt3 partially overlap.","t":["manabrew","mtgt3","nullpriority"],"d":"2026-12-21","u":"https://www.reddit.com/r/MTGtools/comments/1yq5lm1/stackweaver_free_browser_table_for_commander_with/"},
+{"k":"mtgt3","n":"mtgt3","g":"play","r":"D","w":"Browser play with its own rules engine and bots.","y":"Null Priority and Manabrew offer the same games.","t":["manabrew","nullpriority","stackweaver"],"d":"2026-12-27","u":"https://www.reddit.com/r/MTGtools/comments/1yv3h36/mtgt3_a_free_rulesbased_mtg_play_tester_in_your/"},
+{"k":"pentatable","n":"Pentatable","g":"play","r":"D","w":"Browser table for up to four players, with drafts and news.","y":"Manabrew and StackWeaver partially overlap.","t":["manabrew","stackweaver","manytcg"],"d":"2026-12-27","u":"https://www.reddit.com/r/MTGtools/comments/1yv5x7p/les_presento_pentatable/"},
+{"k":"nullpriority","n":"Null Priority","g":"play","r":"D","w":"3D Commander in a browser, with rules enforced.","y":"mtgt3 and Manabrew also run rules-enforced Commander.","t":["mtgt3","manabrew","stackweaver"],"d":"2026-12-28","u":"https://www.reddit.com/r/MTGtools/comments/1yvwj6f/i_built_a_free_3d_commander_game_for_your_browser/"},
+{"k":"edhere","n":"EDHere","g":"play","r":"V","w":"Android table that works with no internet, with a bot for solo play.","y":"The only one you can play on a plane.","t":["manabrew","stackweaver"],"d":"2026-11-25","u":"https://www.reddit.com/r/MTGtools/comments/1y5f3p3/edhere_a_free_offline_opensource_mtg_table_for/"},
+{"k":"chucklemagic","n":"ChuckleMagic","g":"play","r":"V","w":"Desktop Commander simulator with planeswalkers as company.","y":"The characters can be run by an AI, which no other game client here tries.","t":["cauldronsim","brewnight"],"d":"2026-11-27","u":"https://www.reddit.com/r/MTGtools/comments/1y7242j/commander_playtest_harness_chucklemagic_update/"},
+{"k":"ironsmith","n":"IronSmith","g":"play","r":"V","w":"Browser engine that turns card text into working rules.","y":"Can run cards you invent yourself.","t":["mtgt3","manabrew","manytcg"],"d":"2026-12-22","u":"https://www.reddit.com/r/MTGtools/comments/1yrb08y/spent_the_past_year_developing_ironsmith_a_brand/"},
+{"k":"manafold","n":"Manafold","g":"suite","r":"D","w":"Phone app with collection, decks, scanner and life counter.","y":"Trolleri has the same set of parts.","t":["trolleri","affinity","packtutor"],"d":"2026-11-26","u":"https://www.reddit.com/r/MTGtools/comments/1y6a6if/manafold_the_all_in_one_app/"},
+{"k":"trolleri","n":"Trolleri","g":"suite","r":"D","w":"Deck builder, scanner, binders, card search and pod stats.","y":"Overlaps with Manafold and Affinity on most counts.","t":["manafold","affinity","edhsynergy"],"d":"2026-11-28","u":"https://www.reddit.com/r/MTGtools/comments/1y7rwoh/i_built_a_tool_that_pretty_much_does_everything/"},
+{"k":"edhsynergy","n":"EDH Synergy","g":"suite","r":"D","w":"Collection, decks, combos, lending and leagues for a playgroup.","y":"Affinity and Trolleri share most of it. The lending records are its own.","t":["trolleri","affinity"],"d":"2026-12-01","u":"https://www.reddit.com/r/MTGtools/comments/1y9qnic/i_built_a_free_commander_collection_deck_tool/"},
+{"k":"affinity","n":"Affinity","g":"suite","r":"D","w":"Decks, games, stats and card discovery in one place.","y":"One of six suites here with nearly the same parts.","t":["trolleri","manadork","edhsynergy"],"d":"2026-12-05","u":"https://www.reddit.com/r/MTGtools/comments/1yduiwc/i_wanted_one_place_for_everything_mtg_so_i/"},
+{"k":"manytcg","n":"ManyTCG","g":"suite","r":"D","w":"Build, play and draw on cards for Magic and six other games.","y":"Landside and Pentatable also let you build and play in a browser.","t":["landside","pentatable","manabrew"],"d":"2026-12-13","u":"https://www.reddit.com/r/MTGtools/comments/1yjn39s/i_built_manytcg_to_build_craft_and_play_mtg_and/"},
+{"k":"decks32","n":"32Decks","g":"suite","r":"D","w":"Picks tonight’s deck, counts life and logs who won.","y":"Each part exists in another tool here.","t":["vdeckbox","nexus","roundtale"],"d":"2026-12-15","u":"https://www.reddit.com/r/MTGtools/comments/1ylhe0p/i_made_a_free_allinone_commander_companion_app/"},
+{"k":"tcghawk","n":"TCG Hawk","g":"suite","r":"V","w":"Collection, trading, selling and local shops on one site.","y":"The only suite that sells your cards across marketplaces.","t":["mtgburrow","jankdb","manadork"],"d":"2026-12-25","u":"https://www.reddit.com/r/MTGtools/comments/1ytist6/after_10_years_its_finally_live_tcghawkcom/"},
+{"k":"mydecklist","n":"MyDecklist.app","g":"suite","r":"U","w":"Tournament kit: registration sheets, list comparison, sideboard guides.","y":"The only tool that fills in the official deck registration sheet.","t":[],"d":"2026-12-07","u":"https://www.reddit.com/r/MTGtools/comments/1yets1x/im_building_a_free_mtg_toolkit_for_competitive/"},
+{"k":"cardexplorer","n":"MTG Card Explorer","g":"search","r":"D","w":"Browse every card, with filters, rulings, combos and similar cards.","y":"Can also search your own collection, as Leylines does.","t":["burrow","leylines","itutorfor"],"d":"2026-11-21","u":"https://www.reddit.com/r/MTGtools/comments/1y1znj5/website_i_made_for_mtg_card_exploring/"},
+{"k":"itutorfor","n":"ITutorFor","g":"search","r":"D","w":"Swipe through card search results on a phone and save them.","y":"Burrow and MTG Card Explorer also search and browse. The swiping is what differs.","t":["cardexplorer","burrow"],"d":"2026-11-23","u":"https://www.reddit.com/r/MTGtools/comments/1y3q0rn/android_testers_wanted_itutorfor_a_mobile/"},
+{"k":"managraph","n":"ManaGraph","g":"search","r":"D","w":"Groups cards by what their rules do.","y":"Leylines also finds cards with the same function, using tags.","t":["leylines"],"d":"2026-11-29","u":"https://www.reddit.com/r/MTGtools/comments/1y829do/i_mapped_33k_magic_cards_by_what_their_rules/"},
+{"k":"burrow","n":"Burrow","g":"search","r":"D","w":"Card browser that understands plain English.","y":"Leylines, posted a week earlier, does this too.","t":["leylines","cardexplorer","itutorfor"],"d":"2026-12-14","u":"https://www.reddit.com/r/MTGtools/comments/1ykwfzj/i_built_an_mtg_card_discovery_tool_called_burrow/"},
+{"k":"manaweft","n":"Manaweft","g":"search","r":"V","w":"Finds card art from a description such as “elves in a forest at dawn”.","y":"Matches the picture itself. Magic Daily Art searches by tags and names.","t":["dailyart","burrow"],"d":"2026-11-24","u":"https://www.reddit.com/r/MTGtools/comments/1y3yhhy/manaweftcom_explore_the_art_and_lore_of_mtg_and/"},
+{"k":"leylines","n":"Leylines","g":"search","r":"V","w":"Card search built on hand-made tags for what each card does.","y":"Shows which cards feed each other, beyond plain similarity.","t":["managraph","burrow","affinity"],"d":"2026-12-07","u":"https://www.reddit.com/r/MTGtools/comments/1yfbmma/leylines_a_search_discovery_and_building_tool/"},
+{"k":"dailyart","n":"Magic Daily Art","g":"search","r":"V","w":"Android widget with a new card illustration every day.","y":"Manaweft searches art. This one brings it to your home screen.","t":["manaweft"],"d":"2026-12-15","u":"https://www.reddit.com/r/MTGtools/comments/1ylj0x8/magic_daily_art_discover_a_new_mtg_illustration/"},
+{"k":"hiddencards","n":"MTGA Hidden Cards","g":"search","r":"U","w":"Lists Arena cards that the game’s own filters miss.","y":"The only catalogue of its kind.","t":[],"d":"2026-12-26","u":"https://www.reddit.com/r/MTGtools/comments/1yu3ee0/open_source_mtga_hidden_cards_a_searchable/"},
+{"k":"deckanalyzer","n":"Deck Analyzer (cmce)","g":"deckcheck","r":"D","w":"Checks a deck’s mana base and its counts of removal and card draw.","y":"Its advice follows Frank Karsten’s articles. DeckCheck and What Should I Cut? cover the same ground.","t":["wsic","deckcheck","leylines"],"d":"2026-11-23","u":"https://www.reddit.com/r/MTGtools/comments/1y3hzfc/id_like_to_share_my_edh_tools/"},
+{"k":"wsic","n":"What Should I Cut?","g":"deckcheck","r":"D","w":"Suggests cuts from mana curve and role counts.","y":"DeckCheck and Cut Court also get you down to size.","t":["deckcheck","deckanalyzer","cutcourt"],"d":"2026-11-23","u":"https://www.reddit.com/r/MTGtools/comments/1y3hzfc/id_like_to_share_my_edh_tools/"},
+{"k":"deckcheck","n":"DeckCheck","g":"deckcheck","r":"D","w":"Rates a deck’s power and bracket, then helps tune it.","y":"RhysticTutor, CATHY and PodBalance rate brackets too. DeckCheck reports 3.8 million scans.","t":["rhystictutor","tcgpredictions","podbalance"],"d":"2026-12-01","u":"https://www.reddit.com/r/MTGtools/comments/1yaasuv/a_year_ago_deckcheck_was_just_a_110_power_level/"},
+{"k":"rhystictutor","n":"RhysticTutor","g":"deckcheck","r":"D","w":"Bracket calculator with card search, prices and rules help.","y":"DeckCheck covers the same main job.","t":["deckcheck","affinity","edhsynergy"],"d":"2026-12-20","u":"https://www.reddit.com/r/MTGtools/comments/1yp9jmy/rhystictutor_a_data_aggregator_and_tool_hub_for/"},
+{"k":"eorf","n":"Enabler or Finisher","g":"deckcheck","r":"V","w":"Swipe through your deck and sort each card as enabler or finisher.","y":"You do the sorting by hand, which none of the other deck checkers ask of you.","t":["leylines","deckanalyzer"],"d":"2026-11-23","u":"https://www.reddit.com/r/MTGtools/comments/1y3hzfc/id_like_to_share_my_edh_tools/"},
+{"k":"podbalance","n":"PodBalance","g":"deckcheck","r":"V","w":"Compares the decks in a pod with what the group agreed beforehand.","y":"Judges several decks against each other. The rest judge one at a time.","t":["deckcheck","mtgradar"],"d":"2026-11-29","u":"https://www.reddit.com/r/MTGtools/comments/1y8iwf2/podbalance_a_free_tool_for_commander_playgroups/"},
+{"k":"cutcourt","n":"Cut Court","g":"deckcheck","r":"V","w":"Puts two cards side by side until the deck is down to 100.","y":"You choose between pairs. The others hand you a list of cuts.","t":["wsic","deckcheck"],"d":"2026-12-27","u":"https://www.reddit.com/r/MTGtools/comments/1yv2eod/made_a_free_tool_to_help_cut_commander_decks_to/"},
+{"k":"commandsync","n":"CommandSync","g":"life","r":"D","w":"Life counter that syncs phones at the table and keeps stats.","y":"The first life counter posted. CommandTax and Nexus sync phones too.","t":["commandtax","nexus","packtutor"],"d":"2026-11-23","u":"https://www.reddit.com/r/MTGtools/comments/1y3i8bx/built_a_free_realtime_synced_mtg_commander_life/"},
+{"k":"commandtax","n":"CommandTax","g":"life","r":"D","w":"Life counter for a shared tablet, everyone’s phones or both.","y":"CommandSync and Nexus also link several devices.","t":["commandsync","nexus"],"d":"2026-12-08","u":"https://www.reddit.com/r/MTGtools/comments/1yfw66h/we_built_a_free_browser_life_counter_shared/"},
+{"k":"podkins","n":"Podkins","g":"life","r":"D","w":"Browser life counter with little monsters that react.","y":"The counting is the same as in CommandTax.","t":["commandtax","commandsync","scorwell"],"d":"2026-12-18","u":"https://www.reddit.com/r/MTGtools/comments/1ynvba5/podkins_commander_life_tracker/"},
+{"k":"scorwell","n":"Scorwell","g":"life","r":"D","w":"Android score app with a live graph of the match.","y":"Nexus and RoundTale also keep match history.","t":["nexus","roundtale","podkins"],"d":"2026-12-29","u":"https://www.reddit.com/r/MTGtools/comments/1ywjz41/i_was_down_to_6_life_while_my_opponent_was_on_71/"},
+{"k":"nexus","n":"Nexus","g":"life","r":"V","w":"Life tracker that scores player, commander and deck separately.","y":"The separate ratings set it apart from the other counters.","t":["commandsync","edhtally","edhsynergy"],"d":"2026-12-08","u":"https://www.reddit.com/r/MTGtools/comments/1yg840d/nexus_a_life_tracker_with_stats/"},
+{"k":"cauldronprinter","n":"Cauldron (token printer)","g":"life","r":"V","w":"Life counter that prints the token you ask for out loud.","y":"No other counter prints anything.","t":["summonink","commandtax","commandsync"],"d":"2026-12-21","u":"https://www.reddit.com/r/MTGtools/comments/1yqccck/cauldron_a_life_counter_that_prints_tokens/"},
+{"k":"cathy","n":"CATHY","g":"life","r":"V","w":"Android life counter that reminds you of your triggers.","y":"The only counter with trigger reminders.","t":["commandsync","packtutor","commandtax"],"d":"2026-12-25","u":"https://www.reddit.com/r/MTGtools/comments/1yt5ajt/google_wants_more_testing_for_my_free_commander/"},
+{"k":"magicleague","n":"Magic League","g":"podlog","r":"D","w":"Runs a playgroup’s Commander league and counts life.","y":"EDH Tally, RoundTale and EDH Synergy log the same games.","t":["edhsynergy","mtgsl","roundtale"],"d":"2026-11-25","u":"https://www.reddit.com/r/MTGtools/comments/1y54ljv/i_built_magic_league_an_app_to_organize_and/"},
+{"k":"roundtale","n":"RoundTale","g":"podlog","r":"D","w":"iPhone life counter with a game history shared by the pod.","y":"EDH Tally and Nexus keep a shared history too.","t":["edhtally","nexus","decks32"],"d":"2026-12-10","u":"https://www.reddit.com/r/MTGtools/comments/1yhet1w/roundtale_keeps_a_shared_game_log_for_your/"},
+{"k":"mtgradar","n":"MTG Radar","g":"podlog","r":"D","w":"Finds players and events near you.","y":"TCG Hawk does this as well.","t":["tcghawk","mydecklist"],"d":"2026-12-29","u":"https://www.reddit.com/r/MTGtools/comments/1ywcxni/i_built_mtg_radar_a_free_app_to_find_magic/"},
+{"k":"podshuffler","n":"Pod Shuffler","g":"podlog","r":"V","w":"Seats a group in pods until everyone has played everyone.","y":"Built to avoid rematches. League tools pair by results.","t":["mtgsl","mtgradar","manadork"],"d":"2026-11-23","u":"https://www.reddit.com/r/MTGtools/comments/1y3hzfc/id_like_to_share_my_edh_tools/"},
+{"k":"mtgsl","n":"MTG Super League","g":"podlog","r":"V","w":"Runs leagues that last for weeks, sealed ones included.","y":"The only league tool that handles sealed pools.","t":["magicleague","edhsynergy"],"d":"2026-12-11","u":"https://www.reddit.com/r/MTGtools/comments/1yhyf59/mtg_super_league_league_and_event_management/"},
+{"k":"edhtally","n":"EDH Tally","g":"podlog","r":"V","w":"Logs who hit whom and turns it into pod statistics.","y":"Tracks grudges and payback, which the other logs skip.","t":["nexus","roundtale"],"d":"2026-12-26","u":"https://www.reddit.com/r/MTGtools/comments/1ytsi8u/my_pods_spreadsheet_got_a_little_out_of_hand_i/"},
+{"k":"manacart","n":"Mana Cart","g":"market","r":"D","w":"Prices a card list across shops and helps upgrade precons.","y":"CardKaki prices a list the same way, for Singapore.","t":["cardkaki","rhystictutor","tcgpredictions"],"d":"2026-11-29","u":"https://www.reddit.com/r/MTGtools/comments/1y835j1/im_building_mana_cart_as_a_hobby_project_looking/"},
+{"k":"cardtraderdeals","n":"CardTraderDeals","g":"market","r":"V","w":"Lists cards priced well below average on CardTrader.","y":"The price tools compare shops. This one hunts for mispriced listings.","t":["manacart","cardkaki"],"d":"2026-11-25","u":"https://www.reddit.com/r/MTGtools/comments/1y5d82q/i_have_built_cardtraderdealscom_a_website_to_find/"},
+{"k":"arcanumvault","n":"The Arcanum Vault","g":"market","r":"V","w":"Trading desk for cards, with charts, market depth and tax reports.","y":"Sleeve tracks profit and loss. This adds the trader’s tools.","t":["sleeve","rhystictutor"],"d":"2026-11-29","u":"https://www.reddit.com/r/MTGtools/comments/1y8rmfx/i_wanted_a_tool_that_felt_like_trading_so_i_built/"},
+{"k":"cardkaki","n":"CardKaki","g":"market","r":"V","w":"Finds the cheapest copy across 22 Singapore shops.","y":"Same idea as Mana Cart, for shops no other tool covers.","t":["manacart"],"d":"2026-12-09","u":"https://www.reddit.com/r/MTGtools/comments/1ygj0kk/cardkakinet_shopping_assistance_in_singapore/"},
+{"k":"tcgpredictions","n":"TCGPredictions","g":"market","r":"V","w":"Works out the odds and value of packs and boxes.","y":"MTG Deck Brew ranks sealed product by value. This shows how likely each outcome is.","t":["mtgdeckbrew","dailypack"],"d":"2026-12-22","u":"https://www.reddit.com/r/MTGtools/comments/1yr8w71/tcgpredictions_a_website_to_explore_the/"},
+{"k":"lairalert","n":"Lair Alert","g":"market","r":"U","w":"Sends an alert when a Secret Lair drop goes on sale.","y":"Nothing else here follows Secret Lair sales.","t":[],"d":"2026-11-23","u":"https://www.reddit.com/r/MTGtools/comments/1y3imco/lair_alert_app_to_keep_track_of_everything_secret/"},
+{"k":"bulkpicker","n":"Bulk Picker’s Companion","g":"market","r":"U","w":"Picture list of valuable cards to look for while sorting bulk.","y":"Nothing else here is made for sorting bulk.","t":[],"d":"2026-12-09","u":"https://www.reddit.com/r/MTGtools/comments/1ygdve9/title_i_made_a_dawnglareinspired_bulk_picker_with/"},
+{"k":"arcanatoolkit","n":"Arcana","g":"matchtrack","r":"D","w":"Windows app to note Arena wins and losses by hand.","y":"Tapps Tracker records the same games automatically.","t":["tapps","matchcompanion"],"d":"2026-12-08","u":"https://www.reddit.com/r/MTGtools/comments/1yg92f7/arcana_a_free_windows_toolkit_for_magic_players/"},
+{"k":"tapps","n":"Tapps Tracker","g":"matchtrack","r":"V","w":"Tracks Magic Arena games by itself, with stats and replays.","y":"The only automatic tracker for Arena.","t":["taplens","arcanatoolkit"],"d":"2026-12-07","u":"https://www.reddit.com/r/MTGtools/comments/1yep9ns/tapps_tracker_a_free_opensource_mtga_tracker_that/"},
+{"k":"matchcompanion","n":"MTG Match Companion","g":"matchtrack","r":"V","w":"Journal for paper tournaments, with sideboard plans and store credit.","y":"The only one that follows entry fees and store credit.","t":["tapps","taplens","mydecklist"],"d":"2026-12-18","u":"https://www.reddit.com/r/MTGtools/comments/1yntkeo/i_built_a_free_offline_match_journal_for/"},
+{"k":"taplens","n":"TapLens","g":"matchtrack","r":"V","w":"Browser add-on that logs games on endstep.cc.","y":"The only tracker for that site.","t":["tapps","matchcompanion"],"d":"2026-12-28","u":"https://www.reddit.com/r/MTGtools/comments/1yva3ta/i_built_taplens_a_free_opensource_match_tracker/"},
+{"k":"spellsage","n":"Spell Sage","g":"rules","r":"D","w":"Ask a rules question and get an answer from an AI.","y":"DeckCheck, RhysticTutor and mtg-agents answer rules questions too.","t":["rhystictutor","deckcheck","mtgagents"],"d":"2026-11-28","u":"https://www.reddit.com/r/MTGtools/comments/1y7j4xa/please_check_out_spell_sage_the_mtg_rules/"},
+{"k":"isitagc","n":"Is it a Game Changer?","g":"rules","r":"V","w":"Type a card name and it says whether the card is a Game Changer.","y":"Bracket checkers flag these cards inside a deck. This answers for a single card.","t":["deckcheck","edhsynergy","podbalance"],"d":"2026-11-23","u":"https://www.reddit.com/r/MTGtools/comments/1y3hzfc/id_like_to_share_my_edh_tools/"},
+{"k":"rulebook","n":"Rulebook (mtg.slashdev.space)","g":"rules","r":"V","w":"Shows the official rules that apply to a card, or to two cards together.","y":"Quotes the rulebook without interpreting it.","t":["spellsage","cardexplorer","deckcheck"],"d":"2026-12-01","u":"https://www.reddit.com/r/MTGtools/comments/1y9z78w/i_built_a_rulebook_that_shows_all_rules_relevant/"},
+{"k":"mtgcontent","n":"MTGContent","g":"content","r":"D","w":"Gathers creators, tournament decks and metagame data.","y":"RhysticTutor and MyDecklist.app also collect tournament results.","t":["cartonews","rhystictutor","mydecklist"],"d":"2026-11-27","u":"https://www.reddit.com/r/MTGtools/comments/1y76pb4/mtgcontent_a_site_created_to_be_a_centralized/"},
+{"k":"cartonews","n":"Carto.news","g":"content","r":"V","w":"Card game news in Spanish.","y":"The only Spanish news site here.","t":["mtgcontent","mtgradar"],"d":"2026-11-25","u":"https://www.reddit.com/r/MTGtools/comments/1y546r5/hey_everyone_great_to_be_part_of_this_new/"},
+{"k":"vdeckbox","n":"Virtual Deckbox","g":"picker","r":"D","w":"A shelf of your decks that helps you choose which to play.","y":"32Decks does this too, and adds a life counter.","t":["decks32"],"d":"2026-11-23","u":"https://www.reddit.com/r/MTGtools/comments/1y3hzfc/id_like_to_share_my_edh_tools/"},
+{"k":"sworn","n":"Sworn","g":"picker","r":"V","w":"Swipe through every commander to find your next one.","y":"Learns your taste as you go.","t":["rhystictutor","affinity","brewnight"],"d":"2026-12-10","u":"https://www.reddit.com/r/MTGtools/comments/1yh9lb7/i_made_a_tinderstyle_site_for_picking_your_next/"},
+{"k":"summonink","n":"SummonInk","g":"tokens","r":"V","w":"E-ink cards that become any token.","y":"The most popular post in the sub. MTG Harmony and the tapped token tracker live on a screen.","t":["tokentracker","cauldronprinter"],"d":"2026-12-19","u":"https://www.reddit.com/r/MTGtools/comments/1yocryz/i_got_tired_of_carrying_stacks_of_tokens_so_i/"},
+{"k":"tokentracker","n":"Tapped token tracker","g":"tokens","r":"V","w":"iPhone token cards that turn sideways when tapped.","y":"MTG Harmony has a similar board, for one commander only.","t":["summonink","packtutor","mtgharmony"],"d":"2026-12-28","u":"https://www.reddit.com/r/MTGtools/comments/1yvwhrx/i_made_a_free_token_tracker_where_tapped_tokens/"},
+{"k":"mtgharmony","n":"MTG Harmony","g":"tokens","r":"U","w":"Playmat for one commander, Discord, Lord of Disharmony.","y":"Made for a single card, and nobody else has touched it.","t":[],"d":"2026-11-30","u":"https://www.reddit.com/r/MTGtools/comments/1y93bve/mtg_harmony_discord_lord_of_disharmony_tokens_tool/"},
+{"k":"dailypack","n":"Dailypack","g":"game","r":"V","w":"Open one random booster a day and keep the cards.","y":"TCGPredictions simulates packs too, without the daily ritual.","t":["tcgpredictions","mtgdeckbrew"],"d":"2026-12-26","u":"https://www.reddit.com/r/MTGtools/comments/1yu46re/i_built_a_free_daily_game_where_you_open_one/"},
+{"k":"cards1000","n":"1000cards","g":"game","r":"V","w":"Guess a card from its art.","y":"32Decks has a small guessing game as an extra.","t":["decks32","carts","deckdeduction"],"d":"2026-12-27","u":"https://www.reddit.com/r/MTGtools/comments/1yuphq3/i_made_a_magic_daily_game/"},
+{"k":"packone","n":"Pack One","g":"game","r":"U","w":"Eight draft picks a day, checked against real trophy drafters.","y":"The only drafting trainer.","t":[],"d":"2026-11-23","u":"https://www.reddit.com/r/MTGtools/comments/1y3szgn/i_built_a_daily_draft_game_to_learn_from_17lands/"},
+{"k":"bracketgathering","n":"Bracket: The Gathering","g":"game","r":"U","w":"Daily quiz: guess the bracket of five real decks.","y":"The only quiz about brackets.","t":[],"d":"2026-11-24","u":"https://www.reddit.com/r/MTGtools/comments/1y4hg2j/bracket_your_gathering/"},
+{"k":"redactit","n":"Redact It","g":"game","r":"U","w":"Blacks out card text until it spells your joke.","y":"The only joke maker.","t":[],"d":"2026-12-15","u":"https://www.reddit.com/r/MTGtools/comments/1yl68lh/i_made_redact_it_httpsredactitclub_because_i/"},
+{"k":"carts","n":"Carts","g":"game","r":"U","w":"Name cards whose prices add up to an exact target.","y":"The only price puzzle.","t":[],"d":"2026-12-16","u":"https://www.reddit.com/r/MTGtools/comments/1ym8kyw/i_made_a_daily_puzzle_where_you_have_to_hit_an/"},
+{"k":"deckdeduction","n":"Daily Deck Deduction","g":"game","r":"U","w":"Guess the opponent’s deck from its first turns.","y":"The only drill for reading opponents.","t":[],"d":"2026-12-28","u":"https://www.reddit.com/r/MTGtools/comments/1yvebpu/i_built_a_puzzle_to_teach_identifying_your/"},
+{"k":"polyglot","n":"Polyglot Sleeves","g":"physical","r":"U","w":"Clear sleeves printed with a translation of foreign cards.","y":"A prototype, and the only product of its kind here.","t":[],"d":"2026-11-27","u":"https://www.reddit.com/r/MTGtools/comments/1y75psa/polyglot_sleeves/"},
+{"k":"mtglabels","n":"MTG Labels","g":"physical","r":"U","w":"Prints labels for card dividers.","y":"The only label maker.","t":[],"d":"2026-12-20","u":"https://www.reddit.com/r/MTGtools/comments/1yp50rl/mtg_labels/"},
+{"k":"deckstudio","n":"Deckstudio deck box","g":"physical","r":"U","w":"Deck box with an e-ink label for commander and bracket.","y":"The only project that makes the box itself.","t":[],"d":"2026-12-27","u":"https://www.reddit.com/r/MTGtools/comments/1yuydo4/humanity_figured_out_space_travel_before_figuring/"},
+{"k":"veiled","n":"Veiled","g":"other","r":"V","w":"Deals out secret roles for Commander and explains each player’s goal.","y":"32Decks and Cauldron include hidden roles as a side mode. Here they are the whole app.","t":["decks32","cauldronprinter"],"d":"2026-11-24","u":"https://www.reddit.com/r/MTGtools/comments/1y4iii5/i_built_a_free_app_for_playing_commander_with/"},
+{"k":"focuspocus","n":"Focus Pocus","g":"other","r":"U","w":"Estimates which player in a pod has the edge from seat, commander and an early Sol Ring.","y":"The only tool here that looks at the table before the first turn.","t":[],"d":"2026-11-23","u":"https://www.reddit.com/r/MTGtools/comments/1y3hzfc/id_like_to_share_my_edh_tools/"}],"groups":[{"k":"collection","n":"Collection trackers","h":"Most of these could stand in for one another","p":"Scanning, prices and deck building turn up again and again. PackTutor alone has all but one of the functions listed here. The three exceptions chose one narrower job: physical binders, Sealed events, or lending between friends. Two entries are scanners only, and neither has been released.","f":[["Scans cards",["mtgcollector","arcanavault","moxen","manateca","binderkeep","packtutor","cardomancy","sleeve","hernanscanner","gressscanner","spellstack"]],["Shows what it is worth",["mtgcollector","moxen","manaledger","mtgburrow","packtutor","cardomancy","sleeve","hernanscanner","jankdb","setbinder"]],["Says where a card is kept",["manateca","mtgvault","binderkeep","mtgburrow","jankdb","setbinder"]],["Builds decks",["arcanavault","moxen","manaledger","manateca","mtgvault","packtutor","cardomancy","sleeve","hernanscanner","jankdb"]],["Checks decks against your cards",["arcanavault","mtgburrow","manateca","mtgvault","packtutor","sleeve","hernanscanner","jankdb","manaledger"]],["Want list",["setbinder","mtgburrow","packtutor","hernanscanner","jankdb","manateca","manaledger"]],["Price alerts",["packtutor","cardomancy","sleeve","hernanscanner","manaledger"]],["Trades or loans",["mtgburrow","jankdb","packtutor"]]]},
+{"k":"deckbuild","n":"Deck builders","h":"Every one of them suggests cards","p":"Eight of the ten also work from cards you already own, so neither feature separates them any more. The three that stand out changed how you build: with version history, by swiping, or on an open canvas.","f":[["Suggests cards",["manadork","mtgdeckbrew","edhspace","builtfrombulk","spellchasm","zwipe","mtgagents","decktech","tcglightning","brewnight"]],["Works from cards you own",["mtgdeckbrew","edhspace","builtfrombulk","spellchasm","mtgagents","tcglightning","brewnight","manadork"]],["Finds combos",["manadork","edhspace","mtgagents","tcglightning","brewnight"]],["Tests the deck",["manadork","edhspace","builtfrombulk","mtgagents","decktech","brewnight"]],["Handles brackets",["manadork","edhspace","builtfrombulk","mtgagents","brewnight"]],["AI helper built in",["builtfrombulk","mtgagents"]],["Connects to your own AI",["edhspace","decktech","tcglightning","brewnight"]]]},
+{"k":"play","n":"Playing on a screen","h":"Six sites will run a game with friends in your browser and apply the rules","p":"They differ mostly in whose rules engine they use and how the table looks. EDHere works without internet, IronSmith accepts cards you invent, and ChuckleMagic adds AI characters.","f":[["Applies the rules for you",["edhere","manabrew","cauldronsim","stackweaver","ironsmith","mtgt3","pentatable","nullpriority"]],["Has computer opponents",["edhere","manabrew","chucklemagic","cauldronsim","stackweaver","ironsmith","mtgt3","pentatable"]],["Play friends online",["manabrew","landside","stackweaver","ironsmith","mtgt3","pentatable","nullpriority"]],["Runs in a browser",["manabrew","cauldronsim","landside","stackweaver","ironsmith","mtgt3","pentatable","nullpriority"]],["Drafts or sealed",["edhere","chucklemagic","landside","stackweaver","pentatable"]],["Wrote its own rules engine",["cauldronsim","ironsmith","mtgt3","nullpriority"]]]},
+{"k":"suite","n":"All-in-one suites","h":"Seven of the eight build decks, and most also track a collection and log games","p":"Several authors say they were tired of switching between apps. The sub now has eight apps meant to fix that. TCG Hawk is built around selling, MyDecklist.app around tournaments.","f":[["Tracks your collection",["manafold","trolleri","edhsynergy","affinity","manytcg","tcghawk"]],["Builds decks",["manafold","trolleri","edhsynergy","affinity","mydecklist","manytcg","decks32"]],["Scans cards",["manafold","trolleri","affinity"]],["Counts life",["manafold","trolleri","affinity","manytcg","decks32"]],["Logs wins and stats",["trolleri","edhsynergy","affinity","manytcg","decks32"]],["Runs or lists events",["edhsynergy","mydecklist","tcghawk"]],["Trades or loans",["edhsynergy","tcghawk"]],["Finds combos",["trolleri","edhsynergy","affinity"]]]},
+{"k":"search","n":"Card and art search","h":"Finding similar cards is the common trick","p":"Five of the eight do it. The clearest gap was art: Manaweft and Magic Daily Art start from the picture. MTGA Hidden Cards covers something nobody else here does.","f":[["Understands plain English",["manaweft","leylines","burrow"]],["Searches the artwork",["manaweft","dailyart"]],["Finds similar cards",["cardexplorer","manaweft","managraph","leylines","burrow"]],["Shows combos",["cardexplorer","leylines"]],["Checks cards you own",["cardexplorer","leylines"]],["Saves lists",["itutorfor","manaweft","burrow","hiddencards"]],["Phone app",["itutorfor","dailyart"]]]},
+{"k":"deckcheck","n":"Deck checking","h":"Three tools judge brackets and three help you cut cards","p":"The exceptions ask you to do some of the work, or look at the whole table: PodBalance compares the decks in a pod, Cut Court makes you choose between pairs.","f":[["Judges the bracket",["podbalance","deckcheck","rhystictutor"]],["Checks the mana",["deckanalyzer","wsic","deckcheck"]],["Counts ramp, draw and removal",["deckanalyzer","wsic","podbalance"]],["Helps you cut to size",["wsic","deckcheck","cutcourt"]],["Compares several decks",["deckanalyzer","podbalance","deckcheck"]],["Finds combos",["podbalance","rhystictutor"]],["Looks at cards you own",["deckcheck","rhystictutor"]]]},
+{"k":"life","n":"Life counters","h":"All seven count commander damage and poison","p":"That is the whole job, so extras decide. Phone syncing appears in three of them. Nexus rates decks, CATHY remembers triggers and Cauldron prints tokens.","f":[["Commander damage and poison",["commandsync","commandtax","nexus","podkins","cauldronprinter","cathy","scorwell"]],["Runs in a browser",["commandsync","commandtax","nexus","podkins"]],["Syncs several phones",["commandsync","commandtax","nexus"]],["Keeps match stats",["commandsync","nexus","scorwell"]],["Dice",["commandsync","commandtax","cauldronprinter"]],["Undo",["commandtax","cathy"]],["Imports decks",["commandsync","cathy"]]]},
+{"k":"podlog","n":"Playgroup logs and leagues","h":"Five of the six record who won","p":"Four count life as well, which puts them in competition with the life counters. MTG Super League handles sealed leagues, Pod Shuffler only does seating, and EDH Tally records who attacked whom.","f":[["Records who won",["magicleague","roundtale","mtgsl","edhtally","mtgradar"]],["Standings or ratings",["magicleague","mtgsl","edhtally","mtgradar"]],["Counts life",["magicleague","roundtale","edhtally","mtgradar"]],["Arranges tables or pairings",["podshuffler","mtgsl","mtgradar"]],["Schedules game days",["magicleague","mtgradar"]],["Friends can play as guests",["roundtale","edhtally"]],["Finds players near you",["mtgradar"]]]},
+{"k":"market","n":"Prices and shopping","h":"Seven tools and one repeat","p":"That one is Mana Cart. The others each picked a different market: Secret Lair, CardTrader bargains, Singapore shops, sorting bulk, trading, or pack odds.","f":[["Compares shops",["lairalert","manacart","cardkaki"]],["Finds underpriced cards",["cardtraderdeals"]],["Takes a whole deck list",["manacart","cardkaki"]],["Alerts",["lairalert","cardtraderdeals","arcanumvault","cardkaki"]],["Price history",["arcanumvault","bulkpicker"]],["Covers sealed product",["lairalert","cardtraderdeals","manacart","arcanumvault","tcgpredictions"]],["Works out pack odds",["tcgpredictions"]]]},
+{"k":"matchtrack","n":"Match trackers","h":"One tracker for each place people play","p":"Tapps Tracker covers Arena, TapLens covers endstep.cc and MTG Match Companion covers paper. Only Arcana overlaps, because it logs Arena games by hand.","f":[["Logs games by itself",["tapps","taplens"]],["Win rate by opposing deck",["tapps","matchcompanion","taplens"]],["Sideboard plans",["tapps","matchcompanion","taplens"]],["Draw odds",["tapps","taplens"]],["Compares versions of a deck",["arcanatoolkit","matchcompanion"]],["Tracks fees and store credit",["matchcompanion"]]]},
+{"k":"rules","n":"Rules help","h":"Three ways to settle an argument","p":"One names Game Changers, one quotes the rulebook and one answers in its own words. Only the last, Spell Sage, was rated a repeat, because three larger sites also answer rules questions.","f":[]},
+{"k":"content","n":"News and content","h":"Two sites that collect from elsewhere","p":"Carto.news writes in Spanish. MTGContent gathers creators and tournament lists.","f":[]},
+{"k":"picker","n":"Choosing what to play","h":"One picks from your decks, the other from every commander","p":"32Decks, listed under suites, also picks a deck for you.","f":[]},
+{"k":"tokens","n":"Tokens","h":"Three different answers to missing tokens","p":"SummonInk drew 71 votes, more than three times the next post in the sub.","f":[]},
+{"k":"game","n":"Puzzles and daily games","h":"Seven games and no repeats","p":"Six of them come back with something new every day, but what you do is different each time: draft, guess a bracket, hit a price, open a pack or name a deck.","f":[["New puzzle every day",["packone","bracketgathering","carts","dailypack","cards1000","deckdeduction"]],["Trains a playing skill",["packone","deckdeduction"]],["Unlimited or practice mode",["packone","cards1000","deckdeduction"]],["Leaderboard",["dailypack","deckdeduction"]],["Share your result or puzzle",["bracketgathering","dailypack","deckdeduction"]]]},
+{"k":"physical","n":"Printables and accessories","h":"Nothing here repeats","p":"All three end up as an object on the table.","f":[]},
+{"k":"other","n":"Anything else","h":"Two tools that fit no group","p":"Both are for the moments around a Commander game.","f":[]}],"feats":[["Create or save deck lists",46],["Search or browse cards",38],["Record the cards you own",36],["Match decks to cards you own",25],["Suggest cards or cuts",22],["Log wins and match stats",22],["Count life totals",22],["Scan cards with a camera",19],["Show card or collection value",18],["Rate power or bracket",18]],"zero":[["20–30 Nov",2],["1–15 Dec",24],["16–30 Dec",63]]};
+const $=(q)=>document.querySelector(q),esc=(s)=>String(s).replace(/[&<>"']/g,(c)=>`&#${c.charCodeAt(0)};`);
+const T=DATA.tools,by=new Map(T.map((t)=>[t.k,t])),G=DATA.groups,gn=new Map(G.map((g)=>[g.k,g.n]));
+const R={D:'Repeats another tool',V:'Same job, done differently',U:'No equivalent here'},S={D:'repeat another tool',V:'partially overlapping',U:'have no equivalent'};
+const card=(t,tag='i')=>tag==='button'?`<button class="card ${t.r}" data-k="${t.k}" aria-label="${esc(t.n)}: ${R[t.r]}" title="${esc(t.n)}"></button>`:`<i class="card ${t.r}" aria-hidden="true"></i>`;
+const shape={D:'<rect x="26" y="34" width="42" height="58" rx="3" fill="var(--k1)"/><rect x="36" y="46" width="42" height="58" rx="3" fill="var(--k2)" style="mix-blend-mode:multiply"/>',V:'<rect x="29" y="38" width="46" height="64" rx="3" fill="var(--k1)"/><path d="M29 102V38h46z" fill="var(--k2)"/>',U:'<path d="M52 34l9 24 26 1-20 16 7 25-22-14-22 14 7-25-20-16 26-1z" fill="var(--k1)"/>'};
+const K={riso:{D:['#ff4fa3','#ffe01f'],V:['#1b7fc7','#f8f5ee'],U:['#1f2a6b','#1f2a6b']},card:{D:['#7d1b18','#d9574b'],V:['#174377','#7fb2ea'],U:['#8a5c0c','#8a5c0c']}};
+const look=()=>document.documentElement.dataset.look;
+const big=(r)=>{const L=look(),[a,b]=K[L][r],s=`style="--k1:${a};--k2:${b}"`;return L==='riso'
+?`<svg viewBox="0 0 104 146" ${s}><rect width="104" height="146" rx="6" fill="var(--${r})"/><defs><pattern id="h${r}" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="3.5" cy="3.5" r="1.9" fill="#f8f5ee"/></pattern></defs><rect y="${r==='V'?0:92}" width="104" height="54" fill="url(#h${r})"/></svg>`
+:`<svg viewBox="0 0 104 146" ${s}><rect width="104" height="146" rx="7" fill="#0f0805"/><rect x="5" y="5" width="94" height="136" rx="4" fill="var(--${r})"/><rect x="5" y="5" width="94" height="136" rx="4" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/><rect x="11" y="10" width="54" height="7" rx="2" fill="#fff3d6" opacity=".9"/><rect x="11" y="22" width="82" height="66" fill="#f2cf88" stroke="#0f0805" stroke-width="2"/><g transform="translate(9 -6) scale(.82)">${shape[r]}</g><rect x="11" y="94" width="82" height="39" fill="#f1e2ba" stroke="#0f0805" stroke-width="2"/><path d="M17 104h66M17 112h70M17 120h48" stroke="#7a5b3a" stroke-width="2.4"/></svg>`;};
+const inG=(g)=>T.filter((t)=>t.g===g),day=(d)=>+d.slice(8)+(d.slice(5,7)==='11'?' November':' December');
+let sel=null,rate=null,grp='life',q='';
+$('#keys').innerHTML=['D','V','U'].map((r)=>`<button data-r="${r}" aria-pressed="false"><i class="card ${r}" aria-hidden="true"></i><b>${T.filter((t)=>t.r===r).length}</b><span>${S[r]}</span></button>`).join('');
+$('#piles').innerHTML=G.map((g)=>`<div class="row"><button data-g="${g.k}">${esc(g.n)}</button><div class="pile">${inG(g.k).map((t)=>card(t,'button')).join('')}</div></div>`).join('');
+const paint=()=>{const s=by.get(sel);document.querySelectorAll('.pile .card').forEach((e)=>{const t=by.get(e.dataset.k),tw=s&&s.t.includes(t.k),hit=!q||(t.n+' '+t.w+' '+gn.get(t.g)).toLowerCase().includes(q);
+e.classList.toggle('on',t.k===sel);e.classList.toggle('twin',!!tw);e.classList.toggle('off',s?!(t.k===sel||tw):!(hit&&(!rate||t.r===rate)));});
+document.querySelectorAll('#keys button').forEach((b)=>b.setAttribute('aria-pressed',b.dataset.r===rate));};
+const pick=(ks)=>`<div class="links">${ks.map((k)=>`<button data-k="${k}">${esc(by.get(k).n)}</button>`).join('')}</div>`;
+const info=()=>{const s=by.get(sel),b=$('#info .body');$('#info').className=s?'has r'+s.r:'';$('#info').scrollTop=0;
+b.innerHTML=s?`<h3>${esc(s.n)}</h3><div class="tag"><i class="card ${s.r}" aria-hidden="true"></i>${R[s.r]}</div><div class="box"><p class="m">${esc(gn.get(s.g))}, posted ${day(s.d)}</p><p>${esc(s.w)}</p><p>${esc(s.y)}</p>${s.t.length?`<p style="margin-bottom:8px"><b>Closest tools here</b></p>${pick(s.t)}`:''}<a href="${esc(s.u)}" target="_blank" rel="noopener">Read the post on Reddit</a></div>`
+:`<h3>Details</h3><div class="box"><p>Tap a card. The raised cards will be its closest equivalents. Tap it again to untap it. You could start with one of these.</p>${pick(['podkins','moxen','redactit','manabrew'])}</div>`;};
+$('#info').innerHTML='<label class="sr" for="find">Find a tool</label><input class="find" id="find" type="search" placeholder="Find a tool by name or use" autocomplete="off"><button class="x" id="close">Close <span aria-hidden="true">×</span></button><div class="body"></div>';
+const choose=(k)=>{sel=sel===k?null:k;rate=null;info();paint();if(sel&&innerWidth<=900)$(`.pile [data-k=${sel}]`).scrollIntoView({block:'nearest'});};
+const group=()=>{const g=G.find((x)=>x.k===grp),m=inG(grp),odd=m.filter((t)=>t.r!=='D'),n=(r)=>m.filter((t)=>t.r===r).length;
+const items=(a)=>`<div class="apart">${a.map((t)=>`<div>${card(t)}<p><b>${esc(t.n)}</b><br>${esc(g.f.length?t.y:t.w+' '+t.y)}</p></div>`).join('')}</div>`;
+$('#group').innerHTML=`<div class="t"><h3>${esc(g.n)}</h3><p>${esc(g.h)}. ${esc(g.p)}</p></div>`+(g.f.length?`<div class="scroll" tabindex="0" role="region" aria-label="${esc(g.n)} compared"><table><thead><tr><th>${n('D')} of ${m.length} repeat another tool</th>${g.f.map((f)=>`<th>${esc(f[0])}</th>`).join('')}</tr></thead><tbody>${m.map((t)=>`<tr class="${t.r}"><td><span class="nm">${card(t)}<button data-k="${t.k}">${esc(t.n)}</button></span></td>${g.f.map((f)=>`<td>${f[1].includes(t.k)?'<i class="dot"></i><span class="sr">yes</span>':''}</td>`).join('')}</tr>`).join('')}</tbody><tfoot><tr><td>Tools that do it</td>${g.f.map((f)=>`<td>${f[1].length} of ${m.length}</td>`).join('')}</tr></tfoot></table></div>${odd.length?`<h3 style="margin-top:26px">Exceptions</h3>${items(odd)}`:''}`:items(m));
+document.querySelectorAll('#chips button').forEach((b)=>{b.setAttribute('aria-pressed',b.dataset.g===grp);if(b.dataset.g===grp)$('#chips').scrollLeft=b.offsetLeft-$('#chips').offsetLeft-12;});};
+$('#chips').innerHTML=G.map((g)=>`<button data-g="${g.k}" aria-pressed="false">${esc(g.n)} <i>${inG(g.k).length}</i></button>`).join('');
+const t0=Date.UTC(2026,10,20),pos=(d)=>{const[a,b,c]=d.split('-');return 2+96*(Date.UTC(a,b-1,c)-t0)/864e5/40;};
+$('#time').innerHTML=`<div class="line"><span></span><div class="axis">${['2026-11-20','2026-11-30','2026-12-10','2026-12-20','2026-12-30'].map((d)=>`<b style="left:${pos(d)}%">${day(d).slice(0,6)}</b>`).join('')}</div></div>`+G.slice().sort((a,b)=>{const f=(g)=>inG(g.k).map((t)=>t.d).sort()[0];return f(a)<f(b)?-1:f(a)>f(b)?1:0;}).map((g)=>`<div class="line"><span>${esc(g.n)}</span><div class="track">${inG(g.k).map((t)=>`<button class="${t.r}" data-k="${t.k}" style="left:${pos(t.d)}%" title="${esc(t.n)}, ${day(t.d)}" aria-label="${esc(t.n)}, ${day(t.d)}"></button>`).join('')}</div></div>`).join('');
+const bars=(a,max,u)=>a.map(([l,v])=>`<div class="bar"><span>${esc(l)}</span><div><i style="width:${80*v/max}%"></i>${v}${u}</div></div>`).join('');
+$('#feats').innerHTML=bars(DATA.feats,DATA.feats[0][1],'');$('#zero').innerHTML=bars(DATA.zero,100,'%');
+$('#only').innerHTML=T.filter((t)=>t.r==='U').map((t)=>`<div>${card(t)}<p><b>${esc(t.n)}</b><br>${esc(t.w)}</p></div>`).join('');
+const shut=()=>{if(!sel)return;const c=$(`.pile [data-k=${sel}]`),back=$('#info').contains(document.activeElement);sel=null;info();paint();if(back)c.focus({preventScroll:true});};
+document.addEventListener('keydown',(e)=>{if(e.key==='Escape')shut();});
+let y0=null;$('#info').addEventListener('touchstart',(e)=>{y0=$('#info').scrollTop<=0?e.touches[0].clientY:null;},{passive:true});
+$('#info').addEventListener('touchend',(e)=>{if(y0!==null&&e.changedTouches[0].clientY-y0>70)shut();y0=null;});
+document.addEventListener('click',(e)=>{const b=e.target.closest('button');if(!b){if(!e.target.closest('#info,a,input'))shut();return;}
+if(b.id==='close')shut();
+else if(b.dataset.r){rate=rate===b.dataset.r?null:b.dataset.r;sel=null;info();paint();}
+else if(b.dataset.g){grp=b.dataset.g;group();if(b.closest('.row'))$('#compare').scrollIntoView();}
+else if(b.dataset.k){const far=!b.closest('header');if(far)sel=null;choose(b.dataset.k);if(far)(innerWidth<=900?$(`.pile [data-k=${sel}]`):$('#info')).scrollIntoView({block:innerWidth<=900?'nearest':'center'});}});
+$('#find').addEventListener('input',(e)=>{q=e.target.value.trim().toLowerCase();sel=null;rate=null;const m=q?T.filter((t)=>(t.n+' '+t.w+' '+gn.get(t.g)).toLowerCase().includes(q)):[];info();if(q)$('#info .body').innerHTML=m.length?`<div class="box"><p>${m.length} found</p>${pick(m.slice(0,8).map((t)=>t.k))}${m.length>8?'<p class="m">The rest are highlighted in the chart.</p>':''}</div>`:'<div class="box"><p>Nothing matches that. Try a shorter word.</p></div>';paint();});
+const dress=(l)=>{document.documentElement.dataset.look=l;$('#pic').innerHTML=['V','U','D'].map(big).join('');info();};
+dress('card');group();paint();
+/* ===== Style section ===== */
+{
+/* tool, background (d dark, l light, m half and half), main colour, kind of title font, title font, text font, background hex, main colour hex, site */
+const LOOKS=[["setbinder","m","blue","sans","Work Sans","Work Sans","fefefe","0092b8","https://setbinder.com/sets"],
+["binderkeep","d","blue","sans","Figtree","Figtree","0f1217","5b8cff","https://binderkeep.app/"],
+["packtutor","d","purple","sans","system","system","3e34a3","5a45d0","https://packtutor.app/"],
+["sleeve","l","green","sans","Inter","Inter","fafbf6","0a5544","https://sleeve.gg/"],
+["jankdb","d","gold","novelty","Bangers","Outfit","0e051f","f0a500","https://www.jankdb.com/"],
+["mtgburrow","l","green","serif","Bitter","system","f1ece6","3e6f4f","https://mtgburrow.com"],
+["manadork","d","blue","serif","Noto Serif","Inter","0f1117","38bdf8","https://www.manadork.io/"],
+["mtgdeckbrew","l","purple","serif","Playfair Display","IBM Plex Sans","fdfdfd","5b3fa0","https://mtgdeckbrew.com/"],
+["builtfrombulk","l","blue","serif","Fraunces","Plus Jakarta Sans","f7f4e8","12243a","https://builtfrombulk.com"],
+["spellchasm","l","red","serif","Cormorant Garamond","Alegreya Sans","ede0cd","633636","https://www.spellchasm.com/"],
+["mtgagents","d","green","novelty","JetBrains Mono","JetBrains Mono","17170f","22a565","https://mtg-agents.com/"],
+["tcglightning","d","red","sans","Hanken Grotesk","Hanken Grotesk","111115","e8152a","https://tcg-lightning.com/"],
+["brewnight","m","neutral","sans","Archivo Black","Geist","040e21","","https://brewnight.app/"],
+["edhspace","d","green","sans","system","Inter","262821","a6e22e","https://edhspace.com/"],
+["zwipe","d","neutral","novelty","JetBrains Mono","JetBrains Mono","282828","","https://zwipe.net"],
+["decktech","d","gold","sans","Outfit","Inter","0c0c0c","e5c15a","https://decktech.gg/"],
+["manabrew","d","orange","sans","Alegreya Sans","Source Sans 3","211a1a","e8895a","https://play.manabrew.app/play"],
+["cauldronsim","d","gold","sans","system","system","0f1015","c8a24a","https://cauldron-sim.com/"],
+["landside","d","green","serif","Instrument Serif","DM Sans","0f1510","c2ee9b","https://landslidemtg.com/playtest"],
+["stackweaver","d","gold","serif","Cinzel","Alegreya Sans","0b0f1a","d4a54a","https://stackweaver.xyz/"],
+["mtgt3","d","gold","sans","system","system","1a1a1a","e0b84a","https://mtgt3.com/"],
+["pentatable","d","gold","sans","Sora","Inter","0d1019","f5dc9a","https://pentatable.vercel.app"],
+["nullpriority","d","gold","serif","Georgia","system","0c1619","edc88b","https://nullpriority.com/"],
+["ironsmith","d","gold","sans","Rajdhani","Rajdhani","0e0e0c","d9b04a","https://chiplis.com/ironsmith/"],
+["manafold","d","green","sans","Space Grotesk","Instrument Sans","0b0c0e","c6f24e","https://www.manafold.dev/download"],
+["trolleri","l","gold","sans","Inter","Inter","fcfcfc","f2c21a","https://trollerimtg.com/"],
+["edhsynergy","d","purple","serif","Cormorant Garamond","Inter","050310","a855f7","https://edhsynergy.info/"],
+["affinity","d","orange","sans","Spline Sans","Spline Sans","101115","c0512c","https://affinity-mtg.com/"],
+["manytcg","d","purple","sans","Barlow Condensed","Inter","2c2b2e","6a5ae8","https://manytcg.com/"],
+["tcghawk","l","gold","serif","Georgia","Nunito","f3f4f5","e6b325","https://tcghawk.com"],
+["mydecklist","d","blue","sans","Inter","Inter","171719","1a6bb5","https://mydecklist.app/"],
+["cardexplorer","d","gold","serif","Georgia","system","171923","d9a13a","https://mtg-card-explorer.pages.dev/"],
+["burrow","d","neutral","serif","Spectral","system","0a0b0f","","https://burrow-mtg.base44.app/discover"],
+["manaweft","d","green","sans","Space Grotesk","Space Grotesk","171717","c8ff00","https://manaweft.com/"],
+["leylines","d","orange","serif","Fraunces","Inter","101b21","ff7a1a","https://leylines.cards"],
+["hiddencards","d","green","serif","Georgia","system","10181f","96e3c5","https://apajon.github.io/MTGA-Hidden-Cards/"],
+["deckanalyzer","d","gold","serif","Alegreya SC","Atkinson Hyperlegible","2c231e","d4b15f","https://cmce.oneapp.dev/"],
+["wsic","d","neutral","sans","Familjen Grotesk","Familjen Grotesk","22363c","","https://wsic.oneapp.dev/"],
+["deckcheck","d","green","sans","Figtree","Figtree","353541","00ffb2","https://deckcheck.co/"],
+["rhystictutor","d","neutral","serif","IM Fell English","system","121619","","https://rhystictutor.com/"],
+["eorf","d","gold","sans","Bricolage Grotesque","system","121418","e9c46a","https://eorf.oneapp.dev/"],
+["podbalance","d","green","sans","Space Grotesk","DM Sans","0c1623","26d4bf","https://podbalance.gg/"],
+["cutcourt","d","orange","sans","Fira Sans Condensed","Fira Sans","12171b","d63b04","https://cutcourt.pages.dev/"],
+["commandsync","d","red","serif","Cinzel","Plus Jakarta Sans","060605","c0183f","https://umbrus.github.io/Commander-life-tracker/index.html"],
+["commandtax","m","blue","serif","Grenze Gotisch","Faustina","161922","3a8fd8","https://commandtax.life/play"],
+["podkins","d","gold","novelty","Lilita One","Nunito","211149","f7c33a","https://podkins.belcoth.sg/"],
+["nexus","d","purple","sans","Plus Jakarta Sans","Plus Jakarta Sans","151618","862e9c","https://play.edh-nexus.app/try"],
+["cauldronprinter","l","neutral","serif","Times New Roman","Times New Roman","c0c0c0","","https://cauldrontokenprinter.com/"],
+["magicleague","d","gold","sans","Space Grotesk","Hanken Grotesk","0c1222","f59e0b","https://magicleague.app/"],
+["mtgradar","d","orange","sans","Plus Jakarta Sans","Plus Jakarta Sans","171717","ff8a2a","https://mtgradar.app/"],
+["podshuffler","l","red","sans","Barlow Condensed","Barlow","f5f2f3","7a1d38","https://podshuffler.oneapp.dev/"],
+["mtgsl","l","purple","sans","Mulish","Mulish","d7e9fb","4f46e5","https://mtgsl.cloud/"],
+["edhtally","d","purple","serif","Cinzel","Inter","282a36","bd93f9","https://edhtally.com/"],
+["manacart","d","green","serif","Georgia","Inter","051a21","63d8bf","https://manacartmagic.com/"],
+["cardtraderdeals","l","blue","sans","system","system","f4f5f7","1a66d0","https://www.cardtraderdeals.com"],
+["arcanumvault","d","gold","serif","Cormorant Garamond","Manrope","0e0e0d","d4af37","https://thearcanumvault.co/"],
+["cardkaki","d","gold","sans","system","system","0b0f18","f59e0b","https://cardkaki.net"],
+["tcgpredictions","m","green","sans","system","system","f5f6f8","133c3d","https://tcgpredictions.com"],
+["bulkpicker","l","neutral","sans","Bebas Neue","Inter","f2f1f5","","https://peltzel.dev/mtgbulkpicker"],
+["tapps","l","gold","sans","Inter","Inter","fdfefe","e0b03a","https://tappstracker.com/demo/"],
+["matchcompanion","d","gold","sans","Inter","Inter","0c0d10","e0b95f","https://mtg-match-companion.pages.dev/"],
+["taplens","d","green","sans","Bricolage Grotesque","Hanken Grotesk","07080c","5ff0ae","https://taplens.it/"],
+["spellsage","d","purple","sans","system","system","16012c","6b46c1","https://spellsage.app/"],
+["isitagc","d","gold","serif","Cinzel","Inter","161616","f0a020","https://isitagc.oneapp.dev/"],
+["rulebook","m","gold","serif","Source Serif 4","Source Sans 3","fcfcf8","d9a441","https://mtg.slashdev.space/"],
+["cartonews","l","purple","serif","Fraunces","Public Sans","ffffff","534ab7","https://carto.news/"],
+["vdeckbox","d","purple","sans","Bricolage Grotesque","Source Sans 3","1a2a26","b8a6f2","https://virtualdeckbox.oneapp.dev/"],
+["sworn","d","gold","serif","Cinzel","Inter","0b0b0d","d9b46a","https://swornmtg.com/"],
+["summonink","d","gold","serif","Grenze","Grenze","121212","e9c54b","https://summonink.com/"],
+["mtgharmony","d","purple","sans","Public Sans","Public Sans","18181b","e05cf0","https://mtg-harmony.com/"],
+["dailypack","d","gold","sans","Inter","Space Grotesk","07060c","ffc83d","https://dailypack.gg/"],
+["cards1000","l","green","sans","system","system","f5f6fa","75986e","https://bean-ie.github.io/1000cards/"],
+["packone","l","blue","sans","Barlow Condensed","Source Sans 3","f6f8fa","1e4d7a","https://packone.pro/go/mtgtools/"],
+["bracketgathering","l","orange","novelty","Pixelify Sans","Pixelify Sans","eacea5","a8622c","https://bracketthegathering.com/"],
+["redactit","l","red","sans","Impact","system","fefefe","ac2016","https://redactit.club/"],
+["carts","l","red","novelty","Permanent Marker","Barlow Condensed","eee9dc","c4202b","https://carts.day/"],
+["deckdeduction","d","gold","serif","Georgia","system","0d1725","f7ce84","https://peltzel.dev/cardlake/guess-the-deck/daily"],
+["polyglot","d","green","sans","Chakra Petch","Inter","05070f","54e6c8","https://polyglot-sleeves-tcg.vercel.app/"],
+["mtglabels","l","gold","serif","EB Garamond","system","fefefd","d4af37","https://mtg-labels.vercel.app/"],
+["veiled","d","gold","serif","Georgia","Inter","0f0e18","e0a84a","https://playveiled.vercel.app/"],
+["focuspocus","l","gold","sans","Bricolage Grotesque","Figtree","f7f6fb","c08a10","https://focuspocus.oneapp.dev/"]];
+const DEV='system',SY='system-ui',one='Bangers,Archivo Black,Instrument Serif,IM Fell English,Lilita One,Bebas Neue,Permanent Marker'.split(','),local=[DEV,'Georgia','Impact','Times New Roman'];
+const fam=(f)=>f===DEV?SY:`'${f}'`,say=(f)=>f===DEV?'the device’s own font':f;
+const CO={gold:'Gold or yellow',green:'Green or turquoise',purple:'Purple',blue:'Blue',neutral:'No main colour',red:'Red',orange:'Orange'},BG={d:'Dark',l:'Light',m:'Half and half'};
+const lum=(h)=>[0,2,4].map((i)=>parseInt(h.slice(i,i+2),16)/255).map((v)=>v<=.03928?v/12.92:((v+.055)/1.055)**2.4).reduce((s,v,i)=>s+v*[.2126,.7152,.0722][i],0);
+const L=LOOKS.map(([k,m,c,t,h,b,bg,a,u])=>({k,m,c,t,h,b,bg,a,u,n:by.get(k).n,i:lum(bg)>.3?'#17120f':'#fbf6ea'})),lk=new Map(L.map((x)=>[x.k,x]));
+const same=(x,y)=>x!==y&&x.m===y.m&&x.c===y.c&&x.h===y.h&&x.b===y.b,near=(x,y)=>x!==y&&x.m===y.m&&x.c===y.c&&x.t===y.t;
+const vars=(x)=>`--b:#${x.bg};--i:${x.i};${x.a?`--p:#${x.a};`:''}--f:${fam(x.h)};--g:${fam(x.b)};--w:${one.includes(x.h)?400:700}`;
+const tally=(f)=>{const m=new Map();L.forEach((x)=>{const v=x[f];m.set(v,(m.get(v)||0)+1);});return m;};
+const byFont=(f)=>{const m=tally(f),big=[...m].filter((e)=>e[1]>=4).sort((a,b)=>b[1]-a[1]||(a[0]<b[0]?-1:1));return[...big.map(([v])=>[v===DEV?'Device default':v,L.filter((x)=>x[f]===v)]),['Used by two or three',L.filter((x)=>m.get(x[f])>1&&m.get(x[f])<4).sort((a,b)=>a[f]<b[f]?-1:1)],['Used once',L.filter((x)=>m.get(x[f])===1)]];};
+const twins=()=>{const seen=new Set(),out=[];L.forEach((x)=>{if(seen.has(x))return;const g=L.filter((y)=>y===x||same(x,y));if(g.length>1){g.forEach((y)=>seen.add(y));out.push([(x.h===DEV?'Default':x.h)+', '+CO[x.c].toLowerCase().split(' or ')[0],g]);}});const rest=L.filter((x)=>!seen.has(x)),sim=rest.filter((x)=>L.some((y)=>near(x,y)));
+const key=(x)=>x.m+x.c+x.t;return[...out,['Similar',sim.sort((a,b)=>key(a)<key(b)?-1:1)],['No match',rest.filter((x)=>!sim.includes(x))]];};
+const SORT={
+ c:['Colour',()=>Object.keys(CO).map((c)=>[CO[c],L.filter((x)=>x.c===c).sort((a,b)=>a.m<b.m?-1:1)]).sort((a,b)=>b[1].length-a[1].length),'Gold or yellow is the most common main colour, on 28 of the 81. On 22 of those the page is also dark, which makes dark and gold the most common look here.'],
+ m:['Background',()=>['d','l','m'].map((m)=>[BG[m],L.filter((x)=>x.m===m).sort((a,b)=>a.c<b.c?-1:1)]),'55 of the 81 open on a dark page, even when the visitor’s device is set to light.'],
+ h:['Title font',()=>byFont('h'),'Titles vary the most. There are 43 choices, and 31 of them appear on one tool only.'],
+ b:['Text font',()=>byFont('b'),'Inter and the device’s own font cover the text of 37 of the 81 tools.'],
+ w:['Lookalikes',twins,'12 tools match another one on background, main colour and both fonts. They are in the five small piles. Another 49 share the background, the main colour and the kind of title font. Tools that do the same job are no more likely to look alike.']};
+const felt=$('#felt'),mat=$('#mat'),calm=matchMedia('(prefers-reduced-motion:reduce)'),els=new Map(L.map((x)=>{const e=document.createElement('button');e.className='sc';e.dataset.look=x.k;e.style.cssText=vars(x);e.setAttribute('aria-label',x.n);e.innerHTML=`<b><span>${esc(x.n)}</span><i class="pip"></i></b><em>Aa</em><u>${esc(x.h===DEV?'Device default':x.h)}</u>`;return[x.k,e];}));
+let how='c',cur=null;
+$('#sorts').innerHTML=Object.entries(SORT).map(([k,v])=>`<button data-sort="${k}" aria-pressed="false">${v[0]}</button>`).join('');
+const fly=(from)=>{if(calm.matches)return;let n=0;els.forEach((e,k)=>{const a=from(e,k);if(!a)return;const b=e.getBoundingClientRect(),dx=a.x-b.x,dy=a.y-b.y;if(Math.abs(dx)+Math.abs(dy)<2)return;e.animate([{transform:`translate(${dx}px,${dy}px) rotate(${a.r||0}deg)`},{transform:'none'}],{duration:520,delay:(n++)*5,easing:'cubic-bezier(.25,.9,.3,1.06)',fill:'backwards'});});};
+const lay=(move)=>{const was=move&&new Map([...els].map(([k,e])=>[k,e.getBoundingClientRect()]));
+felt.textContent='';SORT[how][1]().forEach(([t,xs])=>{if(!xs.length)return;const s=document.createElement('div');s.className='stack';s.style.setProperty('--n',Math.ceil(xs.length/10));s.innerHTML=`<h3><span>${esc(t)} <i>${xs.length}</i></span></h3><div class="cols"></div>`;for(let i=0;i<xs.length;i+=10){const c=document.createElement('div');c.className='col';xs.slice(i,i+10).forEach((x)=>c.append(els.get(x.k)));s.lastChild.append(c);}felt.append(s);});
+$('#result').textContent=SORT[how][2];document.querySelectorAll('#sorts button').forEach((b)=>b.setAttribute('aria-pressed',b.dataset.sort===how));if(move)fly((e,k)=>was.get(k));};
+const sheet=(q)=>{const l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?'+q+'&display=swap';document.head.append(l);},got=new Set(),plus=(f)=>'family='+f.replaceAll(' ','+');
+const load=(f)=>{if(local.includes(f)||got.has(f))return;got.add(f);sheet(plus(f));};
+const go=(xs)=>`<div class="links">${xs.map((x)=>`<button data-look="${x.k}">${esc(x.n)}</button>`).join('')}</div>`;
+const show=()=>{const x=lk.get(cur);mat.classList.toggle('picked',!!x);els.forEach((e,k)=>{const y=lk.get(k);e.classList.toggle('on',y===x);e.classList.toggle('same',!!x&&same(x,y));e.classList.toggle('near',!!x&&near(x,y));});
+if(x){load(x.b);const s=L.filter((y)=>same(x,y)),r=L.filter((y)=>near(x,y)&&!same(x,y));
+$('#look').innerHTML=`<button class="shut" data-shut>Close <span aria-hidden="true">×</span></button><div class="bigc" style="${vars(x)}"><h3>${esc(x.n)} <i class="pip"></i></h3><div class="art" aria-hidden="true">Aa</div><p class="type">${BG[x.m]} page, ${CO[x.c].toLowerCase()}</p><p>${esc(by.get(x.k).w)}</p><p>${x.h===x.b?`Titles and text in ${esc(say(x.h))}.`:`Titles in ${esc(say(x.h))}, text in ${esc(say(x.b))}.`}</p>${s.length?`<p><b>Almost the same look</b></p>${go(s)}`:''}${r.length?`<p><b>Similar look</b></p>${go(r.slice(0,4))}`:''}${s.length+r.length?'':'<p><b>No other tool looks like this one.</b></p>'}<a href="${esc(x.u)}" target="_blank" rel="noopener" style="color:inherit">Open the site</a></div>`;}
+else $('#look').innerHTML=`<h3>Up close</h3><p>Tap a card to see it large. The cards that look like it stay lit. You could start with one of these.</p>${go(['sworn','cauldronprinter','podkins','commandtax'].map((k)=>lk.get(k)))}`;$('#look').scrollTop=0;};
+$('#style').addEventListener('click',(e)=>{const b=e.target.closest('button');if(!b){if(cur&&!e.target.closest('#look')){cur=null;show();}return;}
+if(b.dataset.sort){how=b.dataset.sort;cur=null;show();lay(true);}
+else if('shut' in b.dataset){const c=els.get(cur);cur=null;show();c.focus({preventScroll:true});}
+else if(b.dataset.look){const k=b.dataset.look;cur=cur===k?null:k;show();const c=els.get(k);if(cur&&!b.classList.contains('sc'))c.focus({preventScroll:true});if(cur)c.scrollIntoView({block:innerWidth<=900?'start':'nearest',behavior:calm.matches?'auto':'smooth'});}});
+document.addEventListener('keydown',(e)=>{if(e.key==='Escape'&&cur){cur=null;show();}});
+lay();show();
+/* the title fonts load only when the visitor gets near, and only the letters in the names */
+const near1=new IntersectionObserver((s)=>{if(!s.some((x)=>x.isIntersecting))return;near1.disconnect();const f=[...new Set(L.map((x)=>x.h))].filter((x)=>!local.includes(x)),abc=[...new Set(L.map((x)=>x.n+(local.includes(x.h)?'':x.h)).join('')+'Aa')].sort().join('');sheet(f.map((x)=>plus(x)+(one.includes(x)?'':':wght@700')).join('&')+'&text='+encodeURIComponent(abc));},{rootMargin:'900px'});near1.observe($('#style'));
+/* the cards deal themselves into piles the first time they come into view */
+const deal=new IntersectionObserver((s)=>{if(!s.some((x)=>x.isIntersecting))return;deal.disconnect();const r=felt.getBoundingClientRect();fly(()=>({x:r.x+Math.random()*(r.width-124),y:r.y+Math.random()*Math.min(r.height-156,innerHeight*.7),r:Math.random()*50-25}));},{threshold:.12});deal.observe(felt);
+}
+}
+</script>
+</body></html>

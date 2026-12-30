@@ -1,0 +1,627 @@
+﻿group,tool,function,mentioned
+Collection trackers,MTG Collector,Scans cards,yes
+Collection trackers,MTG Collector,Shows what it is worth,yes
+Collection trackers,MTG Collector,Says where a card is kept,
+Collection trackers,MTG Collector,Builds decks,
+Collection trackers,MTG Collector,Checks decks against your cards,
+Collection trackers,MTG Collector,Want list,
+Collection trackers,MTG Collector,Price alerts,
+Collection trackers,MTG Collector,Trades or loans,
+Collection trackers,Moxen,Scans cards,yes
+Collection trackers,Moxen,Shows what it is worth,yes
+Collection trackers,Moxen,Says where a card is kept,
+Collection trackers,Moxen,Builds decks,yes
+Collection trackers,Moxen,Checks decks against your cards,
+Collection trackers,Moxen,Want list,
+Collection trackers,Moxen,Price alerts,
+Collection trackers,Moxen,Trades or loans,
+Collection trackers,Mana Ledger,Scans cards,
+Collection trackers,Mana Ledger,Shows what it is worth,yes
+Collection trackers,Mana Ledger,Says where a card is kept,
+Collection trackers,Mana Ledger,Builds decks,yes
+Collection trackers,Mana Ledger,Checks decks against your cards,yes
+Collection trackers,Mana Ledger,Want list,yes
+Collection trackers,Mana Ledger,Price alerts,yes
+Collection trackers,Mana Ledger,Trades or loans,
+Collection trackers,ManaTeca,Scans cards,yes
+Collection trackers,ManaTeca,Shows what it is worth,
+Collection trackers,ManaTeca,Says where a card is kept,yes
+Collection trackers,ManaTeca,Builds decks,yes
+Collection trackers,ManaTeca,Checks decks against your cards,yes
+Collection trackers,ManaTeca,Want list,yes
+Collection trackers,ManaTeca,Price alerts,
+Collection trackers,ManaTeca,Trades or loans,
+Collection trackers,MTG Vault,Scans cards,
+Collection trackers,MTG Vault,Shows what it is worth,
+Collection trackers,MTG Vault,Says where a card is kept,yes
+Collection trackers,MTG Vault,Builds decks,yes
+Collection trackers,MTG Vault,Checks decks against your cards,yes
+Collection trackers,MTG Vault,Want list,
+Collection trackers,MTG Vault,Price alerts,
+Collection trackers,MTG Vault,Trades or loans,
+Collection trackers,binderkeep,Scans cards,yes
+Collection trackers,binderkeep,Shows what it is worth,
+Collection trackers,binderkeep,Says where a card is kept,yes
+Collection trackers,binderkeep,Builds decks,
+Collection trackers,binderkeep,Checks decks against your cards,
+Collection trackers,binderkeep,Want list,
+Collection trackers,binderkeep,Price alerts,
+Collection trackers,binderkeep,Trades or loans,
+Collection trackers,PackTutor,Scans cards,yes
+Collection trackers,PackTutor,Shows what it is worth,yes
+Collection trackers,PackTutor,Says where a card is kept,
+Collection trackers,PackTutor,Builds decks,yes
+Collection trackers,PackTutor,Checks decks against your cards,yes
+Collection trackers,PackTutor,Want list,yes
+Collection trackers,PackTutor,Price alerts,yes
+Collection trackers,PackTutor,Trades or loans,yes
+Collection trackers,Cardomancy,Scans cards,yes
+Collection trackers,Cardomancy,Shows what it is worth,yes
+Collection trackers,Cardomancy,Says where a card is kept,
+Collection trackers,Cardomancy,Builds decks,yes
+Collection trackers,Cardomancy,Checks decks against your cards,
+Collection trackers,Cardomancy,Want list,
+Collection trackers,Cardomancy,Price alerts,yes
+Collection trackers,Cardomancy,Trades or loans,
+Collection trackers,Sleeve,Scans cards,yes
+Collection trackers,Sleeve,Shows what it is worth,yes
+Collection trackers,Sleeve,Says where a card is kept,
+Collection trackers,Sleeve,Builds decks,yes
+Collection trackers,Sleeve,Checks decks against your cards,yes
+Collection trackers,Sleeve,Want list,
+Collection trackers,Sleeve,Price alerts,yes
+Collection trackers,Sleeve,Trades or loans,
+Collection trackers,MTG scanner app,Scans cards,yes
+Collection trackers,MTG scanner app,Shows what it is worth,yes
+Collection trackers,MTG scanner app,Says where a card is kept,
+Collection trackers,MTG scanner app,Builds decks,yes
+Collection trackers,MTG scanner app,Checks decks against your cards,yes
+Collection trackers,MTG scanner app,Want list,yes
+Collection trackers,MTG scanner app,Price alerts,yes
+Collection trackers,MTG scanner app,Trades or loans,
+Collection trackers,JankDB,Scans cards,
+Collection trackers,JankDB,Shows what it is worth,yes
+Collection trackers,JankDB,Says where a card is kept,yes
+Collection trackers,JankDB,Builds decks,yes
+Collection trackers,JankDB,Checks decks against your cards,yes
+Collection trackers,JankDB,Want list,yes
+Collection trackers,JankDB,Price alerts,
+Collection trackers,JankDB,Trades or loans,yes
+Collection trackers,Gress scanner demo,Scans cards,yes
+Collection trackers,Gress scanner demo,Shows what it is worth,
+Collection trackers,Gress scanner demo,Says where a card is kept,
+Collection trackers,Gress scanner demo,Builds decks,
+Collection trackers,Gress scanner demo,Checks decks against your cards,
+Collection trackers,Gress scanner demo,Want list,
+Collection trackers,Gress scanner demo,Price alerts,
+Collection trackers,Gress scanner demo,Trades or loans,
+Collection trackers,Spellstack scanner,Scans cards,yes
+Collection trackers,Spellstack scanner,Shows what it is worth,
+Collection trackers,Spellstack scanner,Says where a card is kept,
+Collection trackers,Spellstack scanner,Builds decks,
+Collection trackers,Spellstack scanner,Checks decks against your cards,
+Collection trackers,Spellstack scanner,Want list,
+Collection trackers,Spellstack scanner,Price alerts,
+Collection trackers,Spellstack scanner,Trades or loans,
+Collection trackers,Set Binder,Scans cards,
+Collection trackers,Set Binder,Shows what it is worth,yes
+Collection trackers,Set Binder,Says where a card is kept,yes
+Collection trackers,Set Binder,Builds decks,
+Collection trackers,Set Binder,Checks decks against your cards,
+Collection trackers,Set Binder,Want list,yes
+Collection trackers,Set Binder,Price alerts,
+Collection trackers,Set Binder,Trades or loans,
+Collection trackers,Arcana Vault,Scans cards,yes
+Collection trackers,Arcana Vault,Shows what it is worth,
+Collection trackers,Arcana Vault,Says where a card is kept,
+Collection trackers,Arcana Vault,Builds decks,yes
+Collection trackers,Arcana Vault,Checks decks against your cards,yes
+Collection trackers,Arcana Vault,Want list,
+Collection trackers,Arcana Vault,Price alerts,
+Collection trackers,Arcana Vault,Trades or loans,
+Collection trackers,MTG Burrow,Scans cards,
+Collection trackers,MTG Burrow,Shows what it is worth,yes
+Collection trackers,MTG Burrow,Says where a card is kept,yes
+Collection trackers,MTG Burrow,Builds decks,
+Collection trackers,MTG Burrow,Checks decks against your cards,yes
+Collection trackers,MTG Burrow,Want list,yes
+Collection trackers,MTG Burrow,Price alerts,
+Collection trackers,MTG Burrow,Trades or loans,yes
+Deck builders,Mana Dork,Suggests cards,yes
+Deck builders,Mana Dork,Works from cards you own,yes
+Deck builders,Mana Dork,Finds combos,yes
+Deck builders,Mana Dork,Tests the deck,yes
+Deck builders,Mana Dork,Handles brackets,yes
+Deck builders,Mana Dork,AI helper built in,
+Deck builders,Mana Dork,Connects to your own AI,
+Deck builders,MTG Deck Brew,Suggests cards,yes
+Deck builders,MTG Deck Brew,Works from cards you own,yes
+Deck builders,MTG Deck Brew,Finds combos,
+Deck builders,MTG Deck Brew,Tests the deck,
+Deck builders,MTG Deck Brew,Handles brackets,
+Deck builders,MTG Deck Brew,AI helper built in,
+Deck builders,MTG Deck Brew,Connects to your own AI,
+Deck builders,BuiltFromBulk,Suggests cards,yes
+Deck builders,BuiltFromBulk,Works from cards you own,yes
+Deck builders,BuiltFromBulk,Finds combos,
+Deck builders,BuiltFromBulk,Tests the deck,yes
+Deck builders,BuiltFromBulk,Handles brackets,yes
+Deck builders,BuiltFromBulk,AI helper built in,yes
+Deck builders,BuiltFromBulk,Connects to your own AI,
+Deck builders,Spell Chasm,Suggests cards,yes
+Deck builders,Spell Chasm,Works from cards you own,yes
+Deck builders,Spell Chasm,Finds combos,
+Deck builders,Spell Chasm,Tests the deck,
+Deck builders,Spell Chasm,Handles brackets,
+Deck builders,Spell Chasm,AI helper built in,
+Deck builders,Spell Chasm,Connects to your own AI,
+Deck builders,mtg-agents,Suggests cards,yes
+Deck builders,mtg-agents,Works from cards you own,yes
+Deck builders,mtg-agents,Finds combos,yes
+Deck builders,mtg-agents,Tests the deck,yes
+Deck builders,mtg-agents,Handles brackets,yes
+Deck builders,mtg-agents,AI helper built in,yes
+Deck builders,mtg-agents,Connects to your own AI,
+Deck builders,TCG Lightning,Suggests cards,yes
+Deck builders,TCG Lightning,Works from cards you own,yes
+Deck builders,TCG Lightning,Finds combos,yes
+Deck builders,TCG Lightning,Tests the deck,
+Deck builders,TCG Lightning,Handles brackets,
+Deck builders,TCG Lightning,AI helper built in,
+Deck builders,TCG Lightning,Connects to your own AI,yes
+Deck builders,BrewNight,Suggests cards,yes
+Deck builders,BrewNight,Works from cards you own,yes
+Deck builders,BrewNight,Finds combos,yes
+Deck builders,BrewNight,Tests the deck,yes
+Deck builders,BrewNight,Handles brackets,yes
+Deck builders,BrewNight,AI helper built in,
+Deck builders,BrewNight,Connects to your own AI,yes
+Deck builders,EDHspace,Suggests cards,yes
+Deck builders,EDHspace,Works from cards you own,yes
+Deck builders,EDHspace,Finds combos,yes
+Deck builders,EDHspace,Tests the deck,yes
+Deck builders,EDHspace,Handles brackets,yes
+Deck builders,EDHspace,AI helper built in,
+Deck builders,EDHspace,Connects to your own AI,yes
+Deck builders,Zwipe,Suggests cards,yes
+Deck builders,Zwipe,Works from cards you own,
+Deck builders,Zwipe,Finds combos,
+Deck builders,Zwipe,Tests the deck,
+Deck builders,Zwipe,Handles brackets,
+Deck builders,Zwipe,AI helper built in,
+Deck builders,Zwipe,Connects to your own AI,
+Deck builders,DeckTech,Suggests cards,yes
+Deck builders,DeckTech,Works from cards you own,
+Deck builders,DeckTech,Finds combos,
+Deck builders,DeckTech,Tests the deck,yes
+Deck builders,DeckTech,Handles brackets,
+Deck builders,DeckTech,AI helper built in,
+Deck builders,DeckTech,Connects to your own AI,yes
+Playing on a screen,Manabrew,Applies the rules for you,yes
+Playing on a screen,Manabrew,Has computer opponents,yes
+Playing on a screen,Manabrew,Play friends online,yes
+Playing on a screen,Manabrew,Runs in a browser,yes
+Playing on a screen,Manabrew,Drafts or sealed,
+Playing on a screen,Manabrew,Wrote its own rules engine,
+Playing on a screen,Cauldron (cauldron-sim.com),Applies the rules for you,yes
+Playing on a screen,Cauldron (cauldron-sim.com),Has computer opponents,yes
+Playing on a screen,Cauldron (cauldron-sim.com),Play friends online,
+Playing on a screen,Cauldron (cauldron-sim.com),Runs in a browser,yes
+Playing on a screen,Cauldron (cauldron-sim.com),Drafts or sealed,
+Playing on a screen,Cauldron (cauldron-sim.com),Wrote its own rules engine,yes
+Playing on a screen,Landside,Applies the rules for you,
+Playing on a screen,Landside,Has computer opponents,
+Playing on a screen,Landside,Play friends online,yes
+Playing on a screen,Landside,Runs in a browser,yes
+Playing on a screen,Landside,Drafts or sealed,yes
+Playing on a screen,Landside,Wrote its own rules engine,
+Playing on a screen,StackWeaver,Applies the rules for you,yes
+Playing on a screen,StackWeaver,Has computer opponents,yes
+Playing on a screen,StackWeaver,Play friends online,yes
+Playing on a screen,StackWeaver,Runs in a browser,yes
+Playing on a screen,StackWeaver,Drafts or sealed,yes
+Playing on a screen,StackWeaver,Wrote its own rules engine,
+Playing on a screen,mtgt3,Applies the rules for you,yes
+Playing on a screen,mtgt3,Has computer opponents,yes
+Playing on a screen,mtgt3,Play friends online,yes
+Playing on a screen,mtgt3,Runs in a browser,yes
+Playing on a screen,mtgt3,Drafts or sealed,
+Playing on a screen,mtgt3,Wrote its own rules engine,yes
+Playing on a screen,Pentatable,Applies the rules for you,yes
+Playing on a screen,Pentatable,Has computer opponents,yes
+Playing on a screen,Pentatable,Play friends online,yes
+Playing on a screen,Pentatable,Runs in a browser,yes
+Playing on a screen,Pentatable,Drafts or sealed,yes
+Playing on a screen,Pentatable,Wrote its own rules engine,
+Playing on a screen,Null Priority,Applies the rules for you,yes
+Playing on a screen,Null Priority,Has computer opponents,
+Playing on a screen,Null Priority,Play friends online,yes
+Playing on a screen,Null Priority,Runs in a browser,yes
+Playing on a screen,Null Priority,Drafts or sealed,
+Playing on a screen,Null Priority,Wrote its own rules engine,yes
+Playing on a screen,EDHere,Applies the rules for you,yes
+Playing on a screen,EDHere,Has computer opponents,yes
+Playing on a screen,EDHere,Play friends online,
+Playing on a screen,EDHere,Runs in a browser,
+Playing on a screen,EDHere,Drafts or sealed,yes
+Playing on a screen,EDHere,Wrote its own rules engine,
+Playing on a screen,ChuckleMagic,Applies the rules for you,
+Playing on a screen,ChuckleMagic,Has computer opponents,yes
+Playing on a screen,ChuckleMagic,Play friends online,
+Playing on a screen,ChuckleMagic,Runs in a browser,
+Playing on a screen,ChuckleMagic,Drafts or sealed,yes
+Playing on a screen,ChuckleMagic,Wrote its own rules engine,
+Playing on a screen,IronSmith,Applies the rules for you,yes
+Playing on a screen,IronSmith,Has computer opponents,yes
+Playing on a screen,IronSmith,Play friends online,yes
+Playing on a screen,IronSmith,Runs in a browser,yes
+Playing on a screen,IronSmith,Drafts or sealed,
+Playing on a screen,IronSmith,Wrote its own rules engine,yes
+All-in-one suites,Manafold,Tracks your collection,yes
+All-in-one suites,Manafold,Builds decks,yes
+All-in-one suites,Manafold,Scans cards,yes
+All-in-one suites,Manafold,Counts life,yes
+All-in-one suites,Manafold,Logs wins and stats,
+All-in-one suites,Manafold,Runs or lists events,
+All-in-one suites,Manafold,Trades or loans,
+All-in-one suites,Manafold,Finds combos,
+All-in-one suites,Trolleri,Tracks your collection,yes
+All-in-one suites,Trolleri,Builds decks,yes
+All-in-one suites,Trolleri,Scans cards,yes
+All-in-one suites,Trolleri,Counts life,yes
+All-in-one suites,Trolleri,Logs wins and stats,yes
+All-in-one suites,Trolleri,Runs or lists events,
+All-in-one suites,Trolleri,Trades or loans,
+All-in-one suites,Trolleri,Finds combos,yes
+All-in-one suites,EDH Synergy,Tracks your collection,yes
+All-in-one suites,EDH Synergy,Builds decks,yes
+All-in-one suites,EDH Synergy,Scans cards,
+All-in-one suites,EDH Synergy,Counts life,
+All-in-one suites,EDH Synergy,Logs wins and stats,yes
+All-in-one suites,EDH Synergy,Runs or lists events,yes
+All-in-one suites,EDH Synergy,Trades or loans,yes
+All-in-one suites,EDH Synergy,Finds combos,yes
+All-in-one suites,Affinity,Tracks your collection,yes
+All-in-one suites,Affinity,Builds decks,yes
+All-in-one suites,Affinity,Scans cards,yes
+All-in-one suites,Affinity,Counts life,yes
+All-in-one suites,Affinity,Logs wins and stats,yes
+All-in-one suites,Affinity,Runs or lists events,
+All-in-one suites,Affinity,Trades or loans,
+All-in-one suites,Affinity,Finds combos,yes
+All-in-one suites,ManyTCG,Tracks your collection,yes
+All-in-one suites,ManyTCG,Builds decks,yes
+All-in-one suites,ManyTCG,Scans cards,
+All-in-one suites,ManyTCG,Counts life,yes
+All-in-one suites,ManyTCG,Logs wins and stats,yes
+All-in-one suites,ManyTCG,Runs or lists events,
+All-in-one suites,ManyTCG,Trades or loans,
+All-in-one suites,ManyTCG,Finds combos,
+All-in-one suites,32Decks,Tracks your collection,
+All-in-one suites,32Decks,Builds decks,yes
+All-in-one suites,32Decks,Scans cards,
+All-in-one suites,32Decks,Counts life,yes
+All-in-one suites,32Decks,Logs wins and stats,yes
+All-in-one suites,32Decks,Runs or lists events,
+All-in-one suites,32Decks,Trades or loans,
+All-in-one suites,32Decks,Finds combos,
+All-in-one suites,TCG Hawk,Tracks your collection,yes
+All-in-one suites,TCG Hawk,Builds decks,
+All-in-one suites,TCG Hawk,Scans cards,
+All-in-one suites,TCG Hawk,Counts life,
+All-in-one suites,TCG Hawk,Logs wins and stats,
+All-in-one suites,TCG Hawk,Runs or lists events,yes
+All-in-one suites,TCG Hawk,Trades or loans,yes
+All-in-one suites,TCG Hawk,Finds combos,
+All-in-one suites,MyDecklist.app,Tracks your collection,
+All-in-one suites,MyDecklist.app,Builds decks,yes
+All-in-one suites,MyDecklist.app,Scans cards,
+All-in-one suites,MyDecklist.app,Counts life,
+All-in-one suites,MyDecklist.app,Logs wins and stats,
+All-in-one suites,MyDecklist.app,Runs or lists events,yes
+All-in-one suites,MyDecklist.app,Trades or loans,
+All-in-one suites,MyDecklist.app,Finds combos,
+Card and art search,MTG Card Explorer,Understands plain English,
+Card and art search,MTG Card Explorer,Searches the artwork,
+Card and art search,MTG Card Explorer,Finds similar cards,yes
+Card and art search,MTG Card Explorer,Shows combos,yes
+Card and art search,MTG Card Explorer,Checks cards you own,yes
+Card and art search,MTG Card Explorer,Saves lists,
+Card and art search,MTG Card Explorer,Phone app,
+Card and art search,ITutorFor,Understands plain English,
+Card and art search,ITutorFor,Searches the artwork,
+Card and art search,ITutorFor,Finds similar cards,
+Card and art search,ITutorFor,Shows combos,
+Card and art search,ITutorFor,Checks cards you own,
+Card and art search,ITutorFor,Saves lists,yes
+Card and art search,ITutorFor,Phone app,yes
+Card and art search,ManaGraph,Understands plain English,
+Card and art search,ManaGraph,Searches the artwork,
+Card and art search,ManaGraph,Finds similar cards,yes
+Card and art search,ManaGraph,Shows combos,
+Card and art search,ManaGraph,Checks cards you own,
+Card and art search,ManaGraph,Saves lists,
+Card and art search,ManaGraph,Phone app,
+Card and art search,Burrow,Understands plain English,yes
+Card and art search,Burrow,Searches the artwork,
+Card and art search,Burrow,Finds similar cards,yes
+Card and art search,Burrow,Shows combos,
+Card and art search,Burrow,Checks cards you own,
+Card and art search,Burrow,Saves lists,yes
+Card and art search,Burrow,Phone app,
+Card and art search,Manaweft,Understands plain English,yes
+Card and art search,Manaweft,Searches the artwork,yes
+Card and art search,Manaweft,Finds similar cards,yes
+Card and art search,Manaweft,Shows combos,
+Card and art search,Manaweft,Checks cards you own,
+Card and art search,Manaweft,Saves lists,yes
+Card and art search,Manaweft,Phone app,
+Card and art search,Leylines,Understands plain English,yes
+Card and art search,Leylines,Searches the artwork,
+Card and art search,Leylines,Finds similar cards,yes
+Card and art search,Leylines,Shows combos,yes
+Card and art search,Leylines,Checks cards you own,yes
+Card and art search,Leylines,Saves lists,
+Card and art search,Leylines,Phone app,
+Card and art search,Magic Daily Art,Understands plain English,
+Card and art search,Magic Daily Art,Searches the artwork,yes
+Card and art search,Magic Daily Art,Finds similar cards,
+Card and art search,Magic Daily Art,Shows combos,
+Card and art search,Magic Daily Art,Checks cards you own,
+Card and art search,Magic Daily Art,Saves lists,
+Card and art search,Magic Daily Art,Phone app,yes
+Card and art search,MTGA Hidden Cards,Understands plain English,
+Card and art search,MTGA Hidden Cards,Searches the artwork,
+Card and art search,MTGA Hidden Cards,Finds similar cards,
+Card and art search,MTGA Hidden Cards,Shows combos,
+Card and art search,MTGA Hidden Cards,Checks cards you own,
+Card and art search,MTGA Hidden Cards,Saves lists,yes
+Card and art search,MTGA Hidden Cards,Phone app,
+Deck checking,Deck Analyzer (cmce),Judges the bracket,
+Deck checking,Deck Analyzer (cmce),Checks the mana,yes
+Deck checking,Deck Analyzer (cmce),"Counts ramp, draw and removal",yes
+Deck checking,Deck Analyzer (cmce),Helps you cut to size,
+Deck checking,Deck Analyzer (cmce),Compares several decks,yes
+Deck checking,Deck Analyzer (cmce),Finds combos,
+Deck checking,Deck Analyzer (cmce),Looks at cards you own,
+Deck checking,What Should I Cut?,Judges the bracket,
+Deck checking,What Should I Cut?,Checks the mana,yes
+Deck checking,What Should I Cut?,"Counts ramp, draw and removal",yes
+Deck checking,What Should I Cut?,Helps you cut to size,yes
+Deck checking,What Should I Cut?,Compares several decks,
+Deck checking,What Should I Cut?,Finds combos,
+Deck checking,What Should I Cut?,Looks at cards you own,
+Deck checking,DeckCheck,Judges the bracket,yes
+Deck checking,DeckCheck,Checks the mana,yes
+Deck checking,DeckCheck,"Counts ramp, draw and removal",
+Deck checking,DeckCheck,Helps you cut to size,yes
+Deck checking,DeckCheck,Compares several decks,yes
+Deck checking,DeckCheck,Finds combos,
+Deck checking,DeckCheck,Looks at cards you own,yes
+Deck checking,RhysticTutor,Judges the bracket,yes
+Deck checking,RhysticTutor,Checks the mana,
+Deck checking,RhysticTutor,"Counts ramp, draw and removal",
+Deck checking,RhysticTutor,Helps you cut to size,
+Deck checking,RhysticTutor,Compares several decks,
+Deck checking,RhysticTutor,Finds combos,yes
+Deck checking,RhysticTutor,Looks at cards you own,yes
+Deck checking,Enabler or Finisher,Judges the bracket,
+Deck checking,Enabler or Finisher,Checks the mana,
+Deck checking,Enabler or Finisher,"Counts ramp, draw and removal",
+Deck checking,Enabler or Finisher,Helps you cut to size,
+Deck checking,Enabler or Finisher,Compares several decks,
+Deck checking,Enabler or Finisher,Finds combos,
+Deck checking,Enabler or Finisher,Looks at cards you own,
+Deck checking,PodBalance,Judges the bracket,yes
+Deck checking,PodBalance,Checks the mana,
+Deck checking,PodBalance,"Counts ramp, draw and removal",yes
+Deck checking,PodBalance,Helps you cut to size,
+Deck checking,PodBalance,Compares several decks,yes
+Deck checking,PodBalance,Finds combos,yes
+Deck checking,PodBalance,Looks at cards you own,
+Deck checking,Cut Court,Judges the bracket,
+Deck checking,Cut Court,Checks the mana,
+Deck checking,Cut Court,"Counts ramp, draw and removal",
+Deck checking,Cut Court,Helps you cut to size,yes
+Deck checking,Cut Court,Compares several decks,
+Deck checking,Cut Court,Finds combos,
+Deck checking,Cut Court,Looks at cards you own,
+Life counters,CommandSync,Commander damage and poison,yes
+Life counters,CommandSync,Runs in a browser,yes
+Life counters,CommandSync,Syncs several phones,yes
+Life counters,CommandSync,Keeps match stats,yes
+Life counters,CommandSync,Dice,yes
+Life counters,CommandSync,Undo,
+Life counters,CommandSync,Imports decks,yes
+Life counters,CommandTax,Commander damage and poison,yes
+Life counters,CommandTax,Runs in a browser,yes
+Life counters,CommandTax,Syncs several phones,yes
+Life counters,CommandTax,Keeps match stats,
+Life counters,CommandTax,Dice,yes
+Life counters,CommandTax,Undo,yes
+Life counters,CommandTax,Imports decks,
+Life counters,Podkins,Commander damage and poison,yes
+Life counters,Podkins,Runs in a browser,yes
+Life counters,Podkins,Syncs several phones,
+Life counters,Podkins,Keeps match stats,
+Life counters,Podkins,Dice,
+Life counters,Podkins,Undo,
+Life counters,Podkins,Imports decks,
+Life counters,Scorwell,Commander damage and poison,yes
+Life counters,Scorwell,Runs in a browser,
+Life counters,Scorwell,Syncs several phones,
+Life counters,Scorwell,Keeps match stats,yes
+Life counters,Scorwell,Dice,
+Life counters,Scorwell,Undo,
+Life counters,Scorwell,Imports decks,
+Life counters,Nexus,Commander damage and poison,yes
+Life counters,Nexus,Runs in a browser,yes
+Life counters,Nexus,Syncs several phones,yes
+Life counters,Nexus,Keeps match stats,yes
+Life counters,Nexus,Dice,
+Life counters,Nexus,Undo,
+Life counters,Nexus,Imports decks,
+Life counters,Cauldron (token printer),Commander damage and poison,yes
+Life counters,Cauldron (token printer),Runs in a browser,
+Life counters,Cauldron (token printer),Syncs several phones,
+Life counters,Cauldron (token printer),Keeps match stats,
+Life counters,Cauldron (token printer),Dice,yes
+Life counters,Cauldron (token printer),Undo,
+Life counters,Cauldron (token printer),Imports decks,
+Life counters,CATHY,Commander damage and poison,yes
+Life counters,CATHY,Runs in a browser,
+Life counters,CATHY,Syncs several phones,
+Life counters,CATHY,Keeps match stats,
+Life counters,CATHY,Dice,
+Life counters,CATHY,Undo,yes
+Life counters,CATHY,Imports decks,yes
+Playgroup logs and leagues,Magic League,Records who won,yes
+Playgroup logs and leagues,Magic League,Standings or ratings,yes
+Playgroup logs and leagues,Magic League,Counts life,yes
+Playgroup logs and leagues,Magic League,Arranges tables or pairings,
+Playgroup logs and leagues,Magic League,Schedules game days,yes
+Playgroup logs and leagues,Magic League,Friends can play as guests,
+Playgroup logs and leagues,Magic League,Finds players near you,
+Playgroup logs and leagues,RoundTale,Records who won,yes
+Playgroup logs and leagues,RoundTale,Standings or ratings,
+Playgroup logs and leagues,RoundTale,Counts life,yes
+Playgroup logs and leagues,RoundTale,Arranges tables or pairings,
+Playgroup logs and leagues,RoundTale,Schedules game days,
+Playgroup logs and leagues,RoundTale,Friends can play as guests,yes
+Playgroup logs and leagues,RoundTale,Finds players near you,
+Playgroup logs and leagues,MTG Radar,Records who won,yes
+Playgroup logs and leagues,MTG Radar,Standings or ratings,yes
+Playgroup logs and leagues,MTG Radar,Counts life,yes
+Playgroup logs and leagues,MTG Radar,Arranges tables or pairings,yes
+Playgroup logs and leagues,MTG Radar,Schedules game days,yes
+Playgroup logs and leagues,MTG Radar,Friends can play as guests,
+Playgroup logs and leagues,MTG Radar,Finds players near you,yes
+Playgroup logs and leagues,Pod Shuffler,Records who won,
+Playgroup logs and leagues,Pod Shuffler,Standings or ratings,
+Playgroup logs and leagues,Pod Shuffler,Counts life,
+Playgroup logs and leagues,Pod Shuffler,Arranges tables or pairings,yes
+Playgroup logs and leagues,Pod Shuffler,Schedules game days,
+Playgroup logs and leagues,Pod Shuffler,Friends can play as guests,
+Playgroup logs and leagues,Pod Shuffler,Finds players near you,
+Playgroup logs and leagues,MTG Super League,Records who won,yes
+Playgroup logs and leagues,MTG Super League,Standings or ratings,yes
+Playgroup logs and leagues,MTG Super League,Counts life,
+Playgroup logs and leagues,MTG Super League,Arranges tables or pairings,yes
+Playgroup logs and leagues,MTG Super League,Schedules game days,
+Playgroup logs and leagues,MTG Super League,Friends can play as guests,
+Playgroup logs and leagues,MTG Super League,Finds players near you,
+Playgroup logs and leagues,EDH Tally,Records who won,yes
+Playgroup logs and leagues,EDH Tally,Standings or ratings,yes
+Playgroup logs and leagues,EDH Tally,Counts life,yes
+Playgroup logs and leagues,EDH Tally,Arranges tables or pairings,
+Playgroup logs and leagues,EDH Tally,Schedules game days,
+Playgroup logs and leagues,EDH Tally,Friends can play as guests,yes
+Playgroup logs and leagues,EDH Tally,Finds players near you,
+Prices and shopping,Mana Cart,Compares shops,yes
+Prices and shopping,Mana Cart,Finds underpriced cards,
+Prices and shopping,Mana Cart,Takes a whole deck list,yes
+Prices and shopping,Mana Cart,Alerts,
+Prices and shopping,Mana Cart,Price history,
+Prices and shopping,Mana Cart,Covers sealed product,yes
+Prices and shopping,Mana Cart,Works out pack odds,
+Prices and shopping,CardTraderDeals,Compares shops,
+Prices and shopping,CardTraderDeals,Finds underpriced cards,yes
+Prices and shopping,CardTraderDeals,Takes a whole deck list,
+Prices and shopping,CardTraderDeals,Alerts,yes
+Prices and shopping,CardTraderDeals,Price history,
+Prices and shopping,CardTraderDeals,Covers sealed product,yes
+Prices and shopping,CardTraderDeals,Works out pack odds,
+Prices and shopping,The Arcanum Vault,Compares shops,
+Prices and shopping,The Arcanum Vault,Finds underpriced cards,
+Prices and shopping,The Arcanum Vault,Takes a whole deck list,
+Prices and shopping,The Arcanum Vault,Alerts,yes
+Prices and shopping,The Arcanum Vault,Price history,yes
+Prices and shopping,The Arcanum Vault,Covers sealed product,yes
+Prices and shopping,The Arcanum Vault,Works out pack odds,
+Prices and shopping,CardKaki,Compares shops,yes
+Prices and shopping,CardKaki,Finds underpriced cards,
+Prices and shopping,CardKaki,Takes a whole deck list,yes
+Prices and shopping,CardKaki,Alerts,yes
+Prices and shopping,CardKaki,Price history,
+Prices and shopping,CardKaki,Covers sealed product,
+Prices and shopping,CardKaki,Works out pack odds,
+Prices and shopping,TCGPredictions,Compares shops,
+Prices and shopping,TCGPredictions,Finds underpriced cards,
+Prices and shopping,TCGPredictions,Takes a whole deck list,
+Prices and shopping,TCGPredictions,Alerts,
+Prices and shopping,TCGPredictions,Price history,
+Prices and shopping,TCGPredictions,Covers sealed product,yes
+Prices and shopping,TCGPredictions,Works out pack odds,yes
+Prices and shopping,Lair Alert,Compares shops,yes
+Prices and shopping,Lair Alert,Finds underpriced cards,
+Prices and shopping,Lair Alert,Takes a whole deck list,
+Prices and shopping,Lair Alert,Alerts,yes
+Prices and shopping,Lair Alert,Price history,
+Prices and shopping,Lair Alert,Covers sealed product,yes
+Prices and shopping,Lair Alert,Works out pack odds,
+Prices and shopping,Bulk Picker's Companion,Compares shops,
+Prices and shopping,Bulk Picker's Companion,Finds underpriced cards,
+Prices and shopping,Bulk Picker's Companion,Takes a whole deck list,
+Prices and shopping,Bulk Picker's Companion,Alerts,
+Prices and shopping,Bulk Picker's Companion,Price history,yes
+Prices and shopping,Bulk Picker's Companion,Covers sealed product,
+Prices and shopping,Bulk Picker's Companion,Works out pack odds,
+Match trackers,Arcana,Logs games by itself,
+Match trackers,Arcana,Win rate by opposing deck,
+Match trackers,Arcana,Sideboard plans,
+Match trackers,Arcana,Draw odds,
+Match trackers,Arcana,Compares versions of a deck,yes
+Match trackers,Arcana,Tracks fees and store credit,
+Match trackers,Tapps Tracker,Logs games by itself,yes
+Match trackers,Tapps Tracker,Win rate by opposing deck,yes
+Match trackers,Tapps Tracker,Sideboard plans,yes
+Match trackers,Tapps Tracker,Draw odds,yes
+Match trackers,Tapps Tracker,Compares versions of a deck,
+Match trackers,Tapps Tracker,Tracks fees and store credit,
+Match trackers,MTG Match Companion,Logs games by itself,
+Match trackers,MTG Match Companion,Win rate by opposing deck,yes
+Match trackers,MTG Match Companion,Sideboard plans,yes
+Match trackers,MTG Match Companion,Draw odds,
+Match trackers,MTG Match Companion,Compares versions of a deck,yes
+Match trackers,MTG Match Companion,Tracks fees and store credit,yes
+Match trackers,TapLens,Logs games by itself,yes
+Match trackers,TapLens,Win rate by opposing deck,yes
+Match trackers,TapLens,Sideboard plans,yes
+Match trackers,TapLens,Draw odds,yes
+Match trackers,TapLens,Compares versions of a deck,
+Match trackers,TapLens,Tracks fees and store credit,
+Puzzles and daily games,Dailypack,New puzzle every day,yes
+Puzzles and daily games,Dailypack,Trains a playing skill,
+Puzzles and daily games,Dailypack,Unlimited or practice mode,
+Puzzles and daily games,Dailypack,Leaderboard,yes
+Puzzles and daily games,Dailypack,Share your result or puzzle,yes
+Puzzles and daily games,1000cards,New puzzle every day,yes
+Puzzles and daily games,1000cards,Trains a playing skill,
+Puzzles and daily games,1000cards,Unlimited or practice mode,yes
+Puzzles and daily games,1000cards,Leaderboard,
+Puzzles and daily games,1000cards,Share your result or puzzle,
+Puzzles and daily games,Pack One,New puzzle every day,yes
+Puzzles and daily games,Pack One,Trains a playing skill,yes
+Puzzles and daily games,Pack One,Unlimited or practice mode,yes
+Puzzles and daily games,Pack One,Leaderboard,
+Puzzles and daily games,Pack One,Share your result or puzzle,
+Puzzles and daily games,Bracket: The Gathering,New puzzle every day,yes
+Puzzles and daily games,Bracket: The Gathering,Trains a playing skill,
+Puzzles and daily games,Bracket: The Gathering,Unlimited or practice mode,
+Puzzles and daily games,Bracket: The Gathering,Leaderboard,
+Puzzles and daily games,Bracket: The Gathering,Share your result or puzzle,yes
+Puzzles and daily games,Redact It,New puzzle every day,
+Puzzles and daily games,Redact It,Trains a playing skill,
+Puzzles and daily games,Redact It,Unlimited or practice mode,
+Puzzles and daily games,Redact It,Leaderboard,
+Puzzles and daily games,Redact It,Share your result or puzzle,
+Puzzles and daily games,Carts,New puzzle every day,yes
+Puzzles and daily games,Carts,Trains a playing skill,
+Puzzles and daily games,Carts,Unlimited or practice mode,
+Puzzles and daily games,Carts,Leaderboard,
+Puzzles and daily games,Carts,Share your result or puzzle,
+Puzzles and daily games,Daily Deck Deduction,New puzzle every day,yes
+Puzzles and daily games,Daily Deck Deduction,Trains a playing skill,yes
+Puzzles and daily games,Daily Deck Deduction,Unlimited or practice mode,yes
+Puzzles and daily games,Daily Deck Deduction,Leaderboard,yes
+Puzzles and daily games,Daily Deck Deduction,Share your result or puzzle,yes

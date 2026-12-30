@@ -1,0 +1,384 @@
+[
+ {
+  "key": "cardexplorer",
+  "url_checked": "https://mtg-card-explorer.pages.dev/",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Catalog loaded with 117,660 cards, advanced filters, precons, saved searches, My Collection and CSV export."
+ },
+ {
+  "key": "focuspocus",
+  "url_checked": "https://focuspocus.oneapp.dev/",
+  "status": "working",
+  "method": "webfetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Four-seat pod form with win-rate shares, turn order, Sol Ring, Convoke import and Pod Shuffler ratings."
+ },
+ {
+  "key": "eorf",
+  "url_checked": "https://eorf.oneapp.dev/",
+  "status": "working",
+  "method": "webfetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Paste or fetch a Moxfield deck, swipe into enabler/finisher/both/neither, copy results, set minimum targets."
+ },
+ {
+  "key": "setbinder",
+  "url_checked": "https://setbinder.com/sets",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [
+   "quiz"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Public set list with checklists, printable lists and binder counts; daily Homunculus Eye Exam puzzle in navigation."
+ },
+ {
+  "key": "itutorfor",
+  "url_checked": "https://apps.apple.com/us/app/itutorfor/id6815051781",
+  "status": "store_or_repo",
+  "method": "webfetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "App Store listing: swipe card search, saved lists, deck-builder export, universe hiding, price search, optional ad removal."
+ },
+ {
+  "key": "edhspace",
+  "url_checked": "https://edhspace.com/",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [
+   "draft"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Home with card search and Create a deck; lists collection, combo finder, playtester, pod tools and pack simulator."
+ },
+ {
+  "key": "bracketgathering",
+  "url_checked": "https://bracketthegathering.com/",
+  "status": "working",
+  "method": "webfetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Daily five-deck bracket guessing quiz, quiz builder and bracket guide; page calls itself Guess the Bracket."
+ },
+ {
+  "key": "spellchasm",
+  "url_checked": "https://www.spellchasm.com/",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [
+   "card_search"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Build Commander, Upgrade Deck, Discover Decks, My Collection and a card search box."
+ },
+ {
+  "key": "magicleague",
+  "url_checked": "https://magicleague.app/",
+  "status": "landing_only",
+  "method": "webfetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Description page for iOS/Android app: leagues, game logging, standings, life tracker, casual tables."
+ },
+ {
+  "key": "edhere",
+  "url_checked": "https://github.com/julioz07/EDHere",
+  "status": "store_or_repo",
+  "method": "chrome",
+  "site_adds": [
+   "goldfish",
+   "bracket",
+   "combos",
+   "game_log",
+   "events"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Portuguese README, version 2.2.2: table, Forge bot, goldfish, bracket with combos, game history, local match standings, drafts."
+ },
+ {
+  "key": "chucklemagic",
+  "url_checked": "https://github.com/whp199/ChuckleMagic",
+  "status": "store_or_repo",
+  "method": "webfetch+chrome",
+  "site_adds": [
+   "llm_inside"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "GitGud page points to GitHub: AI opponents, Practice Mode, Brew Night, optional Gemini/OpenRouter/local models; Windows and Linux."
+ },
+ {
+  "key": "spellsage",
+  "url_checked": "https://spellsage.app/",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Chat box for rules and card questions, example rulings, bug report button."
+ },
+ {
+  "key": "managraph",
+  "url_checked": "https://managraph.zuilhose.com.br/",
+  "status": "working",
+  "method": "chrome",
+  "site_adds": [
+   "mcp"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "App with Card, Map and Decks tabs, card/deck search and a Connect AI Agent (MCP) link; coverage still loading."
+ },
+ {
+  "key": "podbalance",
+  "url_checked": "https://podbalance.gg/",
+  "status": "landing_only",
+  "method": "webfetch+chrome",
+  "site_adds": [
+   "life_counter"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Describes deck comparison, bracket checks, game nights, analytics and a life counter; Premium features are only planned."
+ },
+ {
+  "key": "mtgharmony",
+  "url_checked": "https://mtg-harmony.com/",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "App loaded with welcome dialog for playing Discord without piles of tokens, on-deck button and playmat."
+ },
+ {
+  "key": "edhsynergy",
+  "url_checked": "https://edhsynergy.info/",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Public card search; homepage advertises collection value, decks with own-card suggestions, leagues, cube drafts, borrowing."
+ },
+ {
+  "key": "mtgvault",
+  "url_checked": "https://github.com/CadeCrowley/MTG-Vault",
+  "status": "store_or_repo",
+  "method": "chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "README v0.9.1: local collection, boxes and binders, deck building, manual goldfishing, German and English."
+ },
+ {
+  "key": "tapps",
+  "url_checked": "https://tappstracker.com/demo/",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Web demo shows stats dashboard, Replay, Review, Deck Finder and Deck Manager; site lists AI Coach and overlay."
+ },
+ {
+  "key": "mtgagents",
+  "url_checked": "https://mtg-agents.com/",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [
+   "value",
+   "wantlist",
+   "combos",
+   "bracket",
+   "goldfish"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Chat box with named agents and card search; site lists collection value over time, wishlist, combos, bracket, goldfishing."
+ },
+ {
+  "key": "arcanatoolkit",
+  "url_checked": "https://drive.google.com/file/d/1QOisvulrFucuezvjfs006zeHqSmHN8h-/view",
+  "status": "store_or_repo",
+  "method": "webfetch+chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": null,
+  "evidence": "Google Drive page for Arcana-Portable.zip with download button; preview unavailable, not downloaded, so features unverified."
+ },
+ {
+  "key": "decktech",
+  "url_checked": "https://decktech.gg/",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Early-access app: new or imported decks, card scanning, pods, collection and community decks menus."
+ },
+ {
+  "key": "mtgsl",
+  "url_checked": "https://mtgsl.cloud/",
+  "status": "landing_only",
+  "method": "webfetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Describes leagues with pairings, standings, ELO, Discord bot, bracket caps, store tools and paid tiers."
+ },
+ {
+  "key": "burrow",
+  "url_checked": "https://burrow-mtg.base44.app/discover",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Discover page with daily card, sets, card packages and mechanics; Finder, Connect and Saved tabs."
+ },
+ {
+  "key": "dailyart",
+  "url_checked": "https://play.google.com/store/apps/details?id=com.magicdailyart",
+  "status": "store_or_repo",
+  "method": "webfetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Play listing: art widget, search by name, artist or depiction, filters, rulings and sharing."
+ },
+ {
+  "key": "cardomancy",
+  "url_checked": "",
+  "status": "no_link",
+  "method": "none",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": null,
+  "evidence": "Post gives no link; access is by direct message invitation."
+ },
+ {
+  "key": "podkins",
+  "url_checked": "https://podkins.belcoth.sg/",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Life tracker page with Play now, up to six players, commander damage, poison, treasure and rad counters."
+ },
+ {
+  "key": "mtglabels",
+  "url_checked": "https://mtg-labels.vercel.app/",
+  "status": "working",
+  "method": "webfetch",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Redirected from fly.dev; label generator with templates, layout editor, crop marks and PDF export."
+ },
+ {
+  "key": "stackweaver",
+  "url_checked": "https://stackweaver.xyz/",
+  "status": "landing_only",
+  "method": "webfetch+chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Italian login screen with register or play-as-guest options; did not enter."
+ },
+ {
+  "key": "ironsmith",
+  "url_checked": "https://chiplis.com/ironsmith/",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Engine loaded into a two-player table with opening hand, mulligan buttons and turn phase stops."
+ },
+ {
+  "key": "brewnight",
+  "url_checked": "https://brewnight.app/",
+  "status": "landing_only",
+  "method": "webfetch+chrome",
+  "site_adds": [
+   "from_owned",
+   "bracket",
+   "combos",
+   "wantlist",
+   "mcp"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Beta home page; lists AI practice, simulations, collection checks, bracket estimate, shopping list and ChatGPT/Claude connection."
+ },
+ {
+  "key": "edhtally",
+  "url_checked": "https://edhtally.com/",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Guest dashboard with sample playgroup: pods, roster, stats, Elo, win rates; table tracks life and commander damage."
+ },
+ {
+  "key": "dailypack",
+  "url_checked": "https://dailypack.gg/",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Crack a pack screen with Let's Roll button, Today and Leaderboard links, sign-in."
+ },
+ {
+  "key": "cutcourt",
+  "url_checked": "https://cutcourt.pages.dev/",
+  "status": "working",
+  "method": "webfetch+chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Paste-deck page: sort easy calls, then compare undecided cards two at a time down to 100."
+ },
+ {
+  "key": "taplens",
+  "url_checked": "https://taplens.it/",
+  "status": "landing_only",
+  "method": "webfetch",
+  "site_adds": [
+   "deck_edit"
+  ],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Extension page: automatic logging, overlay with odds and archetype, sideboard memory, pasted-deck import, stats, PDF."
+ },
+ {
+  "key": "nullpriority",
+  "url_checked": "https://nullpriority.com/",
+  "status": "landing_only",
+  "method": "webfetch+chrome",
+  "site_adds": [],
+  "site_missing": [],
+  "main_job_matches_post": true,
+  "evidence": "Gate offering Discord sign-in or guest name for Commander duels and four-player games; did not enter."
+ }
+]
