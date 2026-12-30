@@ -1,0 +1,82 @@
+﻿tool,group,button_shape,button_corner_px,button_height_px,button_fill,button_shadow,button_icon_or_arrow,box_corner_px,title_centred,label_above_title,title_in_two_colours,line_icons,mentions_no_account,mentions_discord,unofficial_notice,mentions_scryfall
+Set Binder,Collection trackers,rounded,8,40,solid,yes,yes,8,yes,,,456,,yes,yes,yes
+binderkeep,Collection trackers,square,2,56,solid,,,0,,,,15,,yes,yes,yes
+PackTutor,Collection trackers,pill,pill,52,solid,,yes,28,,yes,yes,30,yes,,yes,yes
+Sleeve,Collection trackers,rounded,12,45,solid,,,12,yes,yes,,37,,,yes,
+JankDB,Collection trackers,pill,pill,44,gradient,yes,,20,,yes,yes,10,,,yes,
+MTG Burrow,Collection trackers,rounded,8,48,solid,,,8,,,,26,,,yes,yes
+Mana Dork,Deck builders,rounded,10,44,solid,,,,,,,40,yes,,,
+MTG Deck Brew,Deck builders,rounded,4,30,solid,,,6,,,,13,yes,,yes,yes
+BuiltFromBulk,Deck builders,rounded,5,58,solid,,yes,0,,yes,,2,,,yes,yes
+Spell Chasm,Deck builders,rounded,8,56,solid,,yes,6,,,yes,31,,,yes,yes
+mtg-agents,Deck builders,square,0,28,solid,,,0,yes,yes,yes,20,yes,yes,,yes
+TCG Lightning,Deck builders,square,0,44,solid,,yes,6,yes,,,12,,yes,yes,yes
+BrewNight,Deck builders,rounded,8,36,solid,yes,yes,14,,yes,,2,,,yes,yes
+EDHspace,Deck builders,rounded,4,52,solid,,yes,4,,,,106,yes,yes,yes,yes
+Zwipe,Deck builders,no clear button,,,,,,,yes,,,1,,,yes,yes
+DeckTech,Deck builders,rounded,8,32,solid,,,8,,,,25,,yes,yes,yes
+Manabrew,Playing on a screen,not checked
+Cauldron (cauldron-sim.com),Playing on a screen,rounded,8,36,solid,,,8,,,,0,,yes,yes,yes
+Landside,Playing on a screen,rounded,7,39,solid,,yes,12,,yes,yes,14,yes,,yes,
+StackWeaver,Playing on a screen,rounded,5,40,gradient,yes,,8,,yes,,0,,yes,,
+mtgt3,Playing on a screen,not checked
+Pentatable,Playing on a screen,not checked
+Null Priority,Playing on a screen,rounded,8,50,solid,,,13,,,,1,,yes,yes,
+IronSmith,Playing on a screen,not checked
+Manafold,All-in-one suites,square,2,39,solid,,yes,18,,yes,yes,0,,,yes,
+Trolleri,All-in-one suites,pill,pill,52,solid,,yes,,,,,9,,yes,yes,yes
+EDH Synergy,All-in-one suites,rounded,6,28,outline,,,8,yes,yes,yes,1,yes,,yes,yes
+Affinity,All-in-one suites,rounded,12,44,solid,,,14,,yes,yes,1,,,yes,yes
+ManyTCG,All-in-one suites,square,0,52,gradient,,,0,,yes,yes,1,,,,
+TCG Hawk,All-in-one suites,square,3,44,solid,,,0,,,,22,,yes,yes,
+MyDecklist.app,All-in-one suites,rounded,8,49,solid,yes,yes,16,,yes,yes,24,yes,,yes,
+MTG Card Explorer,Card and art search,no clear button,,,,,,14,,yes,,0,,,,yes
+Burrow,Card and art search,pill,pill,29,solid,,,7,,,,11,,,yes,yes
+Manaweft,Card and art search,square,0,72,solid,,,,,,yes,0,,,yes,yes
+Leylines,Card and art search,rounded,8,59,solid,yes,yes,16,yes,,,4,,yes,yes,yes
+MTGA Hidden Cards,Card and art search,rounded,9,46,solid,,,,,,,0,,,,yes
+Deck Analyzer (cmce),Deck checking,rounded,8,40,solid,,,,,,,0,,,,
+What Should I Cut?,Deck checking,rounded,4,44,solid,,,,,,,0,,,,
+DeckCheck,Deck checking,rounded,8,44,solid,,,2,yes,,yes,4,,yes,yes,yes
+RhysticTutor,Deck checking,rounded,8,44,outline,,,12,,,,42,,yes,,yes
+Enabler or Finisher,Deck checking,rounded,10,64,solid,,,,,,yes,0,,,,
+PodBalance,Deck checking,rounded,12,52,solid,yes,yes,16,,yes,yes,0,yes,,yes,yes
+Cut Court,Deck checking,pill,pill,44,solid,,,,,,,0,yes,,yes,yes
+CommandSync,Life counters,rounded,12,69,gradient,yes,,20,yes,yes,,0,,,,
+CommandTax,Life counters,square,0,68,solid,,,,yes,,,0,,,,yes
+Podkins,Life counters,rounded,22,60,gradient,yes,yes,27,,yes,yes,0,yes,,,
+Nexus,Life counters,rounded,8,30,solid,,,,,,,0,yes,,,
+Cauldron (token printer),Life counters,not checked
+Magic League,Playgroup logs and leagues,rounded,12,50,solid,,,18,yes,yes,yes,0,,yes,yes,yes
+MTG Radar,Playgroup logs and leagues,rounded,12,40,gradient,yes,yes,16,,yes,yes,20,,,,
+Pod Shuffler,Playgroup logs and leagues,rounded,10,44,solid,,,14,,,,0,,,,
+MTG Super League,Playgroup logs and leagues,rounded,8,51,solid,,,20,yes,,,22,,yes,,yes
+EDH Tally,Playgroup logs and leagues,rounded,10,57,solid,yes,,14,,,,4,,yes,,
+Mana Cart,Prices and shopping,pill,pill,50,solid,yes,yes,14,,yes,,5,,,,
+CardTraderDeals,Prices and shopping,square,0,40,solid,,,10,,,,0,,,,
+The Arcanum Vault,Prices and shopping,rounded,12,52,solid,,,16,yes,yes,yes,4,,,,
+CardKaki,Prices and shopping,pill,pill,57,gradient,yes,,,,,yes,0,,,,
+TCGPredictions,Prices and shopping,rounded,7,30,solid,,,12,,,,0,,,yes,yes
+Bulk Picker's Companion,Prices and shopping,pill,pill,28,outline,,,,,,,0,,,yes,yes
+Tapps Tracker,Match trackers,rounded,8,32,solid,,yes,8,,,,77,,,,
+MTG Match Companion,Match trackers,no clear button,,,,,,10,,,,8,,,,
+TapLens,Match trackers,pill,pill,49,solid,,yes,24,,yes,yes,0,,,,
+Spell Sage,Rules help,rounded,8,46,gradient,yes,,8,,,,3,,,yes,
+Is it a Game Changer?,Rules help,rounded,8,40,gradient,yes,yes,12,,,,0,,,,yes
+Rulebook (mtg.slashdev.space),Rules help,no clear button,,,,,,12,,yes,,0,,,yes,yes
+Carto.news,News and content,rounded,10,44,solid,,,10,yes,yes,,3,,,,
+Virtual Deckbox,Choosing what to play,rounded,8,36,solid,,yes,,,,,0,,,,
+Sworn,Choosing what to play,no clear button,,,,,,0,,,,15,yes,,yes,yes
+SummonInk,Tokens,rounded,4,52,solid,,yes,0,,yes,yes,25,,yes,yes,
+MTG Harmony,Tokens,rounded,6,30,solid,,,,,,,0,,yes,,
+Dailypack,Puzzles and daily games,rounded,16,74,solid,yes,,,yes,yes,,3,,,yes,
+1000cards,Puzzles and daily games,rounded,6,42,solid,,,,yes,,,0,,,,
+Pack One,Puzzles and daily games,square,3,48,solid,,,,,,,1,yes,,,
+Bracket: The Gathering,Puzzles and daily games,square,0,30,solid,yes,,0,,,yes,0,,,yes,yes
+Redact It,Puzzles and daily games,square,0,44,solid,,,,,,,10,,,,yes
+Carts,Puzzles and daily games,square,0,48,solid,yes,,0,yes,,,0,,,yes,yes
+Daily Deck Deduction,Puzzles and daily games,rounded,9,44,gradient,,yes,0,,,,0,,,yes,yes
+Polyglot Sleeves,Printables and accessories,rounded,12,40,solid,,yes,16,,yes,yes,48,yes,,yes,yes
+MTG Labels,Printables and accessories,rounded,8,36,outline,,,,,,,26,yes,,yes,yes
+Veiled,Anything else,rounded,12,46,solid,,yes,20,yes,,yes,4,yes,,,
+Focus Pocus,Anything else,pill,pill,44,outline,,,16,,,,0,,,,
